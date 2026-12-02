@@ -1,0 +1,830 @@
+[
+  {
+    "a": "KX-01",
+    "b": "KX-02",
+    "differing_factors": [
+      "group membership"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "KX-01",
+    "b": "PV-01",
+    "differing_factors": [
+      "enabled protocols"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "KX-01",
+    "b": "RT-01",
+    "differing_factors": [
+      "group membership",
+      "enabled protocols"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "KX-01",
+    "b": "RT-03-fixed",
+    "differing_factors": [
+      "group membership",
+      "enabled protocols",
+      "DEFAULT expansion syntax"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "KX-01",
+    "b": "RT-03-cve",
+    "differing_factors": [
+      "group membership",
+      "enabled protocols",
+      "OpenSSL build",
+      "DEFAULT expansion syntax"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "KX-01",
+    "b": "KX-03",
+    "differing_factors": [
+      "group membership",
+      "effective tuple partition"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "KX-01",
+    "b": "KX-04",
+    "differing_factors": [
+      "group membership"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "KX-01",
+    "b": "KX-05",
+    "differing_factors": [
+      "group membership"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "KX-01",
+    "b": "KX-02-t13",
+    "differing_factors": [
+      "group membership",
+      "enabled protocols"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "KX-01",
+    "b": "RT-02",
+    "differing_factors": [
+      "group membership",
+      "common-group order",
+      "effective tuple partition",
+      "enabled protocols"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "KX-01",
+    "b": "KX-03a",
+    "differing_factors": [
+      "group membership"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "KX-02",
+    "b": "PV-01",
+    "differing_factors": [
+      "group membership",
+      "enabled protocols"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "KX-02",
+    "b": "RT-01",
+    "differing_factors": [
+      "effective tuple partition",
+      "enabled protocols"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "KX-02",
+    "b": "RT-03-fixed",
+    "differing_factors": [
+      "group membership",
+      "effective tuple partition",
+      "enabled protocols",
+      "DEFAULT expansion syntax"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "KX-02",
+    "b": "RT-03-cve",
+    "differing_factors": [
+      "group membership",
+      "enabled protocols",
+      "OpenSSL build",
+      "DEFAULT expansion syntax"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "KX-02",
+    "b": "KX-03",
+    "differing_factors": [
+      "common-group order",
+      "effective tuple partition"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "KX-02",
+    "b": "KX-04",
+    "differing_factors": [
+      "group membership"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "KX-02",
+    "b": "KX-05",
+    "differing_factors": [
+      "group membership"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "KX-02",
+    "b": "KX-02-t13",
+    "differing_factors": [
+      "enabled protocols"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "KX-02",
+    "b": "RT-02",
+    "differing_factors": [
+      "common-group order",
+      "effective tuple partition",
+      "enabled protocols"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "KX-02",
+    "b": "KX-03a",
+    "differing_factors": [
+      "common-group order"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "PV-01",
+    "b": "RT-01",
+    "differing_factors": [
+      "group membership",
+      "enabled protocols"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "PV-01",
+    "b": "RT-03-fixed",
+    "differing_factors": [
+      "group membership",
+      "enabled protocols",
+      "DEFAULT expansion syntax"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "PV-01",
+    "b": "RT-03-cve",
+    "differing_factors": [
+      "group membership",
+      "enabled protocols",
+      "OpenSSL build",
+      "DEFAULT expansion syntax"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "PV-01",
+    "b": "KX-03",
+    "differing_factors": [
+      "group membership",
+      "effective tuple partition",
+      "enabled protocols"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "PV-01",
+    "b": "KX-04",
+    "differing_factors": [
+      "group membership",
+      "enabled protocols"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "PV-01",
+    "b": "KX-05",
+    "differing_factors": [
+      "group membership",
+      "enabled protocols"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "PV-01",
+    "b": "KX-02-t13",
+    "differing_factors": [
+      "group membership",
+      "enabled protocols"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "PV-01",
+    "b": "RT-02",
+    "differing_factors": [
+      "group membership",
+      "common-group order",
+      "effective tuple partition",
+      "enabled protocols"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "PV-01",
+    "b": "KX-03a",
+    "differing_factors": [
+      "group membership",
+      "enabled protocols"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "RT-01",
+    "b": "RT-03-fixed",
+    "differing_factors": [
+      "group membership",
+      "DEFAULT expansion syntax"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "RT-01",
+    "b": "RT-03-cve",
+    "differing_factors": [
+      "group membership",
+      "effective tuple partition",
+      "OpenSSL build",
+      "DEFAULT expansion syntax"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "RT-01",
+    "b": "KX-03",
+    "differing_factors": [
+      "common-group order",
+      "effective tuple partition",
+      "enabled protocols"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "RT-01",
+    "b": "KX-04",
+    "differing_factors": [
+      "group membership",
+      "enabled protocols"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "RT-01",
+    "b": "KX-05",
+    "differing_factors": [
+      "group membership",
+      "enabled protocols"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "RT-01",
+    "b": "KX-02-t13",
+    "differing_factors": [
+      "effective tuple partition"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "RT-01",
+    "b": "RT-02",
+    "differing_factors": [
+      "common-group order",
+      "effective tuple partition"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "RT-01",
+    "b": "KX-03a",
+    "differing_factors": [
+      "common-group order",
+      "effective tuple partition",
+      "enabled protocols"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "RT-03-fixed",
+    "b": "RT-03-cve",
+    "differing_factors": [
+      "effective tuple partition",
+      "OpenSSL build"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "RT-03-fixed",
+    "b": "KX-03",
+    "differing_factors": [
+      "group membership",
+      "common-group order",
+      "effective tuple partition",
+      "enabled protocols",
+      "DEFAULT expansion syntax"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "RT-03-fixed",
+    "b": "KX-04",
+    "differing_factors": [
+      "group membership",
+      "enabled protocols",
+      "DEFAULT expansion syntax"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "RT-03-fixed",
+    "b": "KX-05",
+    "differing_factors": [
+      "group membership",
+      "enabled protocols",
+      "DEFAULT expansion syntax"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "RT-03-fixed",
+    "b": "KX-02-t13",
+    "differing_factors": [
+      "group membership",
+      "effective tuple partition",
+      "DEFAULT expansion syntax"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "RT-03-fixed",
+    "b": "RT-02",
+    "differing_factors": [
+      "group membership",
+      "common-group order",
+      "effective tuple partition",
+      "DEFAULT expansion syntax"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "RT-03-fixed",
+    "b": "KX-03a",
+    "differing_factors": [
+      "group membership",
+      "common-group order",
+      "effective tuple partition",
+      "enabled protocols",
+      "DEFAULT expansion syntax"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "RT-03-cve",
+    "b": "KX-03",
+    "differing_factors": [
+      "group membership",
+      "common-group order",
+      "effective tuple partition",
+      "enabled protocols",
+      "OpenSSL build",
+      "DEFAULT expansion syntax"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "RT-03-cve",
+    "b": "KX-04",
+    "differing_factors": [
+      "group membership",
+      "enabled protocols",
+      "OpenSSL build",
+      "DEFAULT expansion syntax"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "RT-03-cve",
+    "b": "KX-05",
+    "differing_factors": [
+      "group membership",
+      "enabled protocols",
+      "OpenSSL build",
+      "DEFAULT expansion syntax"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "RT-03-cve",
+    "b": "KX-02-t13",
+    "differing_factors": [
+      "group membership",
+      "OpenSSL build",
+      "DEFAULT expansion syntax"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "RT-03-cve",
+    "b": "RT-02",
+    "differing_factors": [
+      "group membership",
+      "common-group order",
+      "effective tuple partition",
+      "OpenSSL build",
+      "DEFAULT expansion syntax"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "RT-03-cve",
+    "b": "KX-03a",
+    "differing_factors": [
+      "group membership",
+      "common-group order",
+      "enabled protocols",
+      "OpenSSL build",
+      "DEFAULT expansion syntax"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "KX-03",
+    "b": "KX-04",
+    "differing_factors": [
+      "group membership"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "KX-03",
+    "b": "KX-05",
+    "differing_factors": [
+      "group membership",
+      "effective tuple partition"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "KX-03",
+    "b": "KX-02-t13",
+    "differing_factors": [
+      "common-group order",
+      "effective tuple partition",
+      "enabled protocols"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "KX-03",
+    "b": "RT-02",
+    "differing_factors": [
+      "common-group order",
+      "effective tuple partition",
+      "enabled protocols"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "KX-03",
+    "b": "KX-03a",
+    "differing_factors": [
+      "effective tuple partition"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "KX-04",
+    "b": "KX-05",
+    "differing_factors": [
+      "group membership"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "KX-04",
+    "b": "KX-02-t13",
+    "differing_factors": [
+      "group membership",
+      "enabled protocols"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "KX-04",
+    "b": "RT-02",
+    "differing_factors": [
+      "group membership",
+      "enabled protocols"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "KX-04",
+    "b": "KX-03a",
+    "differing_factors": [
+      "group membership"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "KX-05",
+    "b": "KX-02-t13",
+    "differing_factors": [
+      "group membership",
+      "enabled protocols"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "KX-05",
+    "b": "RT-02",
+    "differing_factors": [
+      "group membership",
+      "common-group order",
+      "effective tuple partition",
+      "enabled protocols"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "KX-05",
+    "b": "KX-03a",
+    "differing_factors": [
+      "group membership"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "KX-02-t13",
+    "b": "RT-02",
+    "differing_factors": [
+      "common-group order",
+      "effective tuple partition"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "KX-02-t13",
+    "b": "KX-03a",
+    "differing_factors": [
+      "common-group order",
+      "enabled protocols"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  },
+  {
+    "a": "RT-02",
+    "b": "KX-03a",
+    "differing_factors": [
+      "common-group order",
+      "effective tuple partition",
+      "enabled protocols"
+    ],
+    "effective_server_preference": {
+      "a": "off",
+      "b": "off"
+    }
+  }
+]

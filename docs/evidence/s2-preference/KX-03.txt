@@ -1,0 +1,25 @@
+# configuration file /etc/nginx/nginx.conf:
+# [P] Batch-2 design only; see manifests/endpoints_batch2.json. No handshake verified.
+worker_processes 1;
+error_log /dev/stderr info;
+events { worker_connections 64; }
+http {
+    access_log /dev/stdout;
+    ssl_session_cache off;      # [P] Full-handshake intent; validate in future captures
+    ssl_session_tickets off;
+    server {
+        listen 443 ssl;
+        server_name kx03.lab.test;
+        ssl_certificate     /certs/leaf.pem;
+        ssl_certificate_key /certs/leaf.key;
+        ssl_protocols TLSv1.2 TLSv1.3;
+        ssl_ecdh_curve X25519/X25519MLKEM768:prime256v1;
+
+        location / { return 200 "kx03\n"; }
+    }
+}
+
+
+--- stderr ---
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful

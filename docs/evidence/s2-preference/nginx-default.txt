@@ -1,0 +1,7 @@
+nginx-1.30.4/src/http/modules/ngx_http_ssl_module.c
+685:                          prev->session_timeout, 300);
+686: 
+687:     ngx_conf_merge_value(conf->prefer_server_ciphers,
+688:                          prev->prefer_server_ciphers, 0);
+689: 
+690:     ngx_conf_merge_value(conf->certificate_compression,

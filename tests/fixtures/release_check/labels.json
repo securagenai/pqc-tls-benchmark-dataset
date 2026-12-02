@@ -1,0 +1,23 @@
+[
+  {
+    "endpoint_id": "KX-01",
+    "profile": "P0",
+    "status": "confirmed",
+    "detail": [
+      "impls {'openssl': 3, 'go': 3}",
+      {
+        "tshark_coverage": {
+          "with": 6,
+          "without": 0
+        }
+      }
+    ],
+    "observed": [
+      "ok",
+      "TLSv1.3",
+      29,
+      false
+    ],
+    "n_handshakes": 6
+  }
+]

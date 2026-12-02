@@ -1,0 +1,5 @@
+--- /dev/null
++++ scanners/testssl.sh@3.2.5/build-v2/Dockerfile
+@@ -0,0 +1,2 @@
++FROM pqclab/testssl:3.2.5
++COPY trust/ /

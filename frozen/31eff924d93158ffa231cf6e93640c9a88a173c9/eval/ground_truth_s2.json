@@ -1,0 +1,307 @@
+{
+  "endpoints": {
+    "KX-01": {
+      "browser_like_outcome": "classical",
+      "classical_forced_by_hrr": "no",
+      "confirmed_profiles": [
+        "P0",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "hybrid_supported": "no",
+      "pq_pure_supported": "no",
+      "retry_behaviour": "not_applicable",
+      "tls12_handshake_succeeds": "yes",
+      "tls13_handshake_succeeds": "yes"
+    },
+    "KX-02": {
+      "browser_like_outcome": "hybrid",
+      "classical_forced_by_hrr": "no",
+      "confirmed_profiles": [
+        "P0",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "hybrid_supported": "yes",
+      "pq_pure_supported": "no",
+      "retry_behaviour": "accepts_classical_share",
+      "tls12_handshake_succeeds": "yes",
+      "tls13_handshake_succeeds": "yes"
+    },
+    "KX-02-t13": {
+      "browser_like_outcome": "hybrid",
+      "classical_forced_by_hrr": "no",
+      "confirmed_profiles": [
+        "P0",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "hybrid_supported": "yes",
+      "pq_pure_supported": "no",
+      "retry_behaviour": "accepts_classical_share",
+      "tls12_handshake_succeeds": "no",
+      "tls13_handshake_succeeds": "yes"
+    },
+    "KX-03": {
+      "browser_like_outcome": "classical",
+      "classical_forced_by_hrr": "no",
+      "confirmed_profiles": [
+        "P0",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "hybrid_supported": "yes",
+      "pq_pure_supported": "no",
+      "retry_behaviour": "accepts_classical_share",
+      "tls12_handshake_succeeds": "yes",
+      "tls13_handshake_succeeds": "yes"
+    },
+    "KX-03a": {
+      "browser_like_outcome": "hybrid",
+      "classical_forced_by_hrr": "no",
+      "confirmed_profiles": [
+        "P0",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "hybrid_supported": "yes",
+      "pq_pure_supported": "no",
+      "retry_behaviour": "accepts_classical_share",
+      "tls12_handshake_succeeds": "yes",
+      "tls13_handshake_succeeds": "yes"
+    },
+    "KX-04": {
+      "browser_like_outcome": "hybrid",
+      "classical_forced_by_hrr": "no",
+      "confirmed_profiles": [
+        "P0",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "hybrid_supported": "yes",
+      "pq_pure_supported": "no",
+      "retry_behaviour": "retries_to_hybrid",
+      "tls12_handshake_succeeds": "no",
+      "tls13_handshake_succeeds": "yes"
+    },
+    "KX-05": {
+      "browser_like_outcome": "classical",
+      "classical_forced_by_hrr": "no",
+      "confirmed_profiles": [
+        "P0",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "hybrid_supported": "no",
+      "pq_pure_supported": "yes",
+      "retry_behaviour": "not_applicable",
+      "tls12_handshake_succeeds": "yes",
+      "tls13_handshake_succeeds": "yes"
+    },
+    "PV-01": {
+      "browser_like_outcome": "fail",
+      "classical_forced_by_hrr": "not_applicable",
+      "confirmed_profiles": [
+        "P0",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "hybrid_supported": "no",
+      "pq_pure_supported": "no",
+      "retry_behaviour": "not_applicable",
+      "tls12_handshake_succeeds": "yes",
+      "tls13_handshake_succeeds": "no"
+    },
+    "RT-01": {
+      "browser_like_outcome": "hybrid",
+      "classical_forced_by_hrr": "no",
+      "confirmed_profiles": [
+        "P0",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "hybrid_supported": "yes",
+      "pq_pure_supported": "no",
+      "retry_behaviour": "retries_to_hybrid",
+      "tls12_handshake_succeeds": "no",
+      "tls13_handshake_succeeds": "yes"
+    },
+    "RT-02": {
+      "browser_like_outcome": "classical",
+      "classical_forced_by_hrr": "yes",
+      "confirmed_profiles": [
+        "P0",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "hybrid_supported": "yes",
+      "pq_pure_supported": "no",
+      "retry_behaviour": "accepts_classical_share",
+      "tls12_handshake_succeeds": "no",
+      "tls13_handshake_succeeds": "yes"
+    },
+    "RT-03-cve": {
+      "browser_like_outcome": "hybrid",
+      "classical_forced_by_hrr": "no",
+      "confirmed_profiles": [
+        "P0",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "hybrid_supported": "yes",
+      "pq_pure_supported": "no",
+      "retry_behaviour": "accepts_classical_share",
+      "tls12_handshake_succeeds": "no",
+      "tls13_handshake_succeeds": "yes"
+    },
+    "RT-03-fixed": {
+      "browser_like_outcome": "hybrid",
+      "classical_forced_by_hrr": "no",
+      "confirmed_profiles": [
+        "P0",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "hybrid_supported": "yes",
+      "pq_pure_supported": "no",
+      "retry_behaviour": "retries_to_hybrid",
+      "tls12_handshake_succeeds": "no",
+      "tls13_handshake_succeeds": "yes"
+    }
+  },
+  "not_observable": {
+    "configured_protocols": {
+      "scored": false
+    },
+    "software_defect": {
+      "scored": false
+    }
+  },
+  "row_sources": {
+    "KX-01/P0": "m7",
+    "KX-01/P1": "m7",
+    "KX-01/P2": "m7",
+    "KX-01/P3": "m7",
+    "KX-01/P4": "m8b-2",
+    "KX-01/P5": "m7",
+    "KX-02-t13/P0": "m8b-2",
+    "KX-02-t13/P1": "m8b-2",
+    "KX-02-t13/P2": "m8b-2",
+    "KX-02-t13/P3": "m8b-2",
+    "KX-02-t13/P4": "m8b-2",
+    "KX-02-t13/P5": "m8b-2",
+    "KX-02/P0": "m7",
+    "KX-02/P1": "m7",
+    "KX-02/P2": "m7",
+    "KX-02/P3": "m7",
+    "KX-02/P4": "m8b-2",
+    "KX-02/P5": "m7",
+    "KX-03/P0": "m8b-2",
+    "KX-03/P1": "m8b-2",
+    "KX-03/P2": "m8b-2",
+    "KX-03/P3": "m8b-2",
+    "KX-03/P4": "m8b-2",
+    "KX-03/P5": "m8b-2",
+    "KX-03a/P0": "m8b-2",
+    "KX-03a/P1": "m8b-2",
+    "KX-03a/P2": "m8b-2",
+    "KX-03a/P3": "m8b-2",
+    "KX-03a/P4": "m8b-2",
+    "KX-03a/P5": "m8b-2",
+    "KX-04/P0": "m8b-2",
+    "KX-04/P1": "m8b-2",
+    "KX-04/P2": "m8b-2",
+    "KX-04/P3": "m8b-2",
+    "KX-04/P4": "m8b-2",
+    "KX-04/P5": "m8b-2",
+    "KX-05/P0": "m8b-2",
+    "KX-05/P1": "m8b-2",
+    "KX-05/P2": "m8b-2",
+    "KX-05/P3": "m8b-2",
+    "KX-05/P4": "m8b-2",
+    "KX-05/P5": "m8b-2",
+    "PV-01/P0": "m7",
+    "PV-01/P1": "m7",
+    "PV-01/P2": "m7",
+    "PV-01/P3": "m7",
+    "PV-01/P4": "m8b-2",
+    "PV-01/P5": "m7",
+    "RT-01/P0": "m7",
+    "RT-01/P1": "m7",
+    "RT-01/P2": "m7",
+    "RT-01/P3": "m7",
+    "RT-01/P4": "m8b-2",
+    "RT-01/P5": "m7",
+    "RT-02/P0": "m8b-2",
+    "RT-02/P1": "m8b-2",
+    "RT-02/P2": "m8b-2",
+    "RT-02/P3": "m8b-2",
+    "RT-02/P4": "m8b-2",
+    "RT-02/P5": "m8b-2",
+    "RT-03-cve/P0": "m7",
+    "RT-03-cve/P1": "m7",
+    "RT-03-cve/P2": "m7",
+    "RT-03-cve/P3": "m7",
+    "RT-03-cve/P4": "m8b-2",
+    "RT-03-cve/P5": "m7",
+    "RT-03-fixed/P0": "m7",
+    "RT-03-fixed/P1": "m7",
+    "RT-03-fixed/P2": "m7",
+    "RT-03-fixed/P3": "m7",
+    "RT-03-fixed/P4": "m8b-2",
+    "RT-03-fixed/P5": "m7"
+  },
+  "schema_version": "S2-a.2",
+  "scope": "Twelve endpoints; catalogue-bounded absence, not universal absence.",
+  "selection": "M7 for Batch-1 P0/P1/P2/P3/P5; m8b-2 for all P4 and all Batch-2 rows.",
+  "sources": {
+    "m7": {
+      "archive": "runs/m7.tar.gz",
+      "archive_sha256": "743624a0b92de997a052d2cc05f91bed7a00fe097864c67b721bce3a5a59035f",
+      "labels": "runs/m7/labels.jsonl",
+      "labels_sha256": "814a991c5185c8210b3d584e6edfac7d6ada04ad998734d561c7bcc6a54444fd"
+    },
+    "m8b-2": {
+      "archive": "runs/m8b-2.tar.gz",
+      "archive_sha256": "05385e7cb5ca382e417911c551f409ee1f0b10dff62b30570fd4ed3dd33dd721",
+      "labels": "runs/m8b-2/labels.jsonl",
+      "labels_sha256": "69049a20a676042623f685c00e1acd45dfb52694cde0bb3aac775315b93bb6ec"
+    }
+  }
+}

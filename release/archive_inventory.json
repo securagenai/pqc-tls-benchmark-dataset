@@ -1,0 +1,54 @@
+{
+  "m7.tar.gz": {
+    "bytes": 593130,
+    "sha256": "743624a0b92de997a052d2cc05f91bed7a00fe097864c67b721bce3a5a59035f"
+  },
+  "m8b-2.tar.gz": {
+    "bytes": 1368521,
+    "sha256": "05385e7cb5ca382e417911c551f409ee1f0b10dff62b30570fd4ed3dd33dd721"
+  },
+  "s1c.tar.gz": {
+    "bytes": 68531,
+    "sha256": "0b269510d5b4e87efa070a9170a1c66c3bb677e19f2e5872b7fcd6a4e65e482c"
+  },
+  "s1c_rescore.tar.gz": {
+    "bytes": 85057,
+    "sha256": "127e2b1f586b9369d94086b885674b53e7b2376c096ce2547c94d8862cdc166b"
+  },
+  "s2b.tar.gz": {
+    "bytes": 14020158,
+    "sha256": "c3da356152c23ad1456c81e7704bce6b00af77ff6a03a5bbdcbb0240ddae46f0"
+  },
+  "s2b-scoring-review.tar.gz": {
+    "bytes": 14157363,
+    "sha256": "5798474f21c31e2e7b845ec1a47fa6825fdc69eb383a634e90f88aad82e0879a"
+  },
+  "s2b-final.tar.gz": {
+    "bytes": 14331750,
+    "sha256": "6f7a290bc50e0deff2c8a8695b986ccd1efc20df0d14734b2201d08f60f995a7"
+  },
+  "m4.tar.gz": {
+    "bytes": 582240,
+    "sha256": "ce44096b81f744d3d70628149d751719d3b8d42c289063c4c607fba06b8603d5"
+  },
+  "m8b-1.tar.gz": {
+    "bytes": 1402936,
+    "sha256": "82c615ed88c8b91496cd7d9f94a627535dfcb4e511ef2c2fc83e13bf7d1aa104"
+  },
+  "m9-currency-1.tar.gz": {
+    "bytes": 1334669,
+    "sha256": "95443288695965687b2a9731ffebf3ef9c64e587524a53332e7837d632a72c30"
+  },
+  "m9-currency-2.tar.gz": {
+    "bytes": 1329082,
+    "sha256": "39b265c720c49abb07bfde9fb9693d4b167d8a04f49b0c002787079868ea9f64"
+  },
+  "s3_sslyze631.tar.gz": {
+    "bytes": 5486772,
+    "sha256": "4e5353279dbb6b5318ec09ef6638f95f4a02ff1f58a04ae17de845983513a67d"
+  },
+  "s3_currency_scanners.tar.gz": {
+    "bytes": 8619989,
+    "sha256": "25a1e21affd0b610cee8a9bf46d27c55b6084e70e30490a983790ad1964b1bd6"
+  }
+}

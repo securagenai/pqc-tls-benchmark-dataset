@@ -1,0 +1,11 @@
+{
+  "format_version": 1,
+  "supplementary": {
+    "command": "make replay-newer",
+    "catalogue": "eval/supplementary_archives.json",
+    "freeze": "eval/newer_versions_freeze.json",
+    "expected": "eval/newer_versions_20261118",
+    "scope": "108 invocations, 1512 score rows and three lossless per-rule views; offline only",
+    "public_copy_proof": "Fresh-copy commands, seal and measured counts are recorded in docs/validation_summary.md."
+  }
+}

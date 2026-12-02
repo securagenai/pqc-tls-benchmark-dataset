@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "semantic-v1 repetition",
+  "type": "object",
+  "properties": {
+    "rep": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "score": {
+      "enum": [
+        "correct",
+        "wrong",
+        "abstained",
+        "derived",
+        "unlinked",
+        "unstable",
+        "descriptive_only",
+        "excluded",
+        "not_scored"
+      ]
+    },
+    "status": {
+      "enum": [
+        "correct",
+        "wrong",
+        "abstained",
+        "derived",
+        "unlinked",
+        "unstable",
+        "descriptive_only",
+        "excluded"
+      ]
+    },
+    "answer": {
+      "$ref": "answer.schema.json"
+    },
+    "attribution": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "enum": [
+            "environment",
+            "interpretation"
+          ]
+        },
+        {
+          "type": "object",
+          "properties": {
+            "cause": {
+              "enum": [
+                "scanner",
+                "environment",
+                "unattributed"
+              ]
+            },
+            "scored_by": {
+              "enum": [
+                null,
+                "explicit claim",
+                "lenient policy",
+                "strict omission policy"
+              ]
+            },
+            "supporting_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "cause",
+            "scored_by"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "evidence_basis": {
+      "enum": [
+        "explicit",
+        "inventory_omission",
+        "derived",
+        "absent",
+        "execution_failure"
+      ]
+    },
+    "connection": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "evidence": {
+      "type": "string"
+    },
+    "reason": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "rep",
+    "score",
+    "answer"
+  ],
+  "additionalProperties": false
+}

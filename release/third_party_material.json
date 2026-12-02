@@ -1,0 +1,18 @@
+[
+  {
+    "tool": "sslscan",
+    "version": "2.2.3",
+    "license": "GPL-3.0",
+    "upstream": "https://github.com/rbsec/sslscan/tree/2.2.3",
+    "license_sha256": "8c75a9231db8906865e29706ed63aad18fd918c92c15dbefbb13c25fe42850b4",
+    "directory": "scanners/sslscan@2.2.3/build"
+  },
+  {
+    "tool": "testssl.sh",
+    "version": "3.2.5",
+    "license": "GPL-2.0",
+    "upstream": "https://github.com/testssl/testssl.sh/tree/v3.2.5",
+    "license_sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+    "directory": "scanners/testssl.sh@3.2.5/build"
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "version": "0.3.0",
+  "commit": "ea660e0a4d5d31e33a63db1b62c8fe582a982350",
+  "tree": "9992471b252300aedf49d6f398fa8542ec0aca86",
+  "crate_sha256": "daad59bb35e01337bf8760a55b340c2fc1ef40775b3404e81a197d0754ee63c1",
+  "published_utc": "2026-11-20T17:03:38Z",
+  "image_id": "sha256:79c02dd253546d4405f7c4507222911ffe5c4e51f13d76912de0e83889dfec3d",
+  "server_images": {
+    "3.5.7": "sha256:3f67fed547a9b11ed5551dcd1b6f31b65d89bfa0076bba1cd1cd1b2fc6d03681",
+    "3.5.5": "sha256:69068cf9232738d1ffbc079a367be6e02678e959dcf510cee100f8081cdcd7cc"
+  },
+  "capture_image_id": "sha256:e92410dc57455f5761c3dc099b7f52cc3894379f9ee18787b2d8dff6574191a6",
+  "configurations": {
+    "default": [],
+    "ca-file": [
+      "--ca-file",
+      "/usr/local/share/ca-certificates/pqclab.crt"
+    ]
+  },
+  "files": {
+    "docs/pqaudit_030_specification.md": "6cf69d0580cddd99c9a3628aed0632f9808bce063ef7c024ba80743d2341acc9",
+    "eval/ground_truth_s2.json": "683316218aeb8fcc590dbb26d1e82b47c1bec3e92be484e86d9d915ad5094fdd",
+    "tools/evaluate_s2_versions.py": "9b7049fc80f8cd5a0e0b09f055104a61e616ab7773c24da89c87c5d76f17c305",
+    "tools/parse_scanner.py": "08c903ad71d62d4ab7f118c4b9d446870fa9789266ea93fd350a73ae6c432101",
+    "tools/parse_scanner_v3.py": "50db17c838f43a95acce1947675e1eb64c45db45d75a650d00966b6337afc0ae",
+    "tools/parse_scanner_v32.py": "a57eb063425658a1f39e88611eb3235e47d5006874780f6d18d311e559ed4153",
+    "tools/pqaudit_030_adapter.py": "26808a7c844fcaf1a40130039db3e489d84f479733eb20ec6932446bdacdfc86",
+    "tools/rescore_s2_b1.py": "85c59d14ebc3be9ea8d87aed3bc5b7fe3d592efac19b28bb4c2a444a62bdf40c",
+    "tools/scanner_adapters/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tools/scanner_adapters/common.py": "e5e5cd7fed449fba7af0f8cbceaf5d76f6d7894fa603ec3d18ef4a1548a1f56c",
+    "tools/scanner_adapters/pqaudit.py": "85335e4521fc00fc9d373278ad0f1b52f20a41105ef6689b53a0fcbc7e29e867",
+    "tools/scanner_adapters/sslscan.py": "3e93e3de3c4a30885902a946e56501cd9ff7d41a19fcd347ed281e48fa4ad3e1",
+    "tools/scanner_adapters/sslyze.py": "a0573dc186f799deb8cc729163411951e89b120946d93e2215a722a4f250eb43",
+    "tools/scanner_adapters/testssl.py": "b9f2154e8c290ee67e58a9afbe167aac4f97532c260d524824d06d0c6d19fa94",
+    "tools/scanner_connections.py": "686122fdccc7ca355b6c7b757fce8ffb185e0eb7f0e7cf27254b7636caba054a",
+    "tools/score_scanners_s2.py": "e8650e56a0e254fbdfea6d35a4108fbadf4fa5c5918241939961d1dfb6b15706"
+  }
+}

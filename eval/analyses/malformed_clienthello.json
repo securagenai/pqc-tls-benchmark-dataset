@@ -1,0 +1,3456 @@
+{
+  "classification": "source-matched capture analysis",
+  "schema_version": "strict-clienthello-partition.1",
+  "source_sha256": "353f32f5ed6d3e983382ff3eb22149d76f46cccb5ecbc690cf00830db2dfe1f1",
+  "source_block_hex": "000a00180016001700190018001d001e0100010101020103010411ec6399",
+  "source_group_ids": [
+    23,
+    25,
+    24,
+    29,
+    30,
+    256,
+    257,
+    258,
+    259,
+    260,
+    4588,
+    25497
+  ],
+  "captures": [
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/KX-01/rep1/traffic.pcap",
+      "capture_sha256": "91c11041d540ef4253ff39deb9c1b99edc9ca901129d1317fa0466ae2cda3180",
+      "endpoint": "KX-01",
+      "rep": "rep1",
+      "client": "10.211.0.16:56590",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1477,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 18,
+          "available_bytes": 1381
+        },
+        {
+          "offset": 114,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 122,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 126,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 178,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 206,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 261,
+          "type": 42689,
+          "declared_length": 33451,
+          "available_bytes": 1212,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 178,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    },
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/KX-01/rep2/traffic.pcap",
+      "capture_sha256": "ec2e4fc99f24adaa915fe3aeeccf373cab74be14ef38435585e365fa755bf33c",
+      "endpoint": "KX-01",
+      "rep": "rep2",
+      "client": "10.211.0.16:57616",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1477,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 18,
+          "available_bytes": 1381
+        },
+        {
+          "offset": 114,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 122,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 126,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 178,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 206,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 261,
+          "type": 17295,
+          "declared_length": 19857,
+          "available_bytes": 1212,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 178,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    },
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/KX-01/rep3/traffic.pcap",
+      "capture_sha256": "2fc02282b9554fe871de7cff708eda3ae0b67be597a6e77bb6906478be40f8e6",
+      "endpoint": "KX-01",
+      "rep": "rep3",
+      "client": "10.211.0.16:55604",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1477,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 18,
+          "available_bytes": 1381
+        },
+        {
+          "offset": 114,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 122,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 126,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 178,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 206,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 261,
+          "type": 55330,
+          "declared_length": 12684,
+          "available_bytes": 1212,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 178,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    },
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/KX-02/rep1/traffic.pcap",
+      "capture_sha256": "e6a2d525b270dc52bca92c8ad47642c231bf7da11e32ebf35bcdcaf740854720",
+      "endpoint": "KX-02",
+      "rep": "rep1",
+      "client": "10.211.0.16:54578",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1477,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 18,
+          "available_bytes": 1381
+        },
+        {
+          "offset": 114,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 122,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 126,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 178,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 206,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 261,
+          "type": 30509,
+          "declared_length": 9353,
+          "available_bytes": 1212,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 178,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    },
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/KX-02/rep2/traffic.pcap",
+      "capture_sha256": "d4d4ee6f1742836c7f6e6850bd36db944f9fb0e20e8a06f8f2f0d021de569a34",
+      "endpoint": "KX-02",
+      "rep": "rep2",
+      "client": "10.211.0.16:55606",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1477,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 18,
+          "available_bytes": 1381
+        },
+        {
+          "offset": 114,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 122,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 126,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 178,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 206,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 261,
+          "type": 1595,
+          "declared_length": 57002,
+          "available_bytes": 1212,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 178,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    },
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/KX-02/rep3/traffic.pcap",
+      "capture_sha256": "9f6d19690a51b901ca26cd753b3242eabd9d783d5b0cd1d40f4c4bfe39325575",
+      "endpoint": "KX-02",
+      "rep": "rep3",
+      "client": "10.211.0.16:56686",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1477,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 18,
+          "available_bytes": 1381
+        },
+        {
+          "offset": 114,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 122,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 126,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 178,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 206,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 261,
+          "type": 31867,
+          "declared_length": 21413,
+          "available_bytes": 1212,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 178,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    },
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/KX-02-t13/rep1/traffic.pcap",
+      "capture_sha256": "012b99af5dd4301ffefd93f9d41bfb2d24e6d81c5be358113f630ad4929baa4f",
+      "endpoint": "KX-02-t13",
+      "rep": "rep1",
+      "client": "10.211.0.16:41170",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1480,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 21,
+          "available_bytes": 1384
+        },
+        {
+          "offset": 117,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 125,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 129,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 181,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 209,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 264,
+          "type": 9004,
+          "declared_length": 1052,
+          "available_bytes": 1212
+        },
+        {
+          "offset": 1320,
+          "type": 22638,
+          "declared_length": 57016,
+          "available_bytes": 156,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 181,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    },
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/KX-02-t13/rep2/traffic.pcap",
+      "capture_sha256": "4125465067fb23ac77170aaed078a713d2b043028663bbd54e038e8e6223b8c1",
+      "endpoint": "KX-02-t13",
+      "rep": "rep2",
+      "client": "10.211.0.16:41810",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1480,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 21,
+          "available_bytes": 1384
+        },
+        {
+          "offset": 117,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 125,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 129,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 181,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 209,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 264,
+          "type": 17204,
+          "declared_length": 58997,
+          "available_bytes": 1212,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 181,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    },
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/KX-02-t13/rep3/traffic.pcap",
+      "capture_sha256": "11e2ef3710a98adf0881542d2dadac0cdca584a52a0ce456b27818b1e9132068",
+      "endpoint": "KX-02-t13",
+      "rep": "rep3",
+      "client": "10.211.0.16:42446",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1480,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 21,
+          "available_bytes": 1384
+        },
+        {
+          "offset": 117,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 125,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 129,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 181,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 209,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 264,
+          "type": 6496,
+          "declared_length": 40183,
+          "available_bytes": 1212,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 181,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    },
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/KX-03/rep1/traffic.pcap",
+      "capture_sha256": "87ad189d59de5023530ad859b15dd195cbb831090732938cac4096951f3d51a6",
+      "endpoint": "KX-03",
+      "rep": "rep1",
+      "client": "10.211.0.16:43914",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1477,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 18,
+          "available_bytes": 1381
+        },
+        {
+          "offset": 114,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 122,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 126,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 178,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 206,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 261,
+          "type": 50976,
+          "declared_length": 28778,
+          "available_bytes": 1212,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 178,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    },
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/KX-03/rep2/traffic.pcap",
+      "capture_sha256": "33e308408d9e4ad2d740f536cbefcb26c286e926b5741694c9b3b9004de2fcdf",
+      "endpoint": "KX-03",
+      "rep": "rep2",
+      "client": "10.211.0.16:44942",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1477,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 18,
+          "available_bytes": 1381
+        },
+        {
+          "offset": 114,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 122,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 126,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 178,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 206,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 261,
+          "type": 59004,
+          "declared_length": 19395,
+          "available_bytes": 1212,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 178,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    },
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/KX-03/rep3/traffic.pcap",
+      "capture_sha256": "f88e95cac4e4244cb4a37d961284bdccfe975279fda6489e58687ae937d17ac7",
+      "endpoint": "KX-03",
+      "rep": "rep3",
+      "client": "10.211.0.16:45942",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1477,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 18,
+          "available_bytes": 1381
+        },
+        {
+          "offset": 114,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 122,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 126,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 178,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 206,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 261,
+          "type": 5150,
+          "declared_length": 11336,
+          "available_bytes": 1212,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 178,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    },
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/KX-03a/rep1/traffic.pcap",
+      "capture_sha256": "ff6e037a4dc0029c009f8e341f463ad864e880eef6edad49a1beb7c24f50d67a",
+      "endpoint": "KX-03a",
+      "rep": "rep1",
+      "client": "10.211.0.16:36100",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1478,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 19,
+          "available_bytes": 1382
+        },
+        {
+          "offset": 115,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 123,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 127,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 179,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 207,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 262,
+          "type": 3112,
+          "declared_length": 20833,
+          "available_bytes": 1212,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 179,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    },
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/KX-03a/rep2/traffic.pcap",
+      "capture_sha256": "d3b471039d55f267262589c80c195975aea6cae1dbe2021fe9e505e34bcdf3be",
+      "endpoint": "KX-03a",
+      "rep": "rep2",
+      "client": "10.211.0.16:52194",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1478,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 19,
+          "available_bytes": 1382
+        },
+        {
+          "offset": 115,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 123,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 127,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 179,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 207,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 262,
+          "type": 42837,
+          "declared_length": 7234,
+          "available_bytes": 1212,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 179,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    },
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/KX-03a/rep3/traffic.pcap",
+      "capture_sha256": "99daf74a6c140005b4b963d158e9ae4cd67ee430ffa0024b1a8148510611f1ed",
+      "endpoint": "KX-03a",
+      "rep": "rep3",
+      "client": "10.211.0.16:53302",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1478,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 19,
+          "available_bytes": 1382
+        },
+        {
+          "offset": 115,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 123,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 127,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 179,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 207,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 262,
+          "type": 62552,
+          "declared_length": 6938,
+          "available_bytes": 1212,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 179,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    },
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/KX-04/rep1/traffic.pcap",
+      "capture_sha256": "f86aeb7be613b581df62997850f0f48f68f823db8ed621a95944834ea81d4a03",
+      "endpoint": "KX-04",
+      "rep": "rep1",
+      "client": "10.211.0.16:39994",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1477,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 18,
+          "available_bytes": 1381
+        },
+        {
+          "offset": 114,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 122,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 126,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 178,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 206,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 261,
+          "type": 46194,
+          "declared_length": 65287,
+          "available_bytes": 1212,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 178,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    },
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/KX-04/rep2/traffic.pcap",
+      "capture_sha256": "23c4b95b48002c61e0bcc893e1bd3554ef9a27bac83174103e832e8ba2a06495",
+      "endpoint": "KX-04",
+      "rep": "rep2",
+      "client": "10.211.0.16:40522",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1477,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 18,
+          "available_bytes": 1381
+        },
+        {
+          "offset": 114,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 122,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 126,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 178,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 206,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 261,
+          "type": 35745,
+          "declared_length": 47668,
+          "available_bytes": 1212,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 178,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    },
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/KX-04/rep3/traffic.pcap",
+      "capture_sha256": "6c279ddf4f6e35dcd3ed37258ee1d43f6b91716007641c2e7474ea89431d0b69",
+      "endpoint": "KX-04",
+      "rep": "rep3",
+      "client": "10.211.0.16:52530",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1477,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 18,
+          "available_bytes": 1381
+        },
+        {
+          "offset": 114,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 122,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 126,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 178,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 206,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 261,
+          "type": 38556,
+          "declared_length": 47399,
+          "available_bytes": 1212,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 178,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    },
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/KX-05/rep1/traffic.pcap",
+      "capture_sha256": "c1fe4f704c1a048c4f19aa71e8f4a58f19129e44bbc747cf8f2e2c79ea742eed",
+      "endpoint": "KX-05",
+      "rep": "rep1",
+      "client": "10.211.0.16:58192",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1477,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 18,
+          "available_bytes": 1381
+        },
+        {
+          "offset": 114,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 122,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 126,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 178,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 206,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 261,
+          "type": 43806,
+          "declared_length": 23142,
+          "available_bytes": 1212,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 178,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    },
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/KX-05/rep2/traffic.pcap",
+      "capture_sha256": "02fdde5621f91e22c326647e338871915104d47a7e0ae10982a2c8f84aac0ce1",
+      "endpoint": "KX-05",
+      "rep": "rep2",
+      "client": "10.211.0.16:59268",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1477,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 18,
+          "available_bytes": 1381
+        },
+        {
+          "offset": 114,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 122,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 126,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 178,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 206,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 261,
+          "type": 14948,
+          "declared_length": 23925,
+          "available_bytes": 1212,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 178,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    },
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/KX-05/rep3/traffic.pcap",
+      "capture_sha256": "8fb45ed2b352de0dc8e2a7ff9372ba81a78018a5939180f06fa24dbe1ceff23f",
+      "endpoint": "KX-05",
+      "rep": "rep3",
+      "client": "10.211.0.16:60308",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1477,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 18,
+          "available_bytes": 1381
+        },
+        {
+          "offset": 114,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 122,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 126,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 178,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 206,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 261,
+          "type": 16702,
+          "declared_length": 40513,
+          "available_bytes": 1212,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 178,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    },
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/PV-01/rep1/traffic.pcap",
+      "capture_sha256": "80e8b8ec75c9acd047c083bf37117186285990c8c969100431e9c9b676ff2145",
+      "endpoint": "PV-01",
+      "rep": "rep1",
+      "client": "10.211.0.16:34298",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1477,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 18,
+          "available_bytes": 1381
+        },
+        {
+          "offset": 114,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 122,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 126,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 178,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 206,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 261,
+          "type": 33287,
+          "declared_length": 42232,
+          "available_bytes": 1212,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 178,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    },
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/PV-01/rep2/traffic.pcap",
+      "capture_sha256": "7701a4b7c49bbe9c3ce009e30579bbb1717559062212b7d4fbcaf31a892983c1",
+      "endpoint": "PV-01",
+      "rep": "rep2",
+      "client": "10.211.0.16:34794",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1477,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 18,
+          "available_bytes": 1381
+        },
+        {
+          "offset": 114,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 122,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 126,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 178,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 206,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 261,
+          "type": 25205,
+          "declared_length": 45409,
+          "available_bytes": 1212,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 178,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    },
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/PV-01/rep3/traffic.pcap",
+      "capture_sha256": "c018371de2c96a70ec22f6c889c70cb24466339039fb32e7a1ceda86da66102f",
+      "endpoint": "PV-01",
+      "rep": "rep3",
+      "client": "10.211.0.16:35278",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1477,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 18,
+          "available_bytes": 1381
+        },
+        {
+          "offset": 114,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 122,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 126,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 178,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 206,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 261,
+          "type": 29969,
+          "declared_length": 52965,
+          "available_bytes": 1212,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 178,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    },
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/RT-01/rep1/traffic.pcap",
+      "capture_sha256": "10ae8ad2cc8bffb4a01b226036f4b511522e49ea31f04e881f09bf20685dc830",
+      "endpoint": "RT-01",
+      "rep": "rep1",
+      "client": "10.211.0.16:48192",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1477,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 18,
+          "available_bytes": 1381
+        },
+        {
+          "offset": 114,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 122,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 126,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 178,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 206,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 261,
+          "type": 46757,
+          "declared_length": 48280,
+          "available_bytes": 1212,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 178,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    },
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/RT-01/rep2/traffic.pcap",
+      "capture_sha256": "5ec6060b7208ed7cb5ef4a18882355df66ed1787c6cbb5fdd4aace3ded304322",
+      "endpoint": "RT-01",
+      "rep": "rep2",
+      "client": "10.211.0.16:43040",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1477,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 18,
+          "available_bytes": 1381
+        },
+        {
+          "offset": 114,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 122,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 126,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 178,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 206,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 261,
+          "type": 6800,
+          "declared_length": 34760,
+          "available_bytes": 1212,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 178,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    },
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/RT-01/rep3/traffic.pcap",
+      "capture_sha256": "bcea8eca74e44dad45b0c9ee012bca9d25536fc8d973d1f512dc86db3ac7999a",
+      "endpoint": "RT-01",
+      "rep": "rep3",
+      "client": "10.211.0.16:43754",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1477,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 18,
+          "available_bytes": 1381
+        },
+        {
+          "offset": 114,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 122,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 126,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 178,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 206,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 261,
+          "type": 28863,
+          "declared_length": 16156,
+          "available_bytes": 1212,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 178,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    },
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/RT-02/rep1/traffic.pcap",
+      "capture_sha256": "61da4709899dbd78e88af9fb57ccf2c01931713b7a7fe8fa99a2d15d76a800ab",
+      "endpoint": "RT-02",
+      "rep": "rep1",
+      "client": "10.211.0.16:51140",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1477,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 18,
+          "available_bytes": 1381
+        },
+        {
+          "offset": 114,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 122,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 126,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 178,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 206,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 261,
+          "type": 42024,
+          "declared_length": 57848,
+          "available_bytes": 1212,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 178,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    },
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/RT-02/rep2/traffic.pcap",
+      "capture_sha256": "766c7c8964b07b23e7e756794eff3b53bef913f05d60320db7c88e2c90fd50a7",
+      "endpoint": "RT-02",
+      "rep": "rep2",
+      "client": "10.211.0.16:35712",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1477,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 18,
+          "available_bytes": 1381
+        },
+        {
+          "offset": 114,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 122,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 126,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 178,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 206,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 261,
+          "type": 23625,
+          "declared_length": 21142,
+          "available_bytes": 1212,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 178,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    },
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/RT-02/rep3/traffic.pcap",
+      "capture_sha256": "dd68d4297ceee698e2f59252b78e29b657be9b81032aee5dd82065e8f61d91a3",
+      "endpoint": "RT-02",
+      "rep": "rep3",
+      "client": "10.211.0.16:36294",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1477,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 18,
+          "available_bytes": 1381
+        },
+        {
+          "offset": 114,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 122,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 126,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 178,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 206,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 261,
+          "type": 5461,
+          "declared_length": 12067,
+          "available_bytes": 1212,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 178,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    },
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/RT-03-cve/rep1/traffic.pcap",
+      "capture_sha256": "e6fb17770207bcf986d4fc8e3298d40b0473fe377645c5a1a03382e76bfbb56c",
+      "endpoint": "RT-03-cve",
+      "rep": "rep1",
+      "client": "10.211.0.16:40424",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1478,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 19,
+          "available_bytes": 1382
+        },
+        {
+          "offset": 115,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 123,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 127,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 179,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 207,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 262,
+          "type": 17990,
+          "declared_length": 49131,
+          "available_bytes": 1212,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 179,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    },
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/RT-03-cve/rep2/traffic.pcap",
+      "capture_sha256": "904fa6576217355eab2073906df30813acf722b3530752595c3781779c672bdc",
+      "endpoint": "RT-03-cve",
+      "rep": "rep2",
+      "client": "10.211.0.16:41022",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1478,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 19,
+          "available_bytes": 1382
+        },
+        {
+          "offset": 115,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 123,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 127,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 179,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 207,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 262,
+          "type": 2050,
+          "declared_length": 65271,
+          "available_bytes": 1212,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 179,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    },
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/RT-03-cve/rep3/traffic.pcap",
+      "capture_sha256": "af6a2c808c36ebd457538e976e6d68b404ee3139abd65f02eedcdfd0a32674bd",
+      "endpoint": "RT-03-cve",
+      "rep": "rep3",
+      "client": "10.211.0.16:41592",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1478,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 19,
+          "available_bytes": 1382
+        },
+        {
+          "offset": 115,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 123,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 127,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 179,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 207,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 262,
+          "type": 60623,
+          "declared_length": 46884,
+          "available_bytes": 1212,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 179,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    },
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/RT-03-fixed/rep1/traffic.pcap",
+      "capture_sha256": "73d472d5ac01136db7fbb9502ce2c65b40004f1812d1982ca31719ceab2f7c77",
+      "endpoint": "RT-03-fixed",
+      "rep": "rep1",
+      "client": "10.211.0.16:45098",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1478,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 19,
+          "available_bytes": 1382
+        },
+        {
+          "offset": 115,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 123,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 127,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 179,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 207,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 262,
+          "type": 17682,
+          "declared_length": 38827,
+          "available_bytes": 1212,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 179,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    },
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/RT-03-fixed/rep2/traffic.pcap",
+      "capture_sha256": "81ab86d2ecb3b83c5f98660a1559c1baf50050c646adcc5f3337aa308b3257bc",
+      "endpoint": "RT-03-fixed",
+      "rep": "rep2",
+      "client": "10.211.0.16:45640",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1478,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 19,
+          "available_bytes": 1382
+        },
+        {
+          "offset": 115,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 123,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 127,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 179,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 207,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 262,
+          "type": 41880,
+          "declared_length": 51239,
+          "available_bytes": 1212,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 179,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    },
+    {
+      "capture": "runs/s2b/raw/sslscan@2.2.3/RT-03-fixed/rep3/traffic.pcap",
+      "capture_sha256": "2de6e8bfc27858d954c3a711d340149b67844c1f7906d418159577d1895c5fdc",
+      "endpoint": "RT-03-fixed",
+      "rep": "rep3",
+      "client": "10.211.0.16:39312",
+      "source_block_matches": true,
+      "record_complete": true,
+      "outer_lengths_consistent": true,
+      "record_bytes": 1478,
+      "extensions": [
+        {
+          "offset": 92,
+          "type": 0,
+          "declared_length": 19,
+          "available_bytes": 1382
+        },
+        {
+          "offset": 115,
+          "type": 11,
+          "declared_length": 4,
+          "available_bytes": 1359
+        },
+        {
+          "offset": 123,
+          "type": 35,
+          "declared_length": 0,
+          "available_bytes": 1351
+        },
+        {
+          "offset": 127,
+          "type": 13,
+          "declared_length": 48,
+          "available_bytes": 1347
+        },
+        {
+          "offset": 179,
+          "type": 10,
+          "declared_length": 24,
+          "available_bytes": 1295,
+          "list_length": 22,
+          "declared_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "following_bytes": "6399003304ea04e8",
+          "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+        },
+        {
+          "offset": 207,
+          "type": 25497,
+          "declared_length": 51,
+          "available_bytes": 1267
+        },
+        {
+          "offset": 262,
+          "type": 16773,
+          "declared_length": 15449,
+          "available_bytes": 1212,
+          "overrun": true
+        }
+      ],
+      "groups": {
+        "offset": 179,
+        "type": 10,
+        "declared_length": 24,
+        "available_bytes": 1295,
+        "list_length": 22,
+        "declared_groups": [
+          23,
+          25,
+          24,
+          29,
+          30,
+          256,
+          257,
+          258,
+          259,
+          260,
+          4588
+        ],
+        "following_bytes": "6399003304ea04e8",
+        "source_block": "000a00180016001700190018001d001e0100010101020103010411ec6399"
+      },
+      "known_length_defect": true
+    }
+  ],
+  "sslscan_partition": {
+    "total": 3144,
+    "listed": 3036,
+    "no_parsed_clienthello": 72,
+    "malformed_partial_clienthello": 36,
+    "listed_without_TLS13_offer": 1278
+  },
+  "basis": "Frozen parser categories minus the 36 independently source-matched malformed TLS1.3 probe messages; original records remain unchanged."
+}

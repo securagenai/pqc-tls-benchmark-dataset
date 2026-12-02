@@ -1,0 +1,206 @@
+{
+  "schema_version": "S2-adapter.3",
+  "execution_status": "completed",
+  "s1": {
+    "schema_version": "S1-adapter.2",
+    "execution_status": "completed",
+    "interpretations": {
+      "strict": {
+        "hybrid_supported": {
+          "value": "yes",
+          "status": "claimed",
+          "evidence": [
+            "MLKEM1024 X25519MLKEM768"
+          ],
+          "kind": "explicit"
+        },
+        "retry_behaviour": {
+          "value": "unknown",
+          "status": "abstained",
+          "evidence": [],
+          "kind": "absent"
+        },
+        "tls13_supported": {
+          "value": "yes",
+          "status": "claimed",
+          "evidence": [
+            "TLS 1.3    offered (OK): final"
+          ],
+          "kind": "explicit"
+        },
+        "tls12_supported": {
+          "value": "yes",
+          "status": "claimed",
+          "evidence": [
+            "TLS 1.2    offered (OK)"
+          ],
+          "kind": "explicit"
+        },
+        "accepts_classical_from_hybrid_capable_client": {
+          "value": "unknown",
+          "status": "abstained",
+          "evidence": [],
+          "kind": "absent"
+        }
+      },
+      "lenient": {
+        "hybrid_supported": {
+          "value": "yes",
+          "status": "claimed",
+          "evidence": [
+            "MLKEM1024 X25519MLKEM768"
+          ],
+          "kind": "explicit"
+        },
+        "retry_behaviour": {
+          "value": "unknown",
+          "status": "abstained",
+          "evidence": [],
+          "kind": "absent"
+        },
+        "tls13_supported": {
+          "value": "yes",
+          "status": "claimed",
+          "evidence": [
+            "TLS 1.3    offered (OK): final"
+          ],
+          "kind": "explicit"
+        },
+        "tls12_supported": {
+          "value": "yes",
+          "status": "claimed",
+          "evidence": [
+            "TLS 1.2    offered (OK)"
+          ],
+          "kind": "explicit"
+        },
+        "accepts_classical_from_hybrid_capable_client": {
+          "value": "unknown",
+          "status": "abstained",
+          "evidence": [],
+          "kind": "absent"
+        }
+      }
+    },
+    "interpretation_sensitive_questions": []
+  },
+  "interpretations": {
+    "strict": {
+      "hybrid_supported": {
+        "value": "yes",
+        "status": "claimed",
+        "evidence": [
+          "MLKEM1024 X25519MLKEM768"
+        ],
+        "kind": "explicit"
+      },
+      "pq_pure_supported": {
+        "value": "yes",
+        "status": "claimed",
+        "kind": "explicit",
+        "evidence": [
+          "MLKEM1024 X25519MLKEM768"
+        ]
+      },
+      "browser_like_outcome": {
+        "value": "classical",
+        "status": "derived",
+        "kind": "derived",
+        "evidence": [
+          " x1302   TLS_AES_256_GCM_SHA384            ECDH 384"
+        ],
+        "origin_kind": "explicit",
+        "derivation": "Scanner negotiation/preference is not tied to the P1 offer."
+      },
+      "classical_forced_by_hrr": {
+        "value": "unknown",
+        "status": "abstained",
+        "kind": "absent",
+        "evidence": []
+      },
+      "retry_behaviour": {
+        "value": "unknown",
+        "status": "derived",
+        "evidence": [],
+        "kind": "derived",
+        "origin_kind": "absent",
+        "derivation": "No direct retry evidence; inherited/absent retry is not scored."
+      },
+      "tls12_handshake_succeeds": {
+        "value": "yes",
+        "status": "claimed",
+        "evidence": [
+          "TLS 1.2    offered (OK)"
+        ],
+        "kind": "explicit"
+      },
+      "tls13_handshake_succeeds": {
+        "value": "yes",
+        "status": "claimed",
+        "evidence": [
+          "TLS 1.3    offered (OK): final"
+        ],
+        "kind": "explicit"
+      }
+    },
+    "lenient": {
+      "hybrid_supported": {
+        "value": "yes",
+        "status": "claimed",
+        "evidence": [
+          "MLKEM1024 X25519MLKEM768"
+        ],
+        "kind": "explicit"
+      },
+      "pq_pure_supported": {
+        "value": "yes",
+        "status": "claimed",
+        "kind": "explicit",
+        "evidence": [
+          "MLKEM1024 X25519MLKEM768"
+        ]
+      },
+      "browser_like_outcome": {
+        "value": "classical",
+        "status": "derived",
+        "kind": "derived",
+        "evidence": [
+          " x1302   TLS_AES_256_GCM_SHA384            ECDH 384"
+        ],
+        "origin_kind": "explicit",
+        "derivation": "Scanner negotiation/preference is not tied to the P1 offer."
+      },
+      "classical_forced_by_hrr": {
+        "value": "unknown",
+        "status": "abstained",
+        "kind": "absent",
+        "evidence": []
+      },
+      "retry_behaviour": {
+        "value": "unknown",
+        "status": "derived",
+        "evidence": [],
+        "kind": "derived",
+        "origin_kind": "absent",
+        "derivation": "No direct retry evidence; inherited/absent retry is not scored."
+      },
+      "tls12_handshake_succeeds": {
+        "value": "yes",
+        "status": "claimed",
+        "evidence": [
+          "TLS 1.2    offered (OK)"
+        ],
+        "kind": "explicit"
+      },
+      "tls13_handshake_succeeds": {
+        "value": "yes",
+        "status": "claimed",
+        "evidence": [
+          "TLS 1.3    offered (OK): final"
+        ],
+        "kind": "explicit"
+      }
+    }
+  },
+  "interpretation_sensitive_questions": []
+}

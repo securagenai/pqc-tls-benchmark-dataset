@@ -1,0 +1,60 @@
+[
+  {
+    "tool": "sslyze",
+    "file": "sslyze_CAL-01.txt",
+    "provenance": "real archived output",
+    "source": "scanners/sslyze@6.1.0/s2-calibration-v31/CAL-01/stdout.txt",
+    "sha256": "b3e8dd8bbb64cb15582dab28ba5274488981439f3274f6159efdc9e8303e68ab",
+    "exit_code": 1,
+    "execution_status": "scanner_nonzero",
+    "state": "nonzero exit with some completed sections"
+  },
+  {
+    "tool": "pqaudit",
+    "file": "pqaudit_CAL-01.txt",
+    "provenance": "real archived output",
+    "source": "scanners/pqaudit@0.2.0/s2-calibration-v31/CAL-01/stdout.txt",
+    "sha256": "7304ecc0a94c697a916575006671417c9f6e72bb51f66c11a946a25fa4be6eaa",
+    "exit_code": 2,
+    "execution_status": "scanner_nonzero",
+    "state": "nonzero exit with some completed sections"
+  },
+  {
+    "tool": "testssl.sh",
+    "file": "testssl.sh_rep1.txt",
+    "provenance": "real archived output",
+    "source": "runs/s2b/raw/testssl.sh@3.2.5/RT-02/rep1/stdout.txt",
+    "sha256": "a6e26382c87be6a03cb29a14319cd7b612d457bd0a6c68d2182e13e7441480f4",
+    "exit_code": 2,
+    "execution_status": "scanner_nonzero",
+    "state": "nonzero exit with some completed sections"
+  },
+  {
+    "tool": "testssl.sh",
+    "file": "testssl.sh_rep2.txt",
+    "provenance": "real archived output",
+    "source": "runs/s2b/raw/testssl.sh@3.2.5/RT-02/rep2/stdout.txt",
+    "sha256": "ee5c788dff5d2739d397f3c23bff6932b7d421154fb99fe5c866bf9bff752fbf",
+    "exit_code": 2,
+    "execution_status": "scanner_nonzero",
+    "state": "nonzero exit with some completed sections"
+  },
+  {
+    "tool": "testssl.sh",
+    "file": "testssl.sh_rep3.txt",
+    "provenance": "real archived output",
+    "source": "runs/s2b/raw/testssl.sh@3.2.5/RT-02/rep3/stdout.txt",
+    "sha256": "088b51467bab83c965b50bc40876d6b052a9f9abeaf324d51ff447f11c644061",
+    "exit_code": 2,
+    "execution_status": "scanner_nonzero",
+    "state": "nonzero exit with some completed sections"
+  },
+  {
+    "tool": "sslscan",
+    "file": "sslscan_synthetic.txt",
+    "provenance": "synthetic: minimal native section grammar; no real nonzero sslscan calibration",
+    "exit_code": 1,
+    "execution_status": "scanner_nonzero",
+    "state": "nonzero exit with some completed sections"
+  }
+]

@@ -1,0 +1,5 @@
+# Newer scanner versions: pre-specification
+
+[X] The [supplementary archive catalogue](../eval/supplementary_archives.json) identifies the archive containing the frozen mapping record. After `make replay-newer SOURCE=/path/to/local/archives OUT=/path/to/fresh/output`, read `newer-versions-20261118-v3/docs/newer_versions_preregistration.md` relative to OUT. Its SHA-256 is `826ff16e681ce618cde4e7909294a3587df97d3c454669b8cbc00a76a7a68dd7`. It specifies default invocation, calibration-only output mappings, three repetitions and seven questions. The [freeze record](../eval/newer_versions_freeze.json) identifies the other pinned inputs.
+
+[X] The mappings were frozen before the first scored acquisition on 18 November 2026. The retained acquisition start, freeze digest, calibration outputs and scoring inputs are in the archive. Local timestamps record the sequence; they do not independently prove first exposure. Default group checks were present for all three pins, so no secondary option configuration was run. See [offline replay](replay.md).

@@ -1,0 +1,10 @@
+  SSL/TLS Protocols:
+TLSv1.2 enabled
+TLSv1.3 enabled
+  Supported Server Cipher(s):
+Preferred TLSv1.3 128 bits TLS_AES_128_GCM_SHA256 Group X25519MLKEM768
+  Server Key Exchange Group(s):
+TLSv1.3 128 bits X25519MLKEM768
+TLSv1.3 192 bits MLKEM768
+  SSL Certificate:
+ERROR: certificate check failed

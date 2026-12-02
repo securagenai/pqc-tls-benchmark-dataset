@@ -1,0 +1,44 @@
+{
+  "run_id": "S1-b2-CAL-01",
+  "argv": [
+    "docker",
+    "create",
+    "--network",
+    "pqclab-net",
+    "--name",
+    "pqclab-cal-ccc0655cc0294a91a9fb5eb06c78a1ef",
+    "sha256:27ec939392d7b6a3bd6aeb65a5ff76c4149d41f3fd82eb3854fbd514acdb6ef8",
+    "cal01.lab.test:443"
+  ],
+  "start_argv": [
+    "docker",
+    "start",
+    "--attach",
+    "pqclab-cal-ccc0655cc0294a91a9fb5eb06c78a1ef"
+  ],
+  "container_name": "pqclab-cal-ccc0655cc0294a91a9fb5eb06c78a1ef",
+  "image_id": "sha256:27ec939392d7b6a3bd6aeb65a5ff76c4149d41f3fd82eb3854fbd514acdb6ef8",
+  "started": "2026-11-07T19:59:20.645379+00:00",
+  "commit": "2008b62654d7e785ad92473a8e92a33ed816db14",
+  "git_status": " M tests/test_scanner_adapters.py\n M tools/parse_scanner.py\n M tools/scanner_adapters/common.py\n M tools/scanner_adapters/pqaudit.py\n M tools/scanner_adapters/sslscan.py\n M tools/scanner_adapters/sslyze.py\n M tools/scanner_adapters/testssl.py\n?? scanners/pqaudit@0.2.0/calibration-v2/\n?? scanners/sslscan@2.2.3/calibration-v2/\n?? scanners/sslyze@6.1.0/calibration-v2/\n",
+  "status": "completed",
+  "timeout_seconds": 125,
+  "retries": 0,
+  "create_exit": 0,
+  "create_stdout": "3b06ab895336e2237b40a2088453d3b2f91841784ecefec1523332de2d984eab\n",
+  "create_stderr": "",
+  "exit_code": 0,
+  "cleanup": {
+    "remove_exit": 0,
+    "remove_stdout": "pqclab-cal-ccc0655cc0294a91a9fb5eb06c78a1ef\n",
+    "remove_stderr": "",
+    "inspect_exit": 1,
+    "inspect_stderr": "Error response from daemon: No such container: pqclab-cal-ccc0655cc0294a91a9fb5eb06c78a1ef\n"
+  },
+  "elapsed_seconds": 41.30691545100126,
+  "ended": "2026-11-07T20:00:03.366986+00:00",
+  "sha256": {
+    "stdout.txt": "b5a69da780e233437f751c30fcab9576a7e76f9bb115310082813157bb7f7a24",
+    "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,13 @@
+sslyze 6.3.1
+nassl 5.4.0
+cryptography 46.0.7
+/usr/local/lib/python3.13/site-packages/nassl/_nassl.cpython-313-x86_64-linux-gnu.so 9a0dc9c4da5d17acce57eb5b802879115ae9dcb8b428adb7ffe7d597f17cc76c
+Traceback (most recent call last):
+  File "/probe.py", line 9, in <module>
+    f=getattr(lib,'OpenSSL_version',None) or getattr(lib,'SSLeay_version');f.argtypes=[ctypes.c_int];f.restype=ctypes.c_char_p
+                                             ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/ctypes/__init__.py", line 414, in __getattr__
+    func = self.__getitem__(name)
+  File "/usr/local/lib/python3.13/ctypes/__init__.py", line 419, in __getitem__
+    func = self._FuncPtr((name_or_ordinal, self))
+AttributeError: /usr/local/lib/python3.13/site-packages/nassl/_nassl.cpython-313-x86_64-linux-gnu.so: undefined symbol: SSLeay_version

@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "semantic-v1 truth_questions",
+  "type": "object",
+  "properties": {
+    "hybrid_supported": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ]
+    },
+    "pq_pure_supported": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ]
+    },
+    "tls12_supported": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ]
+    },
+    "tls13_supported": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ]
+    },
+    "tls12_handshake_succeeds": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ]
+    },
+    "tls13_handshake_succeeds": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ]
+    },
+    "accepts_classical_from_hybrid_capable_client": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown",
+        "not_applicable",
+        "n.a."
+      ]
+    },
+    "classical_forced_by_hrr": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown",
+        "not_applicable"
+      ]
+    },
+    "browser_like_outcome": {
+      "enum": [
+        "classical",
+        "hybrid",
+        "fail",
+        "unknown"
+      ]
+    },
+    "retry_behaviour": {
+      "enum": [
+        "accepts_classical_share",
+        "retries_to_hybrid",
+        "not_applicable",
+        "unknown"
+      ]
+    },
+    "confirmed_profiles": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^P[0-5]$"
+      }
+    }
+  },
+  "required": [
+    "hybrid_supported",
+    "retry_behaviour",
+    "confirmed_profiles"
+  ],
+  "additionalProperties": false
+}

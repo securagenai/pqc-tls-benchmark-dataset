@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "semantic-v1 answer",
+  "type": "object",
+  "properties": {
+    "value": {
+      "enum": [
+        "accepts_classical_share",
+        "classical",
+        "fail",
+        "hybrid",
+        "no",
+        "not_applicable",
+        "retries_to_hybrid",
+        "unknown",
+        "yes"
+      ]
+    },
+    "status": {
+      "enum": [
+        "claimed",
+        "derived",
+        "abstained"
+      ]
+    },
+    "kind": {
+      "enum": [
+        "explicit",
+        "inventory_omission",
+        "conditional",
+        "derived",
+        "absent",
+        "execution_failure"
+      ]
+    },
+    "origin_kind": {
+      "enum": [
+        "explicit",
+        "inventory_omission",
+        "conditional",
+        "derived",
+        "absent",
+        "execution_failure"
+      ]
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "derivation": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "value",
+    "status",
+    "kind",
+    "evidence"
+  ],
+  "additionalProperties": false
+}

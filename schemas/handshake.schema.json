@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "handshake_id",
+    "endpoint_id",
+    "profile",
+    "rep",
+    "client",
+    "pcap",
+    "conformance"
+  ],
+  "properties": {
+    "handshake_id": {
+      "type": "string"
+    },
+    "endpoint_id": {
+      "type": "string"
+    },
+    "profile": {
+      "type": "string"
+    },
+    "rep": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "client": {
+      "type": "object",
+      "required": [
+        "impl",
+        "outcome"
+      ]
+    },
+    "pcap": {
+      "type": "object",
+      "required": [
+        "file",
+        "sha256",
+        "ours",
+        "tshark"
+      ],
+      "properties": {
+        "file": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "ours": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "tshark": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    },
+    "conformance": {
+      "type": "object",
+      "required": [
+        "ok",
+        "diffs"
+      ],
+      "properties": {
+        "ok": {
+          "type": "boolean"
+        },
+        "diffs": {
+          "type": "array"
+        }
+      }
+    }
+  }
+}

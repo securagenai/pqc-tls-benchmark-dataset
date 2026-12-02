@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "tool": "sslyze@6.3.1",
+  "freeze_commit": "07d51b0854719be5eb38fed06f8d67d601949d74",
+  "adapter_manifest": "eval/sslyze631_adapter_SHA256SUMS",
+  "preregistration": {
+    "file": "docs/preregistration_S2.md",
+    "sha256": "6f0cc400ef1ac668d203c098260c6cb10e9e320316b811581d37f85841a6a031"
+  },
+  "image_id": "sha256:9262a6da809c0e963b7f65b2cb5cd883045439b3a68beac5d166f77dcd11a898",
+  "scoring_authorized": false
+}

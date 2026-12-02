@@ -1,0 +1,228 @@
+{
+  "count_scope": "Historical copies are included; counts are not unique trials.",
+  "format_version": 1,
+  "ledger_sha256": "78d6cce47594c8730e234b0bd834b30695c8c05c65914d4aa140e9b78a11db53",
+  "observed": [
+    {
+      "field": "policy",
+      "occurrences": 3648,
+      "value": "lenient"
+    },
+    {
+      "field": "policy",
+      "occurrences": 3648,
+      "value": "strict"
+    },
+    {
+      "field": "status",
+      "occurrences": 34619,
+      "value": "abstained"
+    },
+    {
+      "field": "status",
+      "occurrences": 12072,
+      "value": "derived"
+    },
+    {
+      "field": "status",
+      "occurrences": 8988,
+      "value": "correct"
+    },
+    {
+      "field": "status",
+      "occurrences": 21255,
+      "value": "claimed"
+    },
+    {
+      "field": "status",
+      "occurrences": 1856,
+      "value": "unlinked"
+    },
+    {
+      "field": "status",
+      "occurrences": 362,
+      "value": "wrong"
+    },
+    {
+      "field": "status",
+      "occurrences": 96,
+      "value": "descriptive_only"
+    },
+    {
+      "field": "status",
+      "occurrences": 286,
+      "value": "confirmed"
+    },
+    {
+      "field": "status",
+      "occurrences": 132,
+      "value": "confirmed_single_client"
+    },
+    {
+      "field": "status",
+      "occurrences": 2,
+      "value": "contradiction"
+    },
+    {
+      "field": "status",
+      "occurrences": 360,
+      "value": "scanner_nonzero"
+    },
+    {
+      "field": "status",
+      "occurrences": 360,
+      "value": "completed"
+    },
+    {
+      "field": "cause",
+      "occurrences": 3948,
+      "value": "environment"
+    },
+    {
+      "field": "cause",
+      "occurrences": 13812,
+      "value": "unattributed"
+    },
+    {
+      "field": "cause",
+      "occurrences": 960,
+      "value": "scanner"
+    },
+    {
+      "field": "scored_by",
+      "occurrences": 10740,
+      "value": "None"
+    },
+    {
+      "field": "scored_by",
+      "occurrences": 1251,
+      "value": "lenient policy"
+    },
+    {
+      "field": "scored_by",
+      "occurrences": 5478,
+      "value": "explicit claim"
+    },
+    {
+      "field": "scored_by",
+      "occurrences": 1251,
+      "value": "strict omission policy"
+    },
+    {
+      "field": "kind",
+      "occurrences": 12090,
+      "value": "execution_failure"
+    },
+    {
+      "field": "kind",
+      "occurrences": 8148,
+      "value": "derived"
+    },
+    {
+      "field": "kind",
+      "occurrences": 8640,
+      "value": "absent"
+    },
+    {
+      "field": "kind",
+      "occurrences": 6006,
+      "value": "inventory_omission"
+    },
+    {
+      "field": "kind",
+      "occurrences": 16902,
+      "value": "explicit"
+    },
+    {
+      "field": "kind",
+      "occurrences": 1350,
+      "value": "conditional"
+    },
+    {
+      "field": "execution_status",
+      "occurrences": 2160,
+      "value": "scanner_nonzero"
+    },
+    {
+      "field": "execution_status",
+      "occurrences": 2160,
+      "value": "completed"
+    },
+    {
+      "field": "outcome",
+      "occurrences": 4482,
+      "value": "ok"
+    },
+    {
+      "field": "outcome",
+      "occurrences": 1890,
+      "value": "failed"
+    },
+    {
+      "field": "attribution",
+      "occurrences": 288,
+      "value": "environment"
+    },
+    {
+      "field": "attribution",
+      "occurrences": 816,
+      "value": "None"
+    },
+    {
+      "field": "attribution",
+      "occurrences": 48,
+      "value": "interpretation"
+    }
+  ],
+  "source_sha256": "46ce0bc35cba8e0ed3f364c87f0123aa71478daf3616239719d80bffe28c5bf9",
+  "unused": [
+    {
+      "field": "$.properties.status",
+      "schema": "schemas/label.schema.json",
+      "status": "documented schema value unused in observed corpus",
+      "value": "expectation_mismatch"
+    },
+    {
+      "field": "$.properties.status",
+      "schema": "schemas/label.schema.json",
+      "status": "documented schema value unused in observed corpus",
+      "value": "nonconformant_offer"
+    },
+    {
+      "field": "$.properties.status",
+      "schema": "schemas/label.schema.json",
+      "status": "documented schema value unused in observed corpus",
+      "value": "parser_disagreement"
+    },
+    {
+      "field": "$.properties.status",
+      "schema": "schemas/label.schema.json",
+      "status": "documented schema value unused in observed corpus",
+      "value": "nondeterministic"
+    },
+    {
+      "field": "$.properties.status",
+      "schema": "schemas/label.schema.json",
+      "status": "documented schema value unused in observed corpus",
+      "value": "insufficient_evidence"
+    },
+    {
+      "field": "$.properties.status",
+      "schema": "schemas/label.schema.json",
+      "status": "documented schema value unused in observed corpus",
+      "value": "harness_error"
+    },
+    {
+      "field": "$.properties.rows.items.properties.status",
+      "schema": "schemas/scores.schema.json",
+      "status": "documented schema value unused in observed corpus",
+      "value": "unstable"
+    },
+    {
+      "field": "$.properties.rows.items.properties.status",
+      "schema": "schemas/scores.schema.json",
+      "status": "documented schema value unused in observed corpus",
+      "value": "excluded"
+    }
+  ]
+}

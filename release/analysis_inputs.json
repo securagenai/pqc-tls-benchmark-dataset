@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "adapter_content_keys": {
+    "s1": "frozen/52373a26daadc63a688fb7c3eeb041b537d87c91/",
+    "s2-v31": "frozen/31eff924d93158ffa231cf6e93640c9a88a173c9/",
+    "s2-v32": "frozen/42c6a4d9494b3541bb0cf63e0352ae3cd8015ec5/",
+    "sslyze631": "frozen/07d51b0854719be5eb38fed06f8d67d601949d74/"
+  },
+  "historical_archives": [
+    "m7.tar.gz",
+    "m8b-2.tar.gz",
+    "s1c.tar.gz",
+    "s1c_rescore.tar.gz",
+    "s2b.tar.gz",
+    "s2b-scoring-review.tar.gz",
+    "s2b-final.tar.gz",
+    "m4.tar.gz",
+    "m8b-1.tar.gz",
+    "m9-currency-1.tar.gz",
+    "m9-currency-2.tar.gz",
+    "s3_sslyze631.tar.gz",
+    "s3_currency_scanners.tar.gz"
+  ],
+  "sslscan_source_sha256": "353f32f5ed6d3e983382ff3eb22149d76f46cccb5ecbc690cf00830db2dfe1f1"
+}

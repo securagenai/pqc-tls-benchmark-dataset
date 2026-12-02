@@ -1,0 +1,22 @@
+{
+  "run_id": "S1-b-CAL-01",
+  "argv": [
+    "docker",
+    "run",
+    "--rm",
+    "--network",
+    "pqclab-net",
+    "sha256:7bc6add8e0a614017f7700120a9ae3d0c84db1376fe9930bd73f2c31916143a0",
+    "cal01.lab.test:443"
+  ],
+  "image_id": "sha256:7bc6add8e0a614017f7700120a9ae3d0c84db1376fe9930bd73f2c31916143a0",
+  "started": "2026-11-07T19:30:47.559264+00:00",
+  "commit": "b45f600195901ddefc00c50614be4b7c69119de8",
+  "git_status": "?? scanners/sslscan@2.2.3/calibration/\n?? scanners/sslyze@6.1.0/calibration/\n?? scanners/testssl.sh@3.2.5/calibration/\n",
+  "exit_code": 2,
+  "ended": "2026-11-07T19:30:48.228322+00:00",
+  "sha256": {
+    "stdout.txt": "7a4bba845a19982f2843c5774674bb12c637d5d4b1da0f48084806e86419bab9",
+    "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

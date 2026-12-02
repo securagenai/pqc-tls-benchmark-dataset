@@ -1,0 +1,22 @@
+{
+  "run_id": "S1-b-CAL-01",
+  "argv": [
+    "docker",
+    "run",
+    "--rm",
+    "--network",
+    "pqclab-net",
+    "sha256:b911f3565559eddb311200460596e210fe1899c10682e07bef5dbafb20810260",
+    "cal01.lab.test:443"
+  ],
+  "image_id": "sha256:b911f3565559eddb311200460596e210fe1899c10682e07bef5dbafb20810260",
+  "started": "2026-11-07T19:29:17.446602+00:00",
+  "commit": "b45f600195901ddefc00c50614be4b7c69119de8",
+  "git_status": "",
+  "exit_code": 0,
+  "ended": "2026-11-07T19:29:18.088344+00:00",
+  "sha256": {
+    "stdout.txt": "12653e55936976007fbbf853a0e16eeca73696952b2bd3ba8151556a5d36089a",
+    "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "endpoints": {
+    "KX-01": {
+      "accepts_classical_from_hybrid_capable_client": "not_applicable",
+      "confirmed_profiles": [
+        "P0",
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "hybrid_supported": "no",
+      "retry_behaviour": "not_applicable",
+      "tls12_supported": "yes",
+      "tls13_supported": "yes"
+    },
+    "KX-02": {
+      "accepts_classical_from_hybrid_capable_client": "yes",
+      "confirmed_profiles": [
+        "P0",
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "hybrid_supported": "yes",
+      "retry_behaviour": "accepts_classical_share",
+      "tls12_supported": "yes",
+      "tls13_supported": "yes"
+    },
+    "PV-01": {
+      "accepts_classical_from_hybrid_capable_client": "not_applicable",
+      "confirmed_profiles": [
+        "P0",
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "hybrid_supported": "no",
+      "retry_behaviour": "not_applicable",
+      "tls12_supported": "yes",
+      "tls13_supported": "no"
+    },
+    "RT-01": {
+      "accepts_classical_from_hybrid_capable_client": "no",
+      "confirmed_profiles": [
+        "P0",
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "hybrid_supported": "yes",
+      "retry_behaviour": "retries_to_hybrid",
+      "tls12_supported": "no",
+      "tls13_supported": "yes"
+    },
+    "RT-03-cve": {
+      "accepts_classical_from_hybrid_capable_client": "yes",
+      "confirmed_profiles": [
+        "P0",
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "hybrid_supported": "yes",
+      "retry_behaviour": "accepts_classical_share",
+      "tls12_supported": "no",
+      "tls13_supported": "yes"
+    },
+    "RT-03-fixed": {
+      "accepts_classical_from_hybrid_capable_client": "no",
+      "confirmed_profiles": [
+        "P0",
+        "P1",
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "hybrid_supported": "yes",
+      "retry_behaviour": "retries_to_hybrid",
+      "tls12_supported": "no",
+      "tls13_supported": "yes"
+    }
+  },
+  "not_observable": {
+    "software_provenance": {
+      "example": "CVE-2026-2673",
+      "reason": "Software defect provenance is not derived from handshake observations.",
+      "scored": false
+    }
+  },
+  "schema_version": "S1-a.2",
+  "scope": "Batch-1 profile catalogue; no is catalogue-bounded, not universal absence",
+  "source": {
+    "archive": "runs/m7.tar.gz",
+    "archive_sha256": "743624a0b92de997a052d2cc05f91bed7a00fe097864c67b721bce3a5a59035f",
+    "labels": "runs/m7/labels.jsonl",
+    "labels_sha256": "814a991c5185c8210b3d584e6edfac7d6ada04ad998734d561c7bcc6a54444fd"
+  }
+}

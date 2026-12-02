@@ -1,0 +1,436 @@
+[
+  {
+    "scanner": "sslscan",
+    "configuration": "default",
+    "rule": "primary",
+    "policy": "strict",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "correct": 48
+    }
+  },
+  {
+    "scanner": "sslscan",
+    "configuration": "default",
+    "rule": "primary",
+    "policy": "strict",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 16,
+      "derived": 13,
+      "unlinked": 7
+    }
+  },
+  {
+    "scanner": "sslscan",
+    "configuration": "default",
+    "rule": "primary",
+    "policy": "lenient",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "abstained": 14,
+      "correct": 34
+    }
+  },
+  {
+    "scanner": "sslscan",
+    "configuration": "default",
+    "rule": "primary",
+    "policy": "lenient",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 16,
+      "derived": 13,
+      "unlinked": 7
+    }
+  },
+  {
+    "scanner": "sslscan",
+    "configuration": "default",
+    "rule": "discard_nonzero",
+    "policy": "strict",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "correct": 48
+    }
+  },
+  {
+    "scanner": "sslscan",
+    "configuration": "default",
+    "rule": "discard_nonzero",
+    "policy": "strict",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 16,
+      "derived": 13,
+      "unlinked": 7
+    }
+  },
+  {
+    "scanner": "sslscan",
+    "configuration": "default",
+    "rule": "discard_nonzero",
+    "policy": "lenient",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "abstained": 14,
+      "correct": 34
+    }
+  },
+  {
+    "scanner": "sslscan",
+    "configuration": "default",
+    "rule": "discard_nonzero",
+    "policy": "lenient",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 16,
+      "derived": 13,
+      "unlinked": 7
+    }
+  },
+  {
+    "scanner": "sslscan",
+    "configuration": "default",
+    "rule": "retain_completed",
+    "policy": "strict",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "correct": 48
+    }
+  },
+  {
+    "scanner": "sslscan",
+    "configuration": "default",
+    "rule": "retain_completed",
+    "policy": "strict",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 16,
+      "derived": 13,
+      "unlinked": 7
+    }
+  },
+  {
+    "scanner": "sslscan",
+    "configuration": "default",
+    "rule": "retain_completed",
+    "policy": "lenient",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "abstained": 14,
+      "correct": 34
+    }
+  },
+  {
+    "scanner": "sslscan",
+    "configuration": "default",
+    "rule": "retain_completed",
+    "policy": "lenient",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 16,
+      "derived": 13,
+      "unlinked": 7
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "rule": "primary",
+    "policy": "strict",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "abstained": 48
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "rule": "primary",
+    "policy": "strict",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 24,
+      "derived": 12
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "rule": "primary",
+    "policy": "lenient",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "abstained": 48
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "rule": "primary",
+    "policy": "lenient",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 24,
+      "derived": 12
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "rule": "discard_nonzero",
+    "policy": "strict",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "abstained": 48
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "rule": "discard_nonzero",
+    "policy": "strict",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 24,
+      "derived": 12
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "rule": "discard_nonzero",
+    "policy": "lenient",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "abstained": 48
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "rule": "discard_nonzero",
+    "policy": "lenient",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 24,
+      "derived": 12
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "rule": "retain_completed",
+    "policy": "strict",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "correct": 48
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "rule": "retain_completed",
+    "policy": "strict",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "unlinked": 8,
+      "abstained": 15,
+      "derived": 13
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "rule": "retain_completed",
+    "policy": "lenient",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "correct": 38,
+      "abstained": 10
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "rule": "retain_completed",
+    "policy": "lenient",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "unlinked": 8,
+      "abstained": 15,
+      "derived": 13
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "rule": "primary",
+    "policy": "strict",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "correct": 44,
+      "abstained": 4
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "rule": "primary",
+    "policy": "strict",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "unlinked": 10,
+      "abstained": 13,
+      "derived": 13
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "rule": "primary",
+    "policy": "lenient",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "correct": 44,
+      "abstained": 4
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "rule": "primary",
+    "policy": "lenient",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "unlinked": 10,
+      "abstained": 13,
+      "derived": 13
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "rule": "discard_nonzero",
+    "policy": "strict",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "abstained": 48
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "rule": "discard_nonzero",
+    "policy": "strict",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 24,
+      "derived": 12
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "rule": "discard_nonzero",
+    "policy": "lenient",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "abstained": 48
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "rule": "discard_nonzero",
+    "policy": "lenient",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 24,
+      "derived": 12
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "rule": "retain_completed",
+    "policy": "strict",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "correct": 44,
+      "abstained": 4
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "rule": "retain_completed",
+    "policy": "strict",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "unlinked": 10,
+      "abstained": 13,
+      "derived": 13
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "rule": "retain_completed",
+    "policy": "lenient",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "correct": 44,
+      "abstained": 4
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "rule": "retain_completed",
+    "policy": "lenient",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "unlinked": 10,
+      "abstained": 13,
+      "derived": 13
+    }
+  }
+]

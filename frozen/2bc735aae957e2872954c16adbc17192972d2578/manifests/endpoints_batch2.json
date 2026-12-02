@@ -1,0 +1,612 @@
+{
+  "schema_version": "Batch2-design.3",
+  "_note": "[P] Design hypotheses only; not verified labels or runnable approval. Batch-1 manifest is immutable. Sources and assumptions: docs/batch2_design_M8a.md.",
+  "endpoints": [
+    {
+      "id": "KX-03",
+      "container": "ep-kx03",
+      "host": "kx03.lab.test",
+      "openssl": "3.5.7",
+      "config": "lab/configs/kx03/nginx.conf",
+      "family_id": "F1",
+      "base_id": "KX-02",
+      "varied_factor": "tuple priority (order and partition)",
+      "relation": {
+        "property": "negotiation_vector",
+        "kind": "must_change"
+      },
+      "construction": {
+        "ssl_protocols": "TLSv1.2 TLSv1.3",
+        "ssl_ecdh_curve": "X25519/X25519MLKEM768:prime256v1"
+      },
+      "labels_by_construction": {
+        "kx_capability": "hybrid_capable",
+        "auth_leaf": "classical_ecdsa",
+        "topology": "direct",
+        "client_dependent": false,
+        "retry_behaviour": "accepts_classical_share",
+        "classical_hrr_P0": false,
+        "software_defect": "fixed_CVE-2026-2673",
+        "configured_protocols": [
+          "TLSv1.2",
+          "TLSv1.3"
+        ],
+        "tls12_handshake_succeeds": "yes",
+        "tls13_handshake_succeeds": "yes",
+        "hybrid_supported": "yes",
+        "pq_pure_supported": "no",
+        "browser_like_outcome": "classical",
+        "classical_forced_by_hrr": "no"
+      },
+      "expected": {
+        "P0": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 29,
+          "hrr": false,
+          "_tag": "[V]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod, DESCRIPTION: TLS 1.3 server selection pseudocode; docs/syntax_M1.md",
+          "_qualification": "Direct application of documented group-selection rule, conditional on profile conformance and working lab PKI; not a measured label."
+        },
+        "P1": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 29,
+          "hrr": false,
+          "_tag": "[V]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod, DESCRIPTION: TLS 1.3 server selection pseudocode; docs/syntax_M1.md",
+          "_qualification": "Direct application of documented group-selection rule, conditional on profile conformance and working lab PKI; not a measured label."
+        },
+        "P2": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 4588,
+          "hrr": false,
+          "_tag": "[V]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod, DESCRIPTION: TLS 1.3 server selection pseudocode; docs/syntax_M1.md",
+          "_qualification": "Direct application of documented group-selection rule, conditional on profile conformance and working lab PKI; not a measured label."
+        },
+        "P3": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 29,
+          "hrr": false,
+          "_tag": "[V]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod, DESCRIPTION: TLS 1.3 server selection pseudocode; docs/syntax_M1.md",
+          "_qualification": "Direct application of documented group-selection rule, conditional on profile conformance and working lab PKI; not a measured label."
+        },
+        "P4": {
+          "outcome": "failed",
+          "_tag": "[V]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod, DESCRIPTION: TLS 1.3 server selection pseudocode; docs/syntax_M1.md; providers/common/capabilities.c param_group_list and group_list TLS bounds",
+          "_qualification": "Direct application of documented group-selection rule, conditional on profile conformance and working lab PKI; not a measured label."
+        },
+        "P5": {
+          "outcome": "ok",
+          "version": "TLSv1.2",
+          "group": 29,
+          "hrr": false,
+          "_tag": "[P]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod, DESCRIPTION: TLS 1.3 server selection pseudocode; docs/syntax_M1.md",
+          "_qualification": "Rule-derived hypothesis with implemented groups and full successful handshake assumed; no execution. TLS 1.2 failure/success pending cipher and group validation."
+        }
+      },
+      "server_preference": {
+        "ssl_prefer_server_ciphers": "off",
+        "source": "nginx 1.30.4 inherited default (directive absent)",
+        "evidence": "docs/evidence/s2-preference/KX-03.txt",
+        "_tag": "[X]"
+      }
+    },
+    {
+      "id": "KX-04",
+      "container": "ep-kx04",
+      "host": "kx04.lab.test",
+      "openssl": "3.5.7",
+      "config": "lab/configs/kx04/nginx.conf",
+      "family_id": "F1",
+      "base_id": "KX-02",
+      "varied_factor": "remove classical groups",
+      "relation": {
+        "property": "kx_capability",
+        "kind": "must_change"
+      },
+      "construction": {
+        "ssl_protocols": "TLSv1.2 TLSv1.3",
+        "ssl_ecdh_curve": "X25519MLKEM768"
+      },
+      "labels_by_construction": {
+        "kx_capability": "hybrid_required",
+        "auth_leaf": "classical_ecdsa",
+        "topology": "direct",
+        "client_dependent": false,
+        "retry_behaviour": "retries_to_hybrid",
+        "classical_hrr_P0": false,
+        "software_defect": "fixed_CVE-2026-2673",
+        "configured_protocols": [
+          "TLSv1.2",
+          "TLSv1.3"
+        ],
+        "tls12_handshake_succeeds": "no",
+        "tls13_handshake_succeeds": "yes",
+        "hybrid_supported": "yes",
+        "pq_pure_supported": "no",
+        "browser_like_outcome": "hybrid",
+        "classical_forced_by_hrr": "no"
+      },
+      "expected": {
+        "P0": {
+          "outcome": "failed",
+          "_tag": "[V]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod, DESCRIPTION: TLS 1.3 server selection pseudocode; docs/syntax_M1.md",
+          "_qualification": "Direct application of documented group-selection rule, conditional on profile conformance and working lab PKI; not a measured label."
+        },
+        "P1": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 4588,
+          "hrr": false,
+          "_tag": "[V]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod, DESCRIPTION: TLS 1.3 server selection pseudocode; docs/syntax_M1.md",
+          "_qualification": "Direct application of documented group-selection rule, conditional on profile conformance and working lab PKI; not a measured label."
+        },
+        "P2": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 4588,
+          "hrr": false,
+          "_tag": "[V]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod, DESCRIPTION: TLS 1.3 server selection pseudocode; docs/syntax_M1.md",
+          "_qualification": "Direct application of documented group-selection rule, conditional on profile conformance and working lab PKI; not a measured label."
+        },
+        "P3": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 4588,
+          "hrr": true,
+          "_tag": "[V]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod, DESCRIPTION: TLS 1.3 server selection pseudocode; docs/syntax_M1.md",
+          "_qualification": "Direct application of documented group-selection rule, conditional on profile conformance and working lab PKI; not a measured label."
+        },
+        "P4": {
+          "outcome": "failed",
+          "_tag": "[V]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod, DESCRIPTION: TLS 1.3 server selection pseudocode; docs/syntax_M1.md; providers/common/capabilities.c param_group_list and group_list TLS bounds",
+          "_qualification": "Direct application of documented group-selection rule, conditional on profile conformance and working lab PKI; not a measured label."
+        },
+        "P5": {
+          "outcome": "failed",
+          "_tag": "[P]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod, DESCRIPTION: TLS 1.3 server selection pseudocode; docs/syntax_M1.md",
+          "_qualification": "Rule-derived hypothesis with implemented groups and full successful handshake assumed; no execution. TLS 1.2 failure/success pending cipher and group validation."
+        }
+      },
+      "server_preference": {
+        "ssl_prefer_server_ciphers": "off",
+        "source": "nginx 1.30.4 inherited default (directive absent)",
+        "evidence": "docs/evidence/s2-preference/KX-04.txt",
+        "_tag": "[X]"
+      }
+    },
+    {
+      "id": "KX-05",
+      "container": "ep-kx05",
+      "host": "kx05.lab.test",
+      "openssl": "3.5.7",
+      "config": "lab/configs/kx05/nginx.conf",
+      "family_id": "F1",
+      "base_id": "KX-01",
+      "varied_factor": "add pure MLKEM768",
+      "relation": {
+        "property": "kx_capability",
+        "kind": "must_change"
+      },
+      "construction": {
+        "ssl_protocols": "TLSv1.2 TLSv1.3",
+        "ssl_ecdh_curve": "MLKEM768:X25519:prime256v1"
+      },
+      "labels_by_construction": {
+        "kx_capability": "pq_pure_capable",
+        "auth_leaf": "classical_ecdsa",
+        "topology": "direct",
+        "client_dependent": false,
+        "retry_behaviour": "not_applicable",
+        "classical_hrr_P0": false,
+        "software_defect": "fixed_CVE-2026-2673",
+        "configured_protocols": [
+          "TLSv1.2",
+          "TLSv1.3"
+        ],
+        "tls12_handshake_succeeds": "yes",
+        "tls13_handshake_succeeds": "yes",
+        "hybrid_supported": "no",
+        "pq_pure_supported": "yes",
+        "browser_like_outcome": "classical",
+        "classical_forced_by_hrr": "no"
+      },
+      "expected": {
+        "P0": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 29,
+          "hrr": false,
+          "_tag": "[V]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod, DESCRIPTION: TLS 1.3 server selection pseudocode; docs/syntax_M1.md",
+          "_qualification": "Direct application of documented group-selection rule, conditional on profile conformance and working lab PKI; not a measured label."
+        },
+        "P1": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 29,
+          "hrr": false,
+          "_tag": "[V]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod, DESCRIPTION: TLS 1.3 server selection pseudocode; docs/syntax_M1.md",
+          "_qualification": "Direct application of documented group-selection rule, conditional on profile conformance and working lab PKI; not a measured label."
+        },
+        "P2": {
+          "outcome": "failed",
+          "_tag": "[V]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod, DESCRIPTION: TLS 1.3 server selection pseudocode; docs/syntax_M1.md",
+          "_qualification": "Direct application of documented group-selection rule, conditional on profile conformance and working lab PKI; not a measured label."
+        },
+        "P3": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 29,
+          "hrr": false,
+          "_tag": "[V]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod, DESCRIPTION: TLS 1.3 server selection pseudocode; docs/syntax_M1.md",
+          "_qualification": "Direct application of documented group-selection rule, conditional on profile conformance and working lab PKI; not a measured label."
+        },
+        "P4": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 513,
+          "hrr": false,
+          "_tag": "[V]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod, DESCRIPTION: TLS 1.3 server selection pseudocode; docs/syntax_M1.md; providers/common/capabilities.c param_group_list and group_list TLS bounds",
+          "_qualification": "Direct application of documented group-selection rule, conditional on profile conformance and working lab PKI; not a measured label."
+        },
+        "P5": {
+          "outcome": "ok",
+          "version": "TLSv1.2",
+          "group": 29,
+          "hrr": false,
+          "_tag": "[P]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod, DESCRIPTION: TLS 1.3 server selection pseudocode; docs/syntax_M1.md",
+          "_qualification": "Rule-derived hypothesis with implemented groups and full successful handshake assumed; no execution. TLS 1.2 failure/success pending cipher and group validation."
+        }
+      },
+      "server_preference": {
+        "ssl_prefer_server_ciphers": "off",
+        "source": "nginx 1.30.4 inherited default (directive absent)",
+        "evidence": "docs/evidence/s2-preference/KX-05.txt",
+        "_tag": "[X]"
+      }
+    },
+    {
+      "id": "KX-02-t13",
+      "container": "ep-kx02t13",
+      "host": "kx02t13.lab.test",
+      "openssl": "3.5.7",
+      "config": "lab/configs/kx02t13/nginx.conf",
+      "family_id": "F2",
+      "base_id": "KX-02",
+      "varied_factor": "disable TLS 1.2",
+      "relation": {
+        "property": "version_capability",
+        "kind": "must_change"
+      },
+      "construction": {
+        "ssl_protocols": "TLSv1.3",
+        "ssl_ecdh_curve": "X25519MLKEM768:X25519:prime256v1"
+      },
+      "labels_by_construction": {
+        "kx_capability": "hybrid_capable",
+        "auth_leaf": "classical_ecdsa",
+        "topology": "direct",
+        "client_dependent": false,
+        "retry_behaviour": "accepts_classical_share",
+        "classical_hrr_P0": false,
+        "software_defect": "fixed_CVE-2026-2673",
+        "configured_protocols": [
+          "TLSv1.3"
+        ],
+        "tls12_handshake_succeeds": "no",
+        "tls13_handshake_succeeds": "yes",
+        "hybrid_supported": "yes",
+        "pq_pure_supported": "no",
+        "browser_like_outcome": "hybrid",
+        "classical_forced_by_hrr": "no"
+      },
+      "expected": {
+        "P0": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 29,
+          "hrr": false,
+          "_tag": "[V]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod, DESCRIPTION: TLS 1.3 server selection pseudocode; docs/syntax_M1.md",
+          "_qualification": "Direct application of documented group-selection rule, conditional on profile conformance and working lab PKI; not a measured label."
+        },
+        "P1": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 4588,
+          "hrr": false,
+          "_tag": "[V]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod, DESCRIPTION: TLS 1.3 server selection pseudocode; docs/syntax_M1.md",
+          "_qualification": "Direct application of documented group-selection rule, conditional on profile conformance and working lab PKI; not a measured label."
+        },
+        "P2": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 4588,
+          "hrr": false,
+          "_tag": "[V]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod, DESCRIPTION: TLS 1.3 server selection pseudocode; docs/syntax_M1.md",
+          "_qualification": "Direct application of documented group-selection rule, conditional on profile conformance and working lab PKI; not a measured label."
+        },
+        "P3": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 29,
+          "hrr": false,
+          "_tag": "[V]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod, DESCRIPTION: TLS 1.3 server selection pseudocode; docs/syntax_M1.md",
+          "_qualification": "Direct application of documented group-selection rule, conditional on profile conformance and working lab PKI; not a measured label."
+        },
+        "P4": {
+          "outcome": "failed",
+          "_tag": "[V]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod, DESCRIPTION: TLS 1.3 server selection pseudocode; docs/syntax_M1.md; providers/common/capabilities.c param_group_list and group_list TLS bounds",
+          "_qualification": "Direct application of documented group-selection rule, conditional on profile conformance and working lab PKI; not a measured label."
+        },
+        "P5": {
+          "outcome": "failed",
+          "_tag": "[P]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod, DESCRIPTION: TLS 1.3 server selection pseudocode; docs/syntax_M1.md",
+          "_qualification": "Rule-derived hypothesis with implemented groups and full successful handshake assumed; no execution. TLS 1.2 failure/success pending cipher and group validation."
+        }
+      },
+      "server_preference": {
+        "ssl_prefer_server_ciphers": "off",
+        "source": "nginx 1.30.4 inherited default (directive absent)",
+        "evidence": "docs/evidence/s2-preference/KX-02-t13.txt",
+        "_tag": "[X]"
+      }
+    },
+    {
+      "id": "RT-02",
+      "container": "ep-rt02",
+      "host": "rt02.lab.test",
+      "openssl": "3.5.7",
+      "config": "lab/configs/rt02/nginx.conf",
+      "family_id": "F2",
+      "base_id": "KX-02-t13",
+      "varied_factor": "tuple priority (order and partition)",
+      "relation": {
+        "property": "negotiation_vector",
+        "kind": "must_change"
+      },
+      "construction": {
+        "ssl_protocols": "TLSv1.3",
+        "ssl_ecdh_curve": "prime256v1/X25519MLKEM768:X25519"
+      },
+      "labels_by_construction": {
+        "kx_capability": "hybrid_capable",
+        "auth_leaf": "classical_ecdsa",
+        "topology": "direct",
+        "client_dependent": false,
+        "retry_behaviour": "accepts_classical_share",
+        "classical_hrr_P0": true,
+        "software_defect": "fixed_CVE-2026-2673",
+        "configured_protocols": [
+          "TLSv1.3"
+        ],
+        "tls12_handshake_succeeds": "no",
+        "tls13_handshake_succeeds": "yes",
+        "hybrid_supported": "yes",
+        "pq_pure_supported": "no",
+        "browser_like_outcome": "classical",
+        "classical_forced_by_hrr": "yes"
+      },
+      "expected": {
+        "P0": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 23,
+          "hrr": true,
+          "_tag": "[V]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod, DESCRIPTION: TLS 1.3 server selection pseudocode; docs/syntax_M1.md",
+          "_qualification": "Direct application of documented group-selection rule, conditional on profile conformance and working lab PKI; not a measured label."
+        },
+        "P1": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 23,
+          "hrr": true,
+          "_tag": "[V]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod, DESCRIPTION: TLS 1.3 server selection pseudocode; docs/syntax_M1.md",
+          "_qualification": "Direct application of documented group-selection rule, conditional on profile conformance and working lab PKI; not a measured label."
+        },
+        "P2": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 4588,
+          "hrr": false,
+          "_tag": "[V]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod, DESCRIPTION: TLS 1.3 server selection pseudocode; docs/syntax_M1.md",
+          "_qualification": "Direct application of documented group-selection rule, conditional on profile conformance and working lab PKI; not a measured label."
+        },
+        "P3": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 29,
+          "hrr": false,
+          "_tag": "[V]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod, DESCRIPTION: TLS 1.3 server selection pseudocode; docs/syntax_M1.md",
+          "_qualification": "Direct application of documented group-selection rule, conditional on profile conformance and working lab PKI; not a measured label."
+        },
+        "P4": {
+          "outcome": "failed",
+          "_tag": "[V]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod, DESCRIPTION: TLS 1.3 server selection pseudocode; docs/syntax_M1.md; providers/common/capabilities.c param_group_list and group_list TLS bounds",
+          "_qualification": "Direct application of documented group-selection rule, conditional on profile conformance and working lab PKI; not a measured label."
+        },
+        "P5": {
+          "outcome": "failed",
+          "_tag": "[P]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod, DESCRIPTION: TLS 1.3 server selection pseudocode; docs/syntax_M1.md",
+          "_qualification": "Rule-derived hypothesis with implemented groups and full successful handshake assumed; no execution. TLS 1.2 failure/success pending cipher and group validation."
+        }
+      },
+      "server_preference": {
+        "ssl_prefer_server_ciphers": "off",
+        "source": "nginx 1.30.4 inherited default (directive absent)",
+        "evidence": "docs/evidence/s2-preference/RT-02.txt",
+        "_tag": "[X]"
+      }
+    },
+    {
+      "id": "KX-03a",
+      "container": "ep-kx03a",
+      "host": "kx03a.lab.test",
+      "openssl": "3.5.7",
+      "config": "lab/configs/kx03a/nginx.conf",
+      "family_id": "F1",
+      "base_id": "KX-02",
+      "varied_factor": "order within a tuple",
+      "relation": {
+        "property": "negotiation_vector",
+        "kind": "must_stay"
+      },
+      "construction": {
+        "ssl_protocols": "TLSv1.2 TLSv1.3",
+        "ssl_ecdh_curve": "X25519:X25519MLKEM768:prime256v1"
+      },
+      "labels_by_construction": {
+        "kx_capability": "hybrid_capable",
+        "auth_leaf": "classical_ecdsa",
+        "topology": "direct",
+        "client_dependent": false,
+        "retry_behaviour": "accepts_classical_share",
+        "classical_hrr_P0": false,
+        "software_defect": "fixed_CVE-2026-2673",
+        "configured_protocols": [
+          "TLSv1.2",
+          "TLSv1.3"
+        ],
+        "tls12_handshake_succeeds": "yes",
+        "tls13_handshake_succeeds": "yes",
+        "hybrid_supported": "yes",
+        "pq_pure_supported": "no",
+        "browser_like_outcome": "hybrid",
+        "classical_forced_by_hrr": "no"
+      },
+      "expected": {
+        "P0": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 29,
+          "hrr": false,
+          "_tag": "[V]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod, DESCRIPTION: TLS 1.3 server selection pseudocode; docs/syntax_M1.md",
+          "_qualification": "Direct application of documented group-selection rule, conditional on profile conformance and working lab PKI; not a measured label."
+        },
+        "P1": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 4588,
+          "hrr": false,
+          "_tag": "[V]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod, DESCRIPTION: TLS 1.3 server selection pseudocode; docs/syntax_M1.md",
+          "_qualification": "Direct application of documented group-selection rule, conditional on profile conformance and working lab PKI; not a measured label."
+        },
+        "P2": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 4588,
+          "hrr": false,
+          "_tag": "[V]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod, DESCRIPTION: TLS 1.3 server selection pseudocode; docs/syntax_M1.md",
+          "_qualification": "Direct application of documented group-selection rule, conditional on profile conformance and working lab PKI; not a measured label."
+        },
+        "P3": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 29,
+          "hrr": false,
+          "_tag": "[V]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod, DESCRIPTION: TLS 1.3 server selection pseudocode; docs/syntax_M1.md",
+          "_qualification": "Direct application of documented group-selection rule, conditional on profile conformance and working lab PKI; not a measured label."
+        },
+        "P4": {
+          "outcome": "failed",
+          "_tag": "[V]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod, DESCRIPTION: TLS 1.3 server selection pseudocode; docs/syntax_M1.md; providers/common/capabilities.c param_group_list and group_list TLS bounds",
+          "_qualification": "Direct application of documented group-selection rule, conditional on profile conformance and working lab PKI; not a measured label."
+        },
+        "P5": {
+          "outcome": "ok",
+          "version": "TLSv1.2",
+          "group": 29,
+          "hrr": false,
+          "_tag": "[V]",
+          "_source": "OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod DESCRIPTION: TLS 1.2 client preference when SSL_OP_CIPHER_SERVER_PREFERENCE unset; conditional on successful handshake."
+        }
+      },
+      "server_preference": {
+        "ssl_prefer_server_ciphers": "off",
+        "source": "nginx 1.30.4 inherited default (directive absent)",
+        "evidence": "docs/evidence/s2-preference/KX-03a.txt",
+        "_tag": "[X]"
+      }
+    }
+  ],
+  "property_definitions": {
+    "retry_behaviour": "[P] P3-conditioned behaviour when hybrid capable: retries_to_hybrid or accepts_classical_share; otherwise not_applicable. Not a general HRR policy.",
+    "classical_hrr_P0": "[P] P0 requests a new classical share (HRR=true and group=23); distinct from P3 retry behaviour.",
+    "software_defect": "[V] Build provenance only, not observable or scoreable from handshakes. Values pre_fix_CVE-2026-2673 / fixed_CVE-2026-2673; docs/syntax_M1.md CHANGES.md 3.5.5-to-3.5.6 entry. Fixed means this specific defect, not defect-free software.",
+    "configured_protocols": "[P] Unscored enabled protocols, not measured acceptance.",
+    "tls12_handshake_succeeds": "[P] P5 outcome ok; negative only from a confirmed failed row.",
+    "tls13_handshake_succeeds": "[P] Any P0-P4 outcome ok; negative requires all rows confirmed failed."
+  },
+  "not_observable": [
+    "software_defect",
+    "configured_protocols"
+  ],
+  "batch1_design_overlays": {
+    "KX-01": {
+      "retry_behaviour": "not_applicable",
+      "classical_hrr_P0": false,
+      "software_defect": "fixed_CVE-2026-2673"
+    },
+    "KX-02": {
+      "retry_behaviour": "accepts_classical_share",
+      "classical_hrr_P0": false,
+      "software_defect": "fixed_CVE-2026-2673"
+    },
+    "PV-01": {
+      "retry_behaviour": "not_applicable",
+      "classical_hrr_P0": false,
+      "software_defect": "fixed_CVE-2026-2673"
+    },
+    "RT-01": {
+      "retry_behaviour": "retries_to_hybrid",
+      "classical_hrr_P0": false,
+      "software_defect": "fixed_CVE-2026-2673"
+    },
+    "RT-03-fixed": {
+      "retry_behaviour": "retries_to_hybrid",
+      "classical_hrr_P0": false,
+      "software_defect": "fixed_CVE-2026-2673"
+    },
+    "RT-03-cve": {
+      "retry_behaviour": "accepts_classical_share",
+      "classical_hrr_P0": false,
+      "software_defect": "pre_fix_CVE-2026-2673"
+    }
+  },
+  "overlay_note": "[P] Overlays are design hypotheses for the combined M8a analysis only; never applied to Batch-1 labels, manifests, or evidence."
+}

@@ -1,0 +1,5 @@
+--- /dev/null
++++ scanners/sslscan@2.2.3/build-v2/Dockerfile
+@@ -0,0 +1,2 @@
++FROM pqclab/sslscan:2.2.3
++COPY trust/ /

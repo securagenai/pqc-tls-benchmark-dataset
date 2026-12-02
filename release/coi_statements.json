@@ -1,0 +1,6 @@
+{
+  "full": "The authors are affiliated with securagen.ai, which develops SecuraPQC, a software product for managing evidence in the transition to post-quantum cryptography; its roadmap includes importing results from third-party TLS scanners. This interest influenced the inclusion of the questions on client outcome and retry behaviour. No securagen.ai software was evaluated, and any future evaluation of such software on this benchmark will be pre-specified and reported separately.",
+  "short": "The authors' interests and the scope of the evaluation are disclosed in the accompanying paper.",
+  "source": "Authors' disclosure, 8 November 2026",
+  "basis": "stated_decision"
+}

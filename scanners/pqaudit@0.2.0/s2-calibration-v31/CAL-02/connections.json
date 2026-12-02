@@ -1,0 +1,208 @@
+{
+  "pcap_sha256": "3f60ec2e6ba2fb2a8a6fda206a51221df9d20b7346ea8a01c4228353f3b6c462",
+  "connections": [
+    {
+      "connection_id": "3f60ec2e6ba2fb2a:10.211.0.16:35570>10.211.0.15:443#1",
+      "client": "10.211.0.16:35570",
+      "server": "10.211.0.15:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            4588,
+            4587,
+            4589,
+            513,
+            514,
+            29,
+            23
+          ],
+          "key_share_groups": [
+            29
+          ],
+          "key_share_lengths": [
+            32
+          ],
+          "supported_versions": [
+            "TLSv1.3",
+            "TLSv1.2"
+          ],
+          "sni": "cal02.lab.test",
+          "extensions": [
+            0,
+            10,
+            13,
+            43,
+            51
+          ],
+          "message_bytes": 181
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": {
+        "hrr": false,
+        "cipher_suite": 4866,
+        "version": "TLSv1.3",
+        "group": 29,
+        "key_share_length": 32
+      },
+      "tls12_named_curve": null,
+      "alerts_server": [],
+      "alerts_client": [],
+      "negotiated_version": "TLSv1.3",
+      "negotiated_group": 29,
+      "outcome": "ok",
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "3f60ec2e6ba2fb2a:10.211.0.16:35582>10.211.0.15:443#1",
+      "client": "10.211.0.16:35582",
+      "server": "10.211.0.15:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            29,
+            23,
+            24
+          ],
+          "key_share_groups": [
+            29
+          ],
+          "key_share_lengths": [
+            32
+          ],
+          "supported_versions": [
+            "TLSv1.2"
+          ],
+          "sni": "cal02.lab.test",
+          "extensions": [
+            0,
+            10,
+            13,
+            43,
+            51
+          ],
+          "message_bytes": 169
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": {
+        "hrr": false,
+        "cipher_suite": 49196,
+        "version": "TLSv1.2",
+        "group": null,
+        "key_share_length": null
+      },
+      "tls12_named_curve": 29,
+      "alerts_server": [],
+      "alerts_client": [],
+      "negotiated_version": "TLSv1.2",
+      "negotiated_group": 29,
+      "outcome": "ok",
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "3f60ec2e6ba2fb2a:10.211.0.16:35584>10.211.0.15:443#1",
+      "client": "10.211.0.16:35584",
+      "server": "10.211.0.15:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            4588,
+            29,
+            23,
+            24
+          ],
+          "key_share_groups": [
+            4588,
+            29
+          ],
+          "key_share_lengths": [
+            1216,
+            32
+          ],
+          "supported_versions": [
+            "TLSv1.3",
+            "TLSv1.2"
+          ],
+          "sni": "cal02.lab.test",
+          "extensions": [
+            0,
+            5,
+            10,
+            11,
+            13,
+            23,
+            35,
+            43,
+            45,
+            51
+          ],
+          "message_bytes": 1460
+        },
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            4588,
+            29,
+            23,
+            24
+          ],
+          "key_share_groups": [
+            24
+          ],
+          "key_share_lengths": [
+            97
+          ],
+          "supported_versions": [
+            "TLSv1.3",
+            "TLSv1.2"
+          ],
+          "sni": "cal02.lab.test",
+          "extensions": [
+            0,
+            5,
+            10,
+            11,
+            13,
+            23,
+            35,
+            43,
+            45,
+            51
+          ],
+          "message_bytes": 305
+        }
+      ],
+      "hrr_seen": true,
+      "hrr_selected_group": 24,
+      "server_hello": {
+        "hrr": false,
+        "cipher_suite": 4866,
+        "version": "TLSv1.3",
+        "group": 24,
+        "key_share_length": 97
+      },
+      "tls12_named_curve": null,
+      "alerts_server": [],
+      "alerts_client": [],
+      "negotiated_version": "TLSv1.3",
+      "negotiated_group": 24,
+      "outcome": "ok",
+      "p1_conformant": false
+    }
+  ]
+}

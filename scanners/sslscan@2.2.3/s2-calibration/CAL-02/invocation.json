@@ -1,0 +1,45 @@
+{
+  "run_id": "S2-a-CAL-02",
+  "scanner": "sslscan",
+  "version": "2.2.3",
+  "target": "cal02.lab.test:443",
+  "image_id": "sha256:cd8bf582f2bbdc37ce1aa5b743d4cd94a01552aeae2f7bc72be7c03e80365579",
+  "argv": [
+    "docker",
+    "create",
+    "--network",
+    "pqclab-net",
+    "--name",
+    "pqclab-s2cal-8133341cb9844b558b58becfd2f74150",
+    "sha256:cd8bf582f2bbdc37ce1aa5b743d4cd94a01552aeae2f7bc72be7c03e80365579",
+    "cal02.lab.test:443"
+  ],
+  "start_argv": [
+    "docker",
+    "start",
+    "--attach",
+    "pqclab-s2cal-8133341cb9844b558b58becfd2f74150"
+  ],
+  "started": "2026-11-08T13:29:00.205305+00:00",
+  "commit": "3cc317b362aaff034ab32e4d3bb494d03a4be423",
+  "git_status": "?? scanners/pqaudit@0.2.0/s2-calibration/\n?? scanners/sslscan@2.2.3/s2-calibration/\n?? scanners/sslyze@6.1.0/s2-calibration/\n?? scanners/testssl.sh@3.2.5/s2-calibration/\n",
+  "status": "completed",
+  "timeout_seconds": 125,
+  "retries": 0,
+  "create_exit": 0,
+  "create_stdout": "950c27d249b128c3fb4503f160bb18b9a6a5c35d3e1c714b0a8badfc459d13cd\n",
+  "create_stderr": "",
+  "exit_code": 0,
+  "cleanup": {
+    "remove_exit": 0,
+    "remove_stdout": "pqclab-s2cal-8133341cb9844b558b58becfd2f74150\n",
+    "remove_stderr": "",
+    "inspect_exit": 1,
+    "inspect_stderr": "Error response from daemon: No such container: pqclab-s2cal-8133341cb9844b558b58becfd2f74150\n"
+  },
+  "elapsed_seconds": 0.9324095320189372,
+  "sha256": {
+    "stdout.txt": "f39394872c23b42e45c76f12568c58b191f55c995099bbeaa57046e3979b8eaa",
+    "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

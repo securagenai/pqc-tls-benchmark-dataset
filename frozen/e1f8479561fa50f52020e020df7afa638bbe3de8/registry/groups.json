@@ -1,0 +1,22 @@
+{
+  "_source": "IANA TLS Supported Groups registry, page 'Last Updated 2026-11-05' as fetched in Session 1 (2026-11-07). Sizes from RFC 10024 §4.1-4.2 and draft-ietf-tls-mlkem-11. Re-verify before freezing a dataset release.",
+  "groups": [
+    {"code": 23,    "name": "secp256r1",            "aliases": ["prime256v1","P-256","CurveP256"], "family": "classical", "recommended": "Y"},
+    {"code": 24,    "name": "secp384r1",            "aliases": ["P-384","CurveP384"],             "family": "classical", "recommended": "Y"},
+    {"code": 25,    "name": "secp521r1",            "aliases": ["P-521","CurveP521"],             "family": "classical", "recommended": "N"},
+    {"code": 29,    "name": "x25519",               "aliases": ["X25519"],                        "family": "classical", "recommended": "Y"},
+    {"code": 30,    "name": "x448",                 "aliases": ["X448"],                          "family": "classical", "recommended": "Y"},
+    {"code": 512,   "name": "MLKEM512",             "aliases": [],  "family": "pq_pure", "recommended": "N", "status": "RFC Editor queue (RFC-ietf-tls-mlkem-10)"},
+    {"code": 513,   "name": "MLKEM768",             "aliases": [],  "family": "pq_pure", "recommended": "N", "status": "RFC Editor queue", "client_share": 1184, "server_share": 1088},
+    {"code": 514,   "name": "MLKEM1024",            "aliases": [],  "family": "pq_pure", "recommended": "N", "status": "RFC Editor queue", "client_share": 1568, "server_share": 1568},
+    {"code": 4585,  "name": "SecP256r1MLKEM512",    "aliases": [],  "family": "hybrid",  "recommended": "N", "status": "draft-rosomakho-tls-ecdhe-mlkem512-00"},
+    {"code": 4586,  "name": "MLKEM512X25519",       "aliases": [],  "family": "hybrid",  "recommended": "N", "status": "draft-rosomakho-tls-ecdhe-mlkem512-00"},
+    {"code": 4587,  "name": "SecP256r1MLKEM768",    "aliases": [],  "family": "hybrid",  "recommended": "N", "status": "RFC 10024", "client_share": 1249, "server_share": 1153},
+    {"code": 4588,  "name": "X25519MLKEM768",       "aliases": [],  "family": "hybrid",  "recommended": "Y", "status": "RFC 10024", "client_share": 1216, "server_share": 1120, "note": "ML-KEM share first, X25519 second (reversed vs RFC 9954 convention)"},
+    {"code": 4589,  "name": "SecP384r1MLKEM1024",   "aliases": [],  "family": "hybrid",  "recommended": "N", "status": "RFC 10024", "client_share": 1665, "server_share": 1665},
+    {"code": 4590,  "name": "curveSM2MLKEM768",     "aliases": [],  "family": "hybrid",  "recommended": "N", "status": "draft-yang-tls-hybrid-sm2-mlkem-03"},
+    {"code": 4591,  "name": "MLKEM1024X448",        "aliases": [],  "family": "hybrid",  "recommended": "N", "status": "draft-preussmattsson-tls-mlkem1024-x448-01"},
+    {"code": 25497, "name": "X25519Kyber768Draft00",    "aliases": [], "family": "pq_draft_obsolete", "recommended": "D", "status": "Obsoleted by RFC 10024 §7.4"},
+    {"code": 25498, "name": "SecP256r1Kyber768Draft00", "aliases": [], "family": "pq_draft_obsolete", "recommended": "D", "status": "Obsoleted by RFC 10024 §7.4"}
+  ]
+}

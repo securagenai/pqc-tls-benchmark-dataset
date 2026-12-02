@@ -1,0 +1,644 @@
+[
+  {
+    "schema_version": "0.1",
+    "handshake_id": "KX-01__P0__openssl__r0",
+    "endpoint_id": "KX-01",
+    "profile": "P0",
+    "rep": 0,
+    "ts_start": "2026-11-07T17:08:22.053746+00:00",
+    "endpoint": {
+      "container": "ep-kx01",
+      "host": "kx01.lab.test",
+      "openssl": "3.5.7",
+      "config_sha256": "a0d420d29adad3affc3ff683383275b8189ab5c4767ed938c5afe26b26660056"
+    },
+    "client": {
+      "impl": "openssl",
+      "outcome": "ok",
+      "negotiated_version": "TLSv1.3",
+      "negotiated_group": 29,
+      "negotiated_group_name": "X25519",
+      "hrr_seen": false
+    },
+    "pcap": {
+      "file": "pcap/KX-01__P0__openssl__r0.pcap",
+      "sha256": "b5b2dd8d2af4e0fb23f33dd7056b76a69089227b7f2afc8899c7fa8f51e8f6d7",
+      "ours": {
+        "client_hellos": [
+          {
+            "legacy_version": "TLSv1.2",
+            "supported_groups": [
+              29,
+              23
+            ],
+            "key_share_groups": [
+              29
+            ],
+            "key_share_lengths": [
+              32
+            ],
+            "supported_versions": [
+              "TLSv1.3"
+            ],
+            "sni": "kx01.lab.test",
+            "extensions": [
+              0,
+              10,
+              11,
+              13,
+              22,
+              23,
+              35,
+              43,
+              45,
+              51
+            ],
+            "message_bytes": 236
+          }
+        ],
+        "hrr_seen": false,
+        "hrr_selected_group": null,
+        "server_hello": {
+          "hrr": false,
+          "cipher_suite": 4866,
+          "version": "TLSv1.3",
+          "group": 29,
+          "key_share_length": 32
+        },
+        "tls12_named_curve": null,
+        "alerts_server": [],
+        "alerts_client": [],
+        "negotiated_version": "TLSv1.3",
+        "negotiated_group": 29,
+        "outcome": "ok",
+        "client": "10.211.0.8:51914",
+        "server": "10.211.0.3:443",
+        "client_data_segments": 3,
+        "tcp_gap": false,
+        "parser": "tlsparse/0.1"
+      },
+      "tshark": {
+        "impl": "tshark",
+        "client_hellos": [
+          {
+            "supported_groups": [
+              29,
+              23
+            ],
+            "key_share_groups": [
+              29
+            ],
+            "supported_versions": [
+              "TLSv1.3"
+            ]
+          }
+        ],
+        "hrr_seen": false,
+        "outcome": "ok",
+        "negotiated_version": "TLSv1.3",
+        "negotiated_group": 29,
+        "alert": null
+      }
+    },
+    "conformance": {
+      "ok": true,
+      "diffs": []
+    }
+  },
+  {
+    "schema_version": "0.1",
+    "handshake_id": "KX-01__P0__openssl__r1",
+    "endpoint_id": "KX-01",
+    "profile": "P0",
+    "rep": 1,
+    "ts_start": "2026-11-07T17:08:26.502601+00:00",
+    "endpoint": {
+      "container": "ep-kx01",
+      "host": "kx01.lab.test",
+      "openssl": "3.5.7",
+      "config_sha256": "a0d420d29adad3affc3ff683383275b8189ab5c4767ed938c5afe26b26660056"
+    },
+    "client": {
+      "impl": "openssl",
+      "outcome": "ok",
+      "negotiated_version": "TLSv1.3",
+      "negotiated_group": 29,
+      "negotiated_group_name": "X25519",
+      "hrr_seen": false
+    },
+    "pcap": {
+      "file": "pcap/KX-01__P0__openssl__r1.pcap",
+      "sha256": "b4fd9fa15fd7949326c72e25527614b2534f3867f475e712869687b82f2fee20",
+      "ours": {
+        "client_hellos": [
+          {
+            "legacy_version": "TLSv1.2",
+            "supported_groups": [
+              29,
+              23
+            ],
+            "key_share_groups": [
+              29
+            ],
+            "key_share_lengths": [
+              32
+            ],
+            "supported_versions": [
+              "TLSv1.3"
+            ],
+            "sni": "kx01.lab.test",
+            "extensions": [
+              0,
+              10,
+              11,
+              13,
+              22,
+              23,
+              35,
+              43,
+              45,
+              51
+            ],
+            "message_bytes": 236
+          }
+        ],
+        "hrr_seen": false,
+        "hrr_selected_group": null,
+        "server_hello": {
+          "hrr": false,
+          "cipher_suite": 4866,
+          "version": "TLSv1.3",
+          "group": 29,
+          "key_share_length": 32
+        },
+        "tls12_named_curve": null,
+        "alerts_server": [],
+        "alerts_client": [],
+        "negotiated_version": "TLSv1.3",
+        "negotiated_group": 29,
+        "outcome": "ok",
+        "client": "10.211.0.8:51928",
+        "server": "10.211.0.3:443",
+        "client_data_segments": 3,
+        "tcp_gap": false,
+        "parser": "tlsparse/0.1"
+      },
+      "tshark": {
+        "impl": "tshark",
+        "client_hellos": [
+          {
+            "supported_groups": [
+              29,
+              23
+            ],
+            "key_share_groups": [
+              29
+            ],
+            "supported_versions": [
+              "TLSv1.3"
+            ]
+          }
+        ],
+        "hrr_seen": false,
+        "outcome": "ok",
+        "negotiated_version": "TLSv1.3",
+        "negotiated_group": 29,
+        "alert": null
+      }
+    },
+    "conformance": {
+      "ok": true,
+      "diffs": []
+    }
+  },
+  {
+    "schema_version": "0.1",
+    "handshake_id": "KX-01__P0__openssl__r2",
+    "endpoint_id": "KX-01",
+    "profile": "P0",
+    "rep": 2,
+    "ts_start": "2026-11-07T17:08:30.861014+00:00",
+    "endpoint": {
+      "container": "ep-kx01",
+      "host": "kx01.lab.test",
+      "openssl": "3.5.7",
+      "config_sha256": "a0d420d29adad3affc3ff683383275b8189ab5c4767ed938c5afe26b26660056"
+    },
+    "client": {
+      "impl": "openssl",
+      "outcome": "ok",
+      "negotiated_version": "TLSv1.3",
+      "negotiated_group": 29,
+      "negotiated_group_name": "X25519",
+      "hrr_seen": false
+    },
+    "pcap": {
+      "file": "pcap/KX-01__P0__openssl__r2.pcap",
+      "sha256": "9a742df19beaf6f57965c322f794dfd5595aafb674f40a1b914d0e7c664da6f4",
+      "ours": {
+        "client_hellos": [
+          {
+            "legacy_version": "TLSv1.2",
+            "supported_groups": [
+              29,
+              23
+            ],
+            "key_share_groups": [
+              29
+            ],
+            "key_share_lengths": [
+              32
+            ],
+            "supported_versions": [
+              "TLSv1.3"
+            ],
+            "sni": "kx01.lab.test",
+            "extensions": [
+              0,
+              10,
+              11,
+              13,
+              22,
+              23,
+              35,
+              43,
+              45,
+              51
+            ],
+            "message_bytes": 236
+          }
+        ],
+        "hrr_seen": false,
+        "hrr_selected_group": null,
+        "server_hello": {
+          "hrr": false,
+          "cipher_suite": 4866,
+          "version": "TLSv1.3",
+          "group": 29,
+          "key_share_length": 32
+        },
+        "tls12_named_curve": null,
+        "alerts_server": [],
+        "alerts_client": [],
+        "negotiated_version": "TLSv1.3",
+        "negotiated_group": 29,
+        "outcome": "ok",
+        "client": "10.211.0.8:41338",
+        "server": "10.211.0.3:443",
+        "client_data_segments": 3,
+        "tcp_gap": false,
+        "parser": "tlsparse/0.1"
+      },
+      "tshark": {
+        "impl": "tshark",
+        "client_hellos": [
+          {
+            "supported_groups": [
+              29,
+              23
+            ],
+            "key_share_groups": [
+              29
+            ],
+            "supported_versions": [
+              "TLSv1.3"
+            ]
+          }
+        ],
+        "hrr_seen": false,
+        "outcome": "ok",
+        "negotiated_version": "TLSv1.3",
+        "negotiated_group": 29,
+        "alert": null
+      }
+    },
+    "conformance": {
+      "ok": true,
+      "diffs": []
+    }
+  },
+  {
+    "schema_version": "0.1",
+    "handshake_id": "KX-01__P0__go__r0",
+    "endpoint_id": "KX-01",
+    "profile": "P0",
+    "rep": 0,
+    "ts_start": "2026-11-07T17:08:35.225377+00:00",
+    "endpoint": {
+      "container": "ep-kx01",
+      "host": "kx01.lab.test",
+      "openssl": "3.5.7",
+      "config_sha256": "a0d420d29adad3affc3ff683383275b8189ab5c4767ed938c5afe26b26660056"
+    },
+    "client": {
+      "impl": "go",
+      "outcome": "ok",
+      "negotiated_version": "TLSv1.3",
+      "negotiated_group": 29,
+      "hrr_seen": false,
+      "go_version": "go1.26.10",
+      "error": null
+    },
+    "pcap": {
+      "file": "pcap/KX-01__P0__go__r0.pcap",
+      "sha256": "3d3595b01c2d79ad7de5e2318f740808b96f19411364d1be1836ca78b75cb3ff",
+      "ours": {
+        "client_hellos": [
+          {
+            "legacy_version": "TLSv1.2",
+            "supported_groups": [
+              29,
+              23
+            ],
+            "key_share_groups": [
+              29
+            ],
+            "key_share_lengths": [
+              32
+            ],
+            "supported_versions": [
+              "TLSv1.3"
+            ],
+            "sni": "kx01.lab.test",
+            "extensions": [
+              0,
+              5,
+              10,
+              11,
+              13,
+              18,
+              23,
+              43,
+              50,
+              51,
+              65281
+            ],
+            "message_bytes": 242
+          }
+        ],
+        "hrr_seen": false,
+        "hrr_selected_group": null,
+        "server_hello": {
+          "hrr": false,
+          "cipher_suite": 4865,
+          "version": "TLSv1.3",
+          "group": 29,
+          "key_share_length": 32
+        },
+        "tls12_named_curve": null,
+        "alerts_server": [],
+        "alerts_client": [],
+        "negotiated_version": "TLSv1.3",
+        "negotiated_group": 29,
+        "outcome": "ok",
+        "client": "10.211.0.8:41354",
+        "server": "10.211.0.3:443",
+        "client_data_segments": 3,
+        "tcp_gap": false,
+        "parser": "tlsparse/0.1"
+      },
+      "tshark": {
+        "impl": "tshark",
+        "client_hellos": [
+          {
+            "supported_groups": [
+              29,
+              23
+            ],
+            "key_share_groups": [
+              29
+            ],
+            "supported_versions": [
+              "TLSv1.3"
+            ]
+          }
+        ],
+        "hrr_seen": false,
+        "outcome": "ok",
+        "negotiated_version": "TLSv1.3",
+        "negotiated_group": 29,
+        "alert": null
+      }
+    },
+    "conformance": {
+      "ok": true,
+      "diffs": []
+    }
+  },
+  {
+    "schema_version": "0.1",
+    "handshake_id": "KX-01__P0__go__r1",
+    "endpoint_id": "KX-01",
+    "profile": "P0",
+    "rep": 1,
+    "ts_start": "2026-11-07T17:08:39.703456+00:00",
+    "endpoint": {
+      "container": "ep-kx01",
+      "host": "kx01.lab.test",
+      "openssl": "3.5.7",
+      "config_sha256": "a0d420d29adad3affc3ff683383275b8189ab5c4767ed938c5afe26b26660056"
+    },
+    "client": {
+      "impl": "go",
+      "outcome": "ok",
+      "negotiated_version": "TLSv1.3",
+      "negotiated_group": 29,
+      "hrr_seen": false,
+      "go_version": "go1.26.10",
+      "error": null
+    },
+    "pcap": {
+      "file": "pcap/KX-01__P0__go__r1.pcap",
+      "sha256": "86de910a593599f629737a61cc7a809bef1c1884d0719c386921d399a7848f5f",
+      "ours": {
+        "client_hellos": [
+          {
+            "legacy_version": "TLSv1.2",
+            "supported_groups": [
+              29,
+              23
+            ],
+            "key_share_groups": [
+              29
+            ],
+            "key_share_lengths": [
+              32
+            ],
+            "supported_versions": [
+              "TLSv1.3"
+            ],
+            "sni": "kx01.lab.test",
+            "extensions": [
+              0,
+              5,
+              10,
+              11,
+              13,
+              18,
+              23,
+              43,
+              50,
+              51,
+              65281
+            ],
+            "message_bytes": 242
+          }
+        ],
+        "hrr_seen": false,
+        "hrr_selected_group": null,
+        "server_hello": {
+          "hrr": false,
+          "cipher_suite": 4865,
+          "version": "TLSv1.3",
+          "group": 29,
+          "key_share_length": 32
+        },
+        "tls12_named_curve": null,
+        "alerts_server": [],
+        "alerts_client": [],
+        "negotiated_version": "TLSv1.3",
+        "negotiated_group": 29,
+        "outcome": "ok",
+        "client": "10.211.0.8:41364",
+        "server": "10.211.0.3:443",
+        "client_data_segments": 3,
+        "tcp_gap": false,
+        "parser": "tlsparse/0.1"
+      },
+      "tshark": {
+        "impl": "tshark",
+        "client_hellos": [
+          {
+            "supported_groups": [
+              29,
+              23
+            ],
+            "key_share_groups": [
+              29
+            ],
+            "supported_versions": [
+              "TLSv1.3"
+            ]
+          }
+        ],
+        "hrr_seen": false,
+        "outcome": "ok",
+        "negotiated_version": "TLSv1.3",
+        "negotiated_group": 29,
+        "alert": null
+      }
+    },
+    "conformance": {
+      "ok": true,
+      "diffs": []
+    }
+  },
+  {
+    "schema_version": "0.1",
+    "handshake_id": "KX-01__P0__go__r2",
+    "endpoint_id": "KX-01",
+    "profile": "P0",
+    "rep": 2,
+    "ts_start": "2026-11-07T17:08:44.062880+00:00",
+    "endpoint": {
+      "container": "ep-kx01",
+      "host": "kx01.lab.test",
+      "openssl": "3.5.7",
+      "config_sha256": "a0d420d29adad3affc3ff683383275b8189ab5c4767ed938c5afe26b26660056"
+    },
+    "client": {
+      "impl": "go",
+      "outcome": "ok",
+      "negotiated_version": "TLSv1.3",
+      "negotiated_group": 29,
+      "hrr_seen": false,
+      "go_version": "go1.26.10",
+      "error": null
+    },
+    "pcap": {
+      "file": "pcap/KX-01__P0__go__r2.pcap",
+      "sha256": "3c7f403d64a5e086e72f572dc9f0051c83097f5277682d2d20e949230f1a32c1",
+      "ours": {
+        "client_hellos": [
+          {
+            "legacy_version": "TLSv1.2",
+            "supported_groups": [
+              29,
+              23
+            ],
+            "key_share_groups": [
+              29
+            ],
+            "key_share_lengths": [
+              32
+            ],
+            "supported_versions": [
+              "TLSv1.3"
+            ],
+            "sni": "kx01.lab.test",
+            "extensions": [
+              0,
+              5,
+              10,
+              11,
+              13,
+              18,
+              23,
+              43,
+              50,
+              51,
+              65281
+            ],
+            "message_bytes": 242
+          }
+        ],
+        "hrr_seen": false,
+        "hrr_selected_group": null,
+        "server_hello": {
+          "hrr": false,
+          "cipher_suite": 4865,
+          "version": "TLSv1.3",
+          "group": 29,
+          "key_share_length": 32
+        },
+        "tls12_named_curve": null,
+        "alerts_server": [],
+        "alerts_client": [],
+        "negotiated_version": "TLSv1.3",
+        "negotiated_group": 29,
+        "outcome": "ok",
+        "client": "10.211.0.8:56674",
+        "server": "10.211.0.3:443",
+        "client_data_segments": 3,
+        "tcp_gap": false,
+        "parser": "tlsparse/0.1"
+      },
+      "tshark": {
+        "impl": "tshark",
+        "client_hellos": [
+          {
+            "supported_groups": [
+              29,
+              23
+            ],
+            "key_share_groups": [
+              29
+            ],
+            "supported_versions": [
+              "TLSv1.3"
+            ]
+          }
+        ],
+        "hrr_seen": false,
+        "outcome": "ok",
+        "negotiated_version": "TLSv1.3",
+        "negotiated_group": 29,
+        "alert": null
+      }
+    },
+    "conformance": {
+      "ok": true,
+      "diffs": []
+    }
+  }
+]

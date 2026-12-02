@@ -1,0 +1,218 @@
+{
+  "schema_version": "S2-adapter.3",
+  "execution_status": "scanner_nonzero",
+  "s1": {
+    "schema_version": "S1-adapter.2",
+    "execution_status": "scanner_nonzero",
+    "interpretations": {
+      "strict": {
+        "hybrid_supported": {
+          "value": "unknown",
+          "status": "abstained",
+          "evidence": [
+            "scanner_nonzero"
+          ],
+          "kind": "execution_failure"
+        },
+        "retry_behaviour": {
+          "value": "unknown",
+          "status": "abstained",
+          "evidence": [
+            "scanner_nonzero"
+          ],
+          "kind": "execution_failure"
+        },
+        "tls13_supported": {
+          "value": "unknown",
+          "status": "abstained",
+          "evidence": [
+            "scanner_nonzero"
+          ],
+          "kind": "execution_failure"
+        },
+        "tls12_supported": {
+          "value": "unknown",
+          "status": "abstained",
+          "evidence": [
+            "scanner_nonzero"
+          ],
+          "kind": "execution_failure"
+        },
+        "accepts_classical_from_hybrid_capable_client": {
+          "value": "unknown",
+          "status": "abstained",
+          "evidence": [
+            "scanner_nonzero"
+          ],
+          "kind": "execution_failure"
+        }
+      },
+      "lenient": {
+        "hybrid_supported": {
+          "value": "unknown",
+          "status": "abstained",
+          "evidence": [
+            "scanner_nonzero"
+          ],
+          "kind": "execution_failure"
+        },
+        "retry_behaviour": {
+          "value": "unknown",
+          "status": "abstained",
+          "evidence": [
+            "scanner_nonzero"
+          ],
+          "kind": "execution_failure"
+        },
+        "tls13_supported": {
+          "value": "unknown",
+          "status": "abstained",
+          "evidence": [
+            "scanner_nonzero"
+          ],
+          "kind": "execution_failure"
+        },
+        "tls12_supported": {
+          "value": "unknown",
+          "status": "abstained",
+          "evidence": [
+            "scanner_nonzero"
+          ],
+          "kind": "execution_failure"
+        },
+        "accepts_classical_from_hybrid_capable_client": {
+          "value": "unknown",
+          "status": "abstained",
+          "evidence": [
+            "scanner_nonzero"
+          ],
+          "kind": "execution_failure"
+        }
+      }
+    },
+    "interpretation_sensitive_questions": []
+  },
+  "interpretations": {
+    "strict": {
+      "hybrid_supported": {
+        "value": "unknown",
+        "status": "abstained",
+        "kind": "execution_failure",
+        "evidence": [
+          "scanner_nonzero"
+        ]
+      },
+      "pq_pure_supported": {
+        "value": "unknown",
+        "status": "abstained",
+        "kind": "execution_failure",
+        "evidence": [
+          "scanner_nonzero"
+        ]
+      },
+      "browser_like_outcome": {
+        "value": "unknown",
+        "status": "abstained",
+        "kind": "execution_failure",
+        "evidence": [
+          "scanner_nonzero"
+        ]
+      },
+      "classical_forced_by_hrr": {
+        "value": "unknown",
+        "status": "abstained",
+        "kind": "execution_failure",
+        "evidence": [
+          "scanner_nonzero"
+        ]
+      },
+      "retry_behaviour": {
+        "value": "unknown",
+        "status": "derived",
+        "kind": "derived",
+        "evidence": [
+          "scanner_nonzero"
+        ],
+        "origin_kind": "execution_failure",
+        "derivation": "No direct retry evidence; inherited/absent retry is not scored."
+      },
+      "tls12_handshake_succeeds": {
+        "value": "unknown",
+        "status": "abstained",
+        "kind": "execution_failure",
+        "evidence": [
+          "scanner_nonzero"
+        ]
+      },
+      "tls13_handshake_succeeds": {
+        "value": "unknown",
+        "status": "abstained",
+        "kind": "execution_failure",
+        "evidence": [
+          "scanner_nonzero"
+        ]
+      }
+    },
+    "lenient": {
+      "hybrid_supported": {
+        "value": "unknown",
+        "status": "abstained",
+        "kind": "execution_failure",
+        "evidence": [
+          "scanner_nonzero"
+        ]
+      },
+      "pq_pure_supported": {
+        "value": "unknown",
+        "status": "abstained",
+        "kind": "execution_failure",
+        "evidence": [
+          "scanner_nonzero"
+        ]
+      },
+      "browser_like_outcome": {
+        "value": "unknown",
+        "status": "abstained",
+        "kind": "execution_failure",
+        "evidence": [
+          "scanner_nonzero"
+        ]
+      },
+      "classical_forced_by_hrr": {
+        "value": "unknown",
+        "status": "abstained",
+        "kind": "execution_failure",
+        "evidence": [
+          "scanner_nonzero"
+        ]
+      },
+      "retry_behaviour": {
+        "value": "unknown",
+        "status": "derived",
+        "kind": "derived",
+        "evidence": [
+          "scanner_nonzero"
+        ],
+        "origin_kind": "execution_failure",
+        "derivation": "No direct retry evidence; inherited/absent retry is not scored."
+      },
+      "tls12_handshake_succeeds": {
+        "value": "unknown",
+        "status": "abstained",
+        "kind": "execution_failure",
+        "evidence": [
+          "scanner_nonzero"
+        ]
+      },
+      "tls13_handshake_succeeds": {
+        "value": "unknown",
+        "status": "abstained",
+        "kind": "execution_failure",
+        "evidence": [
+          "scanner_nonzero"
+        ]
+      }
+    }
+  },
+  "interpretation_sensitive_questions": []
+}

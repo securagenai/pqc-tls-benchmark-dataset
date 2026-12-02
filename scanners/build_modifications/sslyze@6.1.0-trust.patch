@@ -1,0 +1,5 @@
+--- /dev/null
++++ scanners/sslyze@6.1.0/build-v2/Dockerfile
+@@ -0,0 +1,2 @@
++FROM pqclab/sslyze:6.1.0
++COPY trust/ /

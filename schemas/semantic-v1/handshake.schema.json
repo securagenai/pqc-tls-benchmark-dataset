@@ -1,0 +1,188 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "semantic-v1 handshake",
+  "type": "object",
+  "properties": {
+    "client": {
+      "type": "object",
+      "properties": {
+        "outcome": {
+          "enum": [
+            "ok",
+            "failed"
+          ]
+        },
+        "negotiated_version": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "TLSv1.2",
+            "TLSv1.3",
+            null
+          ]
+        },
+        "negotiated_group": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 65535
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "hrr_seen": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "outcome",
+        "negotiated_version",
+        "negotiated_group",
+        "hrr_seen"
+      ],
+      "additionalProperties": true
+    },
+    "pcap": {
+      "type": "object",
+      "properties": {
+        "ours": {
+          "type": "object",
+          "properties": {
+            "outcome": {
+              "enum": [
+                "ok",
+                "failed"
+              ]
+            },
+            "negotiated_version": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "TLSv1.2",
+                "TLSv1.3",
+                null
+              ]
+            },
+            "negotiated_group": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 65535
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "hrr_seen": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "outcome",
+            "negotiated_version",
+            "negotiated_group",
+            "hrr_seen"
+          ],
+          "additionalProperties": true
+        },
+        "tshark": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "outcome": {
+                  "enum": [
+                    "ok",
+                    "failed"
+                  ]
+                },
+                "negotiated_version": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "enum": [
+                    "TLSv1.2",
+                    "TLSv1.3",
+                    null
+                  ]
+                },
+                "negotiated_group": {
+                  "anyOf": [
+                    {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 65535
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "hrr_seen": {
+                  "type": [
+                    "boolean",
+                    "null"
+                  ]
+                }
+              },
+              "required": [
+                "outcome",
+                "negotiated_version",
+                "negotiated_group",
+                "hrr_seen"
+              ],
+              "additionalProperties": true
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "ours",
+        "tshark"
+      ],
+      "additionalProperties": true
+    },
+    "conformance": {
+      "type": "object",
+      "properties": {
+        "ok": {
+          "type": "boolean"
+        },
+        "diffs": {
+          "type": "array",
+          "items": {}
+        }
+      },
+      "required": [
+        "ok",
+        "diffs"
+      ],
+      "additionalProperties": true
+    }
+  },
+  "required": [
+    "client",
+    "pcap",
+    "conformance"
+  ],
+  "additionalProperties": true
+}

@@ -1,0 +1,28 @@
+{
+  "_note": "[P] Batch-2 profile supplement; merge with unchanged profiles/profiles.json only after build/run approval.",
+  "profiles": {
+    "P4": {
+      "desc": "pure MLKEM768 only, TLS 1.3",
+      "offer": {
+        "versions": [
+          "TLSv1.3"
+        ],
+        "supported_groups": [
+          513
+        ],
+        "key_share_groups": [
+          513
+        ]
+      },
+      "openssl": [
+        "-tls1_3",
+        "-groups",
+        "MLKEM768"
+      ],
+      "go": null,
+      "go_note": "[V] Go 1.26.0 crypto/tls/key_schedule.go keyExchangeForCurveID only implements classical and hybrid groups, not 513; https://github.com/golang/go/blob/go1.26.0/src/crypto/tls/key_schedule.go#L67-L104 (read 2026-11-07). CurvePreferences cannot add an implementation.",
+      "openssl_note": "[V] OpenSSL 3.5.7 doc/man3/SSL_CTX_set1_curves.pod DESCRIPTION: leftmost valid group sends a share; providers/common/capabilities.c registers MLKEM768 (TLS 1.3), include/internal/tlsgroups.h defines 0x0201. Pcap conformance remains [P].",
+      "confirmation_rule": "single client plus two agreeing pcap parsers, as P3"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "scanned_at": "2026-11-07T19:58:42.741492985+00:00",
+  "compliance_mode": "Nist",
+  "targets": [
+    {
+      "target": "cal01.lab.test:443",
+      "port": 443,
+      "score": {
+        "total": 0,
+        "key_exchange": {
+          "name": "key_exchange",
+          "points": 0,
+          "max_points": 50,
+          "notes": []
+        },
+        "tls_version": {
+          "name": "tls_version",
+          "points": 0,
+          "max_points": 15,
+          "notes": []
+        },
+        "cipher_suite": {
+          "name": "cipher_suite",
+          "points": 0,
+          "max_points": 15,
+          "notes": []
+        },
+        "cert_chain": {
+          "name": "cert_chain",
+          "points": 0,
+          "max_points": 15,
+          "notes": [
+            "cert chain not audited yet"
+          ]
+        },
+        "downgrade_posture": {
+          "name": "downgrade_posture",
+          "points": 0,
+          "max_points": 5,
+          "notes": []
+        }
+      },
+      "hndl": {
+        "rating": "High",
+        "exposure_window_years": 4.0,
+        "cert_expires_before_q_day": false,
+        "notes": []
+      },
+      "findings": [],
+      "cert_chain": null,
+      "cipher_inventory": null,
+      "downgrade": {
+        "Accepted": {
+          "negotiated_version": "Tls12"
+        }
+      },
+      "error": "TLS handshake failed: invalid peer certificate: UnknownIssuer"
+    }
+  ]
+}

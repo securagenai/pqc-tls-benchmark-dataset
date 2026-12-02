@@ -1,0 +1,23 @@
+lab/downloads/source/openssl-3.5.7/doc/man3/SSL_CTX_set1_curves.pod
+192: For a TLS 1.3 server, the groups in the string I<list> will be used to determine which group
+193: is used for the key agreement. The preference order of the group tuples is determined
+194: by the order of the tuples in the array, and the preference order of the groups within
+195: a group tuple is determined by the order of the groups in the tuple. Server preference
+196: can be enforced by setting B<SSL_OP_CIPHER_SERVER_PREFERENCE> using
+197: B<SSL_set_options> (default: client preference).
+198: 
+199: The server will select the group to be used for a key agreement using the following
+200: pseudo-code algorithm:
+201: 
+202:  FOR each group tuple
+203:      IF client preference (= default)
+204:          FOR each client key-share group
+205:              IF current key-share group is also part of current group tuple: SH, return success
+206:          FOR each client supported groups
+207:              IF current supported group is also part of current group tuple: HRR, return success
+208:      ELSE (= server preference = with SSL_OP_CIPHER_SERVER_PREFERENCE option set)
+209:          FOR each group in current tuple
+210:              IF current group is also part of client key-share groups: SH, return success
+211:          FOR each group in current tuple
+212:              IF current group is also part of client supported groups: HRR, return success
+213:  return failure

@@ -1,0 +1,52 @@
+[
+  {
+    "provenance": "synthetic",
+    "description": "Minimal synthetic fixture using the pinned output grammar; not a real endpoint run.",
+    "state": "hybrid_detected",
+    "raw": "{\"schema_version\": \"1.0\", \"targets\": [{\"negotiated_group\": {\"code_point\": 4588, \"name\": \"X25519MLKEM768\", \"is_pqc\": true}}]}",
+    "execution_status": "completed"
+  },
+  {
+    "provenance": "synthetic",
+    "description": "Minimal synthetic fixture using the pinned output grammar; not a real endpoint run. Explicit TLS version denial used where default output has no explicit hybrid-negative field.",
+    "state": "explicit_negative",
+    "raw": "{\"schema_version\": \"1.0\", \"targets\": [{\"findings\": [{\"kind\": {\"ClassicalKeyExchangeOnly\": {\"group\": {\"code_point\": 29}}}}]}]}",
+    "execution_status": "completed",
+    "question": "hybrid_supported"
+  },
+  {
+    "provenance": "synthetic",
+    "description": "Minimal synthetic fixture using the pinned output grammar; not a real endpoint run.",
+    "state": "field_absent",
+    "raw": "{\"schema_version\": \"1.0\", \"targets\": [{}]}",
+    "execution_status": "completed"
+  },
+  {
+    "provenance": "synthetic",
+    "description": "Minimal synthetic fixture using the pinned output grammar; not a real endpoint run. Hypothetical tool limitation message; not observed on CAL-01.",
+    "state": "unsupported",
+    "raw": "{\"schema_version\": \"1.0\", \"targets\": [{\"error\": \"Cannot test ML-KEM groups\"}]}",
+    "execution_status": "completed"
+  },
+  {
+    "provenance": "synthetic",
+    "description": "Minimal synthetic fixture using the pinned output grammar; not a real endpoint run.",
+    "state": "timeout",
+    "raw": "{\"schema_version\": \"1.0\", \"targets\": [{\"negotiated_group\": {\"code_point\": 4588, \"name\": \"X25519MLKEM768\", \"is_pqc\": true}}]}",
+    "execution_status": "harness_timeout"
+  },
+  {
+    "provenance": "synthetic",
+    "description": "Minimal synthetic fixture using the pinned output grammar; not a real endpoint run.",
+    "state": "failed_execution",
+    "raw": "{\"schema_version\": \"1.0\", \"targets\": [{\"negotiated_group\": {\"code_point\": 4588, \"name\": \"X25519MLKEM768\", \"is_pqc\": true}}]}",
+    "execution_status": "execution_failed"
+  },
+  {
+    "provenance": "synthetic",
+    "description": "Minimal synthetic fixture using the pinned output grammar; not a real endpoint run. No group inventory is presented: empty findings are absence, not an exhaustive inventory.",
+    "state": "inventory_omission",
+    "raw": "{\"schema_version\": \"1.0\", \"targets\": [{\"findings\": []}]}",
+    "execution_status": "completed"
+  }
+]

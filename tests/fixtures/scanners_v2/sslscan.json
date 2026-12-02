@@ -1,0 +1,52 @@
+[
+  {
+    "provenance": "synthetic",
+    "description": "Minimal synthetic fixture using the pinned output grammar; not a real endpoint run.",
+    "state": "hybrid_detected",
+    "raw": "Server Key Exchange Group(s):\nTLSv1.3 192 bits X25519MLKEM768\n\nSSL Certificate:",
+    "execution_status": "completed"
+  },
+  {
+    "provenance": "synthetic",
+    "description": "Minimal synthetic fixture using the pinned output grammar; not a real endpoint run. Explicit TLS version denial used where default output has no explicit hybrid-negative field.",
+    "state": "explicit_negative",
+    "raw": "TLSv1.3 disabled",
+    "execution_status": "completed",
+    "question": "tls13_supported"
+  },
+  {
+    "provenance": "synthetic",
+    "description": "Minimal synthetic fixture using the pinned output grammar; not a real endpoint run.",
+    "state": "field_absent",
+    "raw": "Version information only",
+    "execution_status": "completed"
+  },
+  {
+    "provenance": "synthetic",
+    "description": "Minimal synthetic fixture using the pinned output grammar; not a real endpoint run. Hypothetical tool limitation message; not observed on CAL-01.",
+    "state": "unsupported",
+    "raw": "Cannot test ML-KEM groups",
+    "execution_status": "completed"
+  },
+  {
+    "provenance": "synthetic",
+    "description": "Minimal synthetic fixture using the pinned output grammar; not a real endpoint run.",
+    "state": "timeout",
+    "raw": "Server Key Exchange Group(s):\nTLSv1.3 192 bits X25519MLKEM768\n\nSSL Certificate:",
+    "execution_status": "harness_timeout"
+  },
+  {
+    "provenance": "synthetic",
+    "description": "Minimal synthetic fixture using the pinned output grammar; not a real endpoint run.",
+    "state": "failed_execution",
+    "raw": "Server Key Exchange Group(s):\nTLSv1.3 192 bits X25519MLKEM768\n\nSSL Certificate:",
+    "execution_status": "execution_failed"
+  },
+  {
+    "provenance": "synthetic",
+    "description": "Minimal synthetic fixture using the pinned output grammar; not a real endpoint run.",
+    "state": "inventory_omission",
+    "raw": "Server Key Exchange Group(s):\nTLSv1.3 128 bits x25519\n\nSSL Certificate:",
+    "execution_status": "completed"
+  }
+]

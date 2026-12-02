@@ -1,0 +1,77 @@
+{
+  "scanner": "sslyze",
+  "endpoint": "KX-05",
+  "policy": "strict",
+  "question": "pq_pure_supported",
+  "truth": "yes",
+  "answer": "no",
+  "status": "wrong",
+  "stable": true,
+  "repetitions": [
+    {
+      "score": "wrong",
+      "evidence_basis": "inventory_omission",
+      "attribution": {
+        "cause": "unattributed",
+        "scored_by": "strict omission policy",
+        "supporting_evidence": []
+      },
+      "answer": {
+        "value": "no",
+        "status": "claimed",
+        "kind": "inventory_omission",
+        "evidence": [
+          "X25519, secp256r1"
+        ]
+      },
+      "connection": null,
+      "rep": 1,
+      "status": "wrong",
+      "evidence": "runs/s2b/raw/sslyze@6.1.0/KX-05/rep1/invocation.json"
+    },
+    {
+      "score": "wrong",
+      "evidence_basis": "inventory_omission",
+      "attribution": {
+        "cause": "unattributed",
+        "scored_by": "strict omission policy",
+        "supporting_evidence": []
+      },
+      "answer": {
+        "value": "no",
+        "status": "claimed",
+        "kind": "inventory_omission",
+        "evidence": [
+          "X25519, secp256r1"
+        ]
+      },
+      "connection": null,
+      "rep": 2,
+      "status": "wrong",
+      "evidence": "runs/s2b/raw/sslyze@6.1.0/KX-05/rep2/invocation.json"
+    },
+    {
+      "score": "wrong",
+      "evidence_basis": "inventory_omission",
+      "attribution": {
+        "cause": "unattributed",
+        "scored_by": "strict omission policy",
+        "supporting_evidence": []
+      },
+      "answer": {
+        "value": "no",
+        "status": "claimed",
+        "kind": "inventory_omission",
+        "evidence": [
+          "X25519, secp256r1"
+        ]
+      },
+      "connection": null,
+      "rep": 3,
+      "status": "wrong",
+      "evidence": "runs/s2b/raw/sslyze@6.1.0/KX-05/rep3/invocation.json"
+    }
+  ],
+  "over_attestations": 0,
+  "under_attestations": 3
+}

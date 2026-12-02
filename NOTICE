@@ -1,0 +1,81 @@
+Copyright 2026 securagen.ai
+
+[S] Release version: v1.0.0.
+Public repository: https://github.com/securagenai/pqc-tls-benchmark-dataset.
+Dataset DOI: 10.5281/zenodo.24372080.
+
+Authors: Georgios Feretzakis and Alexandros Papaspyridis. [S]
+
+Affiliation: securagen.ai, Athens, Greece. Contact: research@securagen.ai (errata and questions). [S]
+
+[S] Project code: Apache-2.0. Project data: CC BY 4.0. Chosen by the authors.
+Third-party program text retains the applicable upstream terms. See THIRD_PARTY_NOTICES.md.
+The project grants do not extend to third-party material or approve publication.
+
+Third-party material inventory (source licences, not a legal conclusion that
+all generated output is governed by the tool's source licence):
+- sslscan 2.2.3: GPL-3.0-or-later source with the upstream OpenSSL linking exception; tests/fixtures/scanners* contain output excerpts;
+  scanners/sslscan@2.2.3/build contains upstream build patches and provenance.
+  Upstream: https://github.com/rbsec/sslscan/tree/2.2.3
+- testssl.sh 3.2.5: GPL-2.0 source; real output excerpts and grammar fixtures;
+  upstream build/source provenance under scanners/testssl.sh@3.2.5/.
+  Upstream: https://github.com/testssl/testssl.sh/tree/v3.2.5
+- SSLyze 6.1.0 / 6.3.1 and nassl 5.4.0: AGPL-3.0 per archived PyPI metadata;
+  output fixtures and minimal package/stack provenance are retained.
+  Upstream: https://github.com/nabla-c0d3/sslyze
+- pqaudit (Rust crate, github.com/YasogaN/pqaudit) 0.2.0: Apache-2.0 source; output fixtures and build provenance.
+  Upstream: https://crates.io/crates/pqaudit/0.2.0
+- OpenSSL 3.5.5 / 3.5.7 / 3.5.9 build inputs: Apache-2.0; nginx 1.30.4 / 1.30.6: BSD-2-Clause;
+  no upstream source tarballs or binaries are included in the source snapshot.
+- Other installed package licences are listed in minimal dependency metadata;
+  unknown entries remain pending rather than being inferred.
+
+Historical outputs, lab captures and client session material are generated
+lab test data; no production credentials are intended for distribution.
+Full raw evidence archives are separate, immutable assets. Their licence and attribution sidecars are listed in THIRD_PARTY_NOTICES.md. The modification notes identify formatting changes and removed host paths.
+Upstream copyright notices are retained.
+
+Third-party output excerpts retain their applicable upstream terms.
+Per-patch attribution, full licence texts and dated changes are listed in THIRD_PARTY_NOTICES.md.
+
+Build modifications distributed with this source package:
+- scanners/sslscan@2.2.3/build/upstream.patch is a modification of GPL-3.0-or-later
+  software and is distributed under GPL-3.0-or-later with the upstream OpenSSL linking exception. The verbatim upstream licence
+  is included there as LICENSE-GPL-3.0; MODIFICATIONS.md records the changes.
+- scanners/testssl.sh@3.2.5/build/Dockerfile and its companion upstream.patch
+  are modifications of GPL-2.0 software and are distributed under GPL-2.0.
+  The verbatim upstream licence is included there as LICENSE-GPL-2.0;
+  MODIFICATIONS.md records the changes.
+These third-party terms are not replaced by the project licences.
+The other scanner build wrappers and resolved dependency lists do not patch
+upstream scanner source; no upstream source tarball or executable is shipped.
+
+## Original evidence archive disclosure
+
+Thirteen original evidence archives accompany the source package as separate downloads at release. [P] [N01](docs/public_claims_trace.md#n01)
+
+The archives contain absolute project-directory paths from the build host, root file ownership and Docker execution metadata for the lab containers. [X] [N02](docs/public_claims_trace.md#n02)
+
+The archives also contain disposable TLS certificates, keys and session secrets from documented lab and sandbox connections. Retained provenance identifies no non-lab service for this material; the audits do not establish the universal absence of sensitive content. [X] [N03](docs/public_claims_trace.md#n03)
+
+
+The audits searched full archive contents using patterns and reviewed matches; pattern-based checks cannot prove the absence of every secret. [X] [N05](docs/public_claims_trace.md#n05)
+
+The lab ran on a Linux host under WSL2; startup logs and package metadata can retain operating-system strings. [S] [N06](docs/public_claims_trace.md#n06)
+
+
+Scanners were built from verified upstream sources with dependencies and base images pinned for reproducibility. Scanner program code was not changed; build files (Dockerfiles, sslscan’s Makefile and trust-store additions) were patched, as documented in the repository. sslscan 2.2.3 uses OpenSSL 3.5.9 in place of its moving latest-3.5-release selector, whose latest release was also 3.5.9 on the evaluation date. testssl.sh 3.2.5 has bundled OpenSSL 1.0.2-bad plus system OpenSSL 3.5.0; both stable SSLyze builds use nassl 5.4.0 with bundled OpenSSL 1.1.1w and 1.0.2e; pqaudit 0.2.0 uses rustls with aws-lc-rs. Every image includes the lab CA in its system trust store, intentionally affecting certificate validation by system-store consumers; SSLyze and pqaudit use their own trust stores and do not use that addition for their primary certificate validation. Default invocation means the named release, built as described in scanners/; behaviour-neutrality of the pinned environment is not claimed. [X] [N07](docs/public_claims_trace.md#n07)
+
+[X] Additional runtime, build and verification dependencies for SSLyze 6.3.1 are individually inventoried by name/version/hash/licence in release/third_party_currency.json; verifier dependencies do not enter the scanner image. Currency server build inputs and package records are in scanners/. This is source-term inventory, not redistribution clearance.
+
+[V] pqaudit source: https://github.com/YasogaN/pqaudit/tree/v0.2.0; the retained source verification records identify the evaluated crate.
+
+The authors are affiliated with securagen.ai, which develops SecuraPQC, a software product for managing evidence in the transition to post-quantum cryptography; its roadmap includes importing results from third-party TLS scanners. This interest influenced the inclusion of the questions on client outcome and retry behaviour. No securagen.ai software was evaluated, and any future evaluation of such software on this benchmark will be pre-specified and reported separately. [S] [N08](docs/public_claims_trace.md#n08)
+
+Each answer is traceable to its raw output and invocation capture. Attribution to an individual connection requires the linkage rule to be satisfied. Under the frozen same-connection rule, no claim was linkable to the defined P1 offer; this does not show that the tools cannot report negotiated groups. [X] [N09](docs/public_claims_trace.md#n09)
+
+[X] Supplementary builds: sslscan 2.2.4 (GPL-3.0-or-later), testssl.sh
+3.3dev at 3edc351 (GPL-2.0-only), SSLyze dev at 5401672 (AGPL-3.0),
+nassl 7.0.0 (AGPL-3.0), dnspython 2.9.2 (ISC) and pqaudit 0.3.0 (Apache-2.0, tag v0.3.0, [pinned commit](https://github.com/YasogaN/pqaudit/commit/ea660e0a4d5d31e33a63db1b62c8fe582a982350)). Source links and
+pinned build records are listed in THIRD_PARTY_NOTICES.md. These
+notices also apply to the supplementary evidence. See the [inventory of fonts embedded in the paper](THIRD_PARTY_NOTICES.md#fonts-embedded-in-the-accompanying-paper).

@@ -1,0 +1,25 @@
+{
+  "tier": 1,
+  "commit": "4f17be931a9d60f3f987975aea8221f1a8eaf7aa",
+  "files": 94,
+  "equal": true,
+  "hashes": {
+    "testssl-v3.2.5.tar.gz": "23bb53d50ae093b89631e9fff547c087f632bf35f7a3d7dc78dd4ffff56cd779",
+    "testssl-git.tar": "425ae3fb2311bedf0544771cd2515e92ef33f5eb47abc5ed12d1377b3b8e1c83"
+  },
+  "signature": {
+    "tag": "v3.2.5",
+    "fingerprint": "D8342DA2F5041387E17F4CA14D9CA7F2E2FA20B3",
+    "status": [
+      "GOODSIG",
+      "VALIDSIG"
+    ],
+    "created": 1793811708,
+    "key_expiry": 1923324626,
+    "sources": [
+      "https://github.com/drwetter.gpg",
+      "https://keys.openpgp.org/vks/v1/by-fingerprint/D8342DA2F5041387E17F4CA14D9CA7F2E2FA20B3"
+    ],
+    "note": "GitHub copy stale; matching fingerprint from keyserver extends expiry with self-signature; verified after both imported into isolated GNUPGHOME"
+  }
+}

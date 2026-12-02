@@ -1,0 +1,68 @@
+[
+  {
+    "target": "cal01.lab.test:443",
+    "rep": 1,
+    "exit_code": 1,
+    "status": "scanner_nonzero",
+    "seconds": 1.5538254189887084,
+    "connections": 579,
+    "p1_connections": 0,
+    "linked_claims": 0,
+    "source": "scanners/sslyze@6.3.1/calibration/CAL-01/rep1/invocation.json"
+  },
+  {
+    "target": "cal01.lab.test:443",
+    "rep": 2,
+    "exit_code": 1,
+    "status": "scanner_nonzero",
+    "seconds": 1.4385596750071272,
+    "connections": 579,
+    "p1_connections": 0,
+    "linked_claims": 0,
+    "source": "scanners/sslyze@6.3.1/calibration/CAL-01/rep2/invocation.json"
+  },
+  {
+    "target": "cal01.lab.test:443",
+    "rep": 3,
+    "exit_code": 1,
+    "status": "scanner_nonzero",
+    "seconds": 1.2553704180172645,
+    "connections": 579,
+    "p1_connections": 0,
+    "linked_claims": 0,
+    "source": "scanners/sslyze@6.3.1/calibration/CAL-01/rep3/invocation.json"
+  },
+  {
+    "target": "cal02.lab.test:443",
+    "rep": 1,
+    "exit_code": 1,
+    "status": "scanner_nonzero",
+    "seconds": 1.5196435730322264,
+    "connections": 579,
+    "p1_connections": 0,
+    "linked_claims": 0,
+    "source": "scanners/sslyze@6.3.1/calibration/CAL-02/rep1/invocation.json"
+  },
+  {
+    "target": "cal02.lab.test:443",
+    "rep": 2,
+    "exit_code": 1,
+    "status": "scanner_nonzero",
+    "seconds": 1.2395702559733763,
+    "connections": 579,
+    "p1_connections": 0,
+    "linked_claims": 0,
+    "source": "scanners/sslyze@6.3.1/calibration/CAL-02/rep2/invocation.json"
+  },
+  {
+    "target": "cal02.lab.test:443",
+    "rep": 3,
+    "exit_code": 1,
+    "status": "scanner_nonzero",
+    "seconds": 1.2526194070233032,
+    "connections": 579,
+    "p1_connections": 0,
+    "linked_claims": 0,
+    "source": "scanners/sslyze@6.3.1/calibration/CAL-02/rep3/invocation.json"
+  }
+]

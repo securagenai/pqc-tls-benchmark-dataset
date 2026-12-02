@@ -1,0 +1,7 @@
+{
+  "pqclab/go-client:local": "sha256:649412eb07f197bf1f66817725ec82a4b67c7ce68333e90c0881b0d77c9ecdae",
+  "pqclab/capture:local": "sha256:e92410dc57455f5761c3dc099b7f52cc3894379f9ee18787b2d8dff6574191a6",
+  "pqclab/nginx-openssl:3.5.7": "sha256:3f67fed547a9b11ed5551dcd1b6f31b65d89bfa0076bba1cd1cd1b2fc6d03681",
+  "pqclab/nginx-openssl:3.5.5": "sha256:69068cf9232738d1ffbc079a367be6e02678e959dcf510cee100f8081cdcd7cc",
+  "pqclab/nginx-openssl:3.5.9-nginx1.30.6": "sha256:3937a7f107b86774e17801e83055e3cb77bcc08308285ccbaa011f225eb7ed43"
+}

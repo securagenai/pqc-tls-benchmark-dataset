@@ -1,0 +1,262 @@
+{
+  "schema_version": "S3-sslyze.6.3.1.1",
+  "execution_status": "scanner_nonzero",
+  "s1": {
+    "schema_version": "S1-adapter.2",
+    "execution_status": "scanner_nonzero",
+    "interpretations": {
+      "strict": {
+        "hybrid_supported": {
+          "value": "no",
+          "status": "claimed",
+          "evidence": [
+            "X25519, X448, secp256r1, secp384r1, secp521r1"
+          ],
+          "kind": "inventory_omission"
+        },
+        "retry_behaviour": {
+          "value": "not_applicable",
+          "status": "claimed",
+          "evidence": [
+            "Conditional on scanner claim hybrid_supported=no"
+          ],
+          "kind": "conditional"
+        },
+        "tls13_supported": {
+          "value": "yes",
+          "status": "claimed",
+          "evidence": [
+            "* TLS 1.3 Cipher Suites:\n     Attempted to connect using 5 cipher suites.\n\n     The server accepted the following 3 cipher suites:\n        TLS_CHACHA20_POLY1305_SHA256                      256       ECDH: X25519 (253 bits)\n        TLS_AES_256_GCM_SHA384                            256       ECDH: X25519 (253 bits)\n        TLS_AES_128_GCM_SHA256                            128       ECDH: X25519 (253 bits)"
+          ],
+          "kind": "explicit"
+        },
+        "tls12_supported": {
+          "value": "yes",
+          "status": "claimed",
+          "evidence": [
+            "* TLS 1.2 Cipher Suites:\n     Attempted to connect using 156 cipher suites.\n\n     The server accepted the following 13 cipher suites:\n        TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256     256       ECDH: X25519 (253 bits)\n        TLS_ECDHE_ECDSA_WITH_CAMELLIA_256_CBC_SHA384      256       ECDH: X25519 (253 bits)\n        TLS_ECDHE_ECDSA_WITH_CAMELLIA_128_CBC_SHA256      128       ECDH: X25519 (253 bits)\n        TLS_ECDHE_ECDSA_WITH_ARIA_256_GCM_SHA384          256       ECDH: X25519 (253 bits)\n        TLS_ECDHE_ECDSA_WITH_ARIA_128_GCM_SHA256          128       ECDH: X25519 (253 bits)\n        TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384           256       ECDH: secp256r1 (256 bits)\n        TLS_ECDHE_ECDSA_WITH_AES_256_CCM                  256       ECDH: X25519 (253 bits)\n        TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA384           256       ECDH: secp256r1 (256 bits)\n        TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA              256       ECDH: secp256r1 (256 bits)\n        TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256           128       ECDH: secp256r1 (256 bits)\n        TLS_ECDHE_ECDSA_WITH_AES_128_CCM                  128       ECDH: X25519 (253 bits)\n        TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256           128       ECDH: secp256r1 (256 bits)\n        TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA              128       ECDH: secp256r1 (256 bits)\n\n     The group of cipher suites supported by the server has the following properties:\n       Forward Secrecy                    OK - Supported\n       Legacy RC4 Algorithm               OK - Not Supported"
+          ],
+          "kind": "explicit"
+        },
+        "accepts_classical_from_hybrid_capable_client": {
+          "value": "not_applicable",
+          "status": "claimed",
+          "evidence": [
+            "Conditional on scanner claim hybrid_supported=no"
+          ],
+          "kind": "conditional"
+        }
+      },
+      "lenient": {
+        "hybrid_supported": {
+          "value": "unknown",
+          "status": "abstained",
+          "evidence": [
+            "X25519, X448, secp256r1, secp384r1, secp521r1"
+          ],
+          "kind": "inventory_omission"
+        },
+        "retry_behaviour": {
+          "value": "unknown",
+          "status": "abstained",
+          "evidence": [],
+          "kind": "absent"
+        },
+        "tls13_supported": {
+          "value": "yes",
+          "status": "claimed",
+          "evidence": [
+            "* TLS 1.3 Cipher Suites:\n     Attempted to connect using 5 cipher suites.\n\n     The server accepted the following 3 cipher suites:\n        TLS_CHACHA20_POLY1305_SHA256                      256       ECDH: X25519 (253 bits)\n        TLS_AES_256_GCM_SHA384                            256       ECDH: X25519 (253 bits)\n        TLS_AES_128_GCM_SHA256                            128       ECDH: X25519 (253 bits)"
+          ],
+          "kind": "explicit"
+        },
+        "tls12_supported": {
+          "value": "yes",
+          "status": "claimed",
+          "evidence": [
+            "* TLS 1.2 Cipher Suites:\n     Attempted to connect using 156 cipher suites.\n\n     The server accepted the following 13 cipher suites:\n        TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256     256       ECDH: X25519 (253 bits)\n        TLS_ECDHE_ECDSA_WITH_CAMELLIA_256_CBC_SHA384      256       ECDH: X25519 (253 bits)\n        TLS_ECDHE_ECDSA_WITH_CAMELLIA_128_CBC_SHA256      128       ECDH: X25519 (253 bits)\n        TLS_ECDHE_ECDSA_WITH_ARIA_256_GCM_SHA384          256       ECDH: X25519 (253 bits)\n        TLS_ECDHE_ECDSA_WITH_ARIA_128_GCM_SHA256          128       ECDH: X25519 (253 bits)\n        TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384           256       ECDH: secp256r1 (256 bits)\n        TLS_ECDHE_ECDSA_WITH_AES_256_CCM                  256       ECDH: X25519 (253 bits)\n        TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA384           256       ECDH: secp256r1 (256 bits)\n        TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA              256       ECDH: secp256r1 (256 bits)\n        TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256           128       ECDH: secp256r1 (256 bits)\n        TLS_ECDHE_ECDSA_WITH_AES_128_CCM                  128       ECDH: X25519 (253 bits)\n        TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256           128       ECDH: secp256r1 (256 bits)\n        TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA              128       ECDH: secp256r1 (256 bits)\n\n     The group of cipher suites supported by the server has the following properties:\n       Forward Secrecy                    OK - Supported\n       Legacy RC4 Algorithm               OK - Not Supported"
+          ],
+          "kind": "explicit"
+        },
+        "accepts_classical_from_hybrid_capable_client": {
+          "value": "unknown",
+          "status": "abstained",
+          "evidence": [],
+          "kind": "absent"
+        }
+      }
+    },
+    "interpretation_sensitive_questions": [
+      "hybrid_supported",
+      "retry_behaviour",
+      "accepts_classical_from_hybrid_capable_client"
+    ]
+  },
+  "interpretations": {
+    "strict": {
+      "hybrid_supported": {
+        "value": "no",
+        "status": "claimed",
+        "evidence": [
+          "X25519, X448, secp256r1, secp384r1, secp521r1"
+        ],
+        "kind": "inventory_omission"
+      },
+      "pq_pure_supported": {
+        "value": "no",
+        "status": "claimed",
+        "kind": "inventory_omission",
+        "evidence": [
+          "X25519, X448, secp256r1, secp384r1, secp521r1"
+        ]
+      },
+      "browser_like_outcome": {
+        "value": "classical",
+        "status": "derived",
+        "kind": "derived",
+        "evidence": [
+          "        TLS_CHACHA20_POLY1305_SHA256                      256       ECDH: X25519"
+        ],
+        "origin_kind": "explicit",
+        "derivation": "Scanner negotiation/preference is not tied to the P1 offer."
+      },
+      "classical_forced_by_hrr": {
+        "value": "unknown",
+        "status": "abstained",
+        "kind": "absent",
+        "evidence": []
+      },
+      "retry_behaviour": {
+        "value": "not_applicable",
+        "status": "derived",
+        "evidence": [
+          "Conditional on scanner claim hybrid_supported=no"
+        ],
+        "kind": "derived",
+        "origin_kind": "conditional",
+        "derivation": "No direct retry evidence; inherited/absent retry is not scored."
+      },
+      "tls12_handshake_succeeds": {
+        "value": "yes",
+        "status": "claimed",
+        "evidence": [
+          "* TLS 1.2 Cipher Suites:\n     Attempted to connect using 156 cipher suites.\n\n     The server accepted the following 13 cipher suites:\n        TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256     256       ECDH: X25519 (253 bits)\n        TLS_ECDHE_ECDSA_WITH_CAMELLIA_256_CBC_SHA384      256       ECDH: X25519 (253 bits)\n        TLS_ECDHE_ECDSA_WITH_CAMELLIA_128_CBC_SHA256      128       ECDH: X25519 (253 bits)\n        TLS_ECDHE_ECDSA_WITH_ARIA_256_GCM_SHA384          256       ECDH: X25519 (253 bits)\n        TLS_ECDHE_ECDSA_WITH_ARIA_128_GCM_SHA256          128       ECDH: X25519 (253 bits)\n        TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384           256       ECDH: secp256r1 (256 bits)\n        TLS_ECDHE_ECDSA_WITH_AES_256_CCM                  256       ECDH: X25519 (253 bits)\n        TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA384           256       ECDH: secp256r1 (256 bits)\n        TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA              256       ECDH: secp256r1 (256 bits)\n        TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256           128       ECDH: secp256r1 (256 bits)\n        TLS_ECDHE_ECDSA_WITH_AES_128_CCM                  128       ECDH: X25519 (253 bits)\n        TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256           128       ECDH: secp256r1 (256 bits)\n        TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA              128       ECDH: secp256r1 (256 bits)\n\n     The group of cipher suites supported by the server has the following properties:\n       Forward Secrecy                    OK - Supported\n       Legacy RC4 Algorithm               OK - Not Supported"
+        ],
+        "kind": "explicit"
+      },
+      "tls13_handshake_succeeds": {
+        "value": "yes",
+        "status": "claimed",
+        "evidence": [
+          "* TLS 1.3 Cipher Suites:\n     Attempted to connect using 5 cipher suites.\n\n     The server accepted the following 3 cipher suites:\n        TLS_CHACHA20_POLY1305_SHA256                      256       ECDH: X25519 (253 bits)\n        TLS_AES_256_GCM_SHA384                            256       ECDH: X25519 (253 bits)\n        TLS_AES_128_GCM_SHA256                            128       ECDH: X25519 (253 bits)"
+        ],
+        "kind": "explicit"
+      }
+    },
+    "lenient": {
+      "hybrid_supported": {
+        "value": "unknown",
+        "status": "abstained",
+        "evidence": [
+          "X25519, X448, secp256r1, secp384r1, secp521r1"
+        ],
+        "kind": "inventory_omission"
+      },
+      "pq_pure_supported": {
+        "value": "unknown",
+        "status": "abstained",
+        "kind": "inventory_omission",
+        "evidence": [
+          "X25519, X448, secp256r1, secp384r1, secp521r1"
+        ]
+      },
+      "browser_like_outcome": {
+        "value": "classical",
+        "status": "derived",
+        "kind": "derived",
+        "evidence": [
+          "        TLS_CHACHA20_POLY1305_SHA256                      256       ECDH: X25519"
+        ],
+        "origin_kind": "explicit",
+        "derivation": "Scanner negotiation/preference is not tied to the P1 offer."
+      },
+      "classical_forced_by_hrr": {
+        "value": "unknown",
+        "status": "abstained",
+        "kind": "absent",
+        "evidence": []
+      },
+      "retry_behaviour": {
+        "value": "unknown",
+        "status": "derived",
+        "evidence": [],
+        "kind": "derived",
+        "origin_kind": "absent",
+        "derivation": "No direct retry evidence; inherited/absent retry is not scored."
+      },
+      "tls12_handshake_succeeds": {
+        "value": "yes",
+        "status": "claimed",
+        "evidence": [
+          "* TLS 1.2 Cipher Suites:\n     Attempted to connect using 156 cipher suites.\n\n     The server accepted the following 13 cipher suites:\n        TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256     256       ECDH: X25519 (253 bits)\n        TLS_ECDHE_ECDSA_WITH_CAMELLIA_256_CBC_SHA384      256       ECDH: X25519 (253 bits)\n        TLS_ECDHE_ECDSA_WITH_CAMELLIA_128_CBC_SHA256      128       ECDH: X25519 (253 bits)\n        TLS_ECDHE_ECDSA_WITH_ARIA_256_GCM_SHA384          256       ECDH: X25519 (253 bits)\n        TLS_ECDHE_ECDSA_WITH_ARIA_128_GCM_SHA256          128       ECDH: X25519 (253 bits)\n        TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384           256       ECDH: secp256r1 (256 bits)\n        TLS_ECDHE_ECDSA_WITH_AES_256_CCM                  256       ECDH: X25519 (253 bits)\n        TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA384           256       ECDH: secp256r1 (256 bits)\n        TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA              256       ECDH: secp256r1 (256 bits)\n        TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256           128       ECDH: secp256r1 (256 bits)\n        TLS_ECDHE_ECDSA_WITH_AES_128_CCM                  128       ECDH: X25519 (253 bits)\n        TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256           128       ECDH: secp256r1 (256 bits)\n        TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA              128       ECDH: secp256r1 (256 bits)\n\n     The group of cipher suites supported by the server has the following properties:\n       Forward Secrecy                    OK - Supported\n       Legacy RC4 Algorithm               OK - Not Supported"
+        ],
+        "kind": "explicit"
+      },
+      "tls13_handshake_succeeds": {
+        "value": "yes",
+        "status": "claimed",
+        "evidence": [
+          "* TLS 1.3 Cipher Suites:\n     Attempted to connect using 5 cipher suites.\n\n     The server accepted the following 3 cipher suites:\n        TLS_CHACHA20_POLY1305_SHA256                      256       ECDH: X25519 (253 bits)\n        TLS_AES_256_GCM_SHA384                            256       ECDH: X25519 (253 bits)\n        TLS_AES_128_GCM_SHA256                            128       ECDH: X25519 (253 bits)"
+        ],
+        "kind": "explicit"
+      }
+    }
+  },
+  "interpretation_sensitive_questions": [
+    "hybrid_supported",
+    "pq_pure_supported",
+    "retry_behaviour"
+  ],
+  "section_completion": {
+    "hybrid_supported": {
+      "state": "completed",
+      "section": "* Elliptic Curve Key Exchange:",
+      "start": 8339,
+      "end": 8794
+    },
+    "pq_pure_supported": {
+      "state": "completed",
+      "section": "* Elliptic Curve Key Exchange:",
+      "start": 8339,
+      "end": 8794
+    },
+    "browser_like_outcome": {
+      "state": "completed",
+      "section": "* TLS 1.3 Cipher Suites:",
+      "start": 7281,
+      "end": 7691
+    },
+    "classical_forced_by_hrr": {
+      "state": "unknown",
+      "section": null
+    },
+    "retry_behaviour": {
+      "state": "unknown",
+      "section": null
+    },
+    "tls12_handshake_succeeds": {
+      "state": "completed",
+      "section": "* TLS 1.2 Cipher Suites:",
+      "start": 5726,
+      "end": 7281
+    },
+    "tls13_handshake_succeeds": {
+      "state": "completed",
+      "section": "* TLS 1.3 Cipher Suites:",
+      "start": 7281,
+      "end": 7691
+    }
+  },
+  "tool_version": "sslyze@6.3.1",
+  "completed_policy_marker": true
+}

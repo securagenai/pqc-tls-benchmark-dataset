@@ -1,0 +1,70 @@
+depth=0 CN = t
+verify error:num=18:self-signed certificate
+verify return:1
+depth=0 CN = t
+verify return:1
+CONNECTED(00000003)
+---
+Certificate chain
+ 0 s:CN = t
+   i:CN = t
+   a:PKEY: id-ecPublicKey, 256 (bit); sigalg: ecdsa-with-SHA256
+   v:NotBefore: Nov  7 11:00:39 2026 GMT; NotAfter: Nov  8 11:00:39 2026 GMT
+---
+Server certificate
+-----BEGIN CERTIFICATE-----
+MIIBbjCCAROgAwIBAgIUVuSnDqEfWxBw+d3uzOZwz3k9JV8wCgYIKoZIzj0EAwIw
+DDEKMAgGA1UEAwwBdDAeFw0yNjExMDcxMTAwMzlaFw0yNjExMDgxMTAwMzlaMAwx
+CjAIBgNVBAMMAXQwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAARpOEiGMwXrZOcP
+v9jexNmthKTbB8h2cGIgCgXtUCAs4CQLfnbKfon8M0n7Wvzc8AFXTp5DCMk1f/ew
+OSg8QBRYo1MwUTAdBgNVHQ4EFgQUQNUEVeYgVuclKgNokq6093d54bwwHwYDVR0j
+BBgwFoAUQNUEVeYgVuclKgNokq6093d54bwwDwYDVR0TAQH/BAUwAwEB/zAKBggq
+hkjOPQQDAgNJADBGAiEAmQEgxQ2oaJY3YTPFYHvH68Z84WZpu7cOXsv/z8mZtTgC
+IQDIjJzT+sl2eESzwp3jbOHjZeNNl+fMzdvZ/9CgvBE6gA==
+-----END CERTIFICATE-----
+subject=CN = t
+issuer=CN = t
+---
+No client certificate CA names sent
+Peer signing digest: SHA256
+Peer signature type: ECDSA
+Server Temp Key: X25519, 253 bits
+---
+SSL handshake has read 826 bytes and written 294 bytes
+Verification error: self-signed certificate
+---
+New, TLSv1.2, Cipher is ECDHE-ECDSA-AES256-GCM-SHA384
+Server public key is 256 bit
+Secure Renegotiation IS supported
+Compression: NONE
+Expansion: NONE
+No ALPN negotiated
+SSL-Session:
+    Protocol  : TLSv1.2
+    Cipher    : ECDHE-ECDSA-AES256-GCM-SHA384
+    Session-ID: 9366063BAC26C9D2942E65407A702331C48CAD4F2094DB4843FAF0B18B85D9AD
+    Session-ID-ctx: 
+    Master-Key: B3E3E49B8DDA801CFB49EA24AE67D7F7201C9E129FCB0FD4783C258C998379796E24C520BA08292D988B986C8E3C7A64
+    PSK identity: None
+    PSK identity hint: None
+    SRP username: None
+    TLS session ticket lifetime hint: 7200 (seconds)
+    TLS session ticket:
+    0000 - 12 cb 3b a7 cb c4 10 45-14 a3 11 2f 36 16 f4 40   ..;....E.../6..@
+    0010 - 61 d6 0a d3 3e 4b 76 0a-35 97 a9 9c 4a 8b 64 8d   a...>Kv.5...J.d.
+    0020 - 61 57 34 6a 18 0a 33 e9-7f 62 9b ce 24 10 0f 60   aW4j..3..b..$..`
+    0030 - fc f2 30 1f 64 a5 1f a7-cb c9 85 98 3f 31 f0 2d   ..0.d.......?1.-
+    0040 - cc 2e 28 cc c0 56 3b 16-d2 23 32 8c 23 96 6d ec   ..(..V;..#2.#.m.
+    0050 - 8d 72 c8 da e7 34 e0 94-47 2e f8 72 73 b5 1a 96   .r...4..G..rs...
+    0060 - de 23 6c 07 29 33 5e 74-64 ab 03 72 d4 15 75 dd   .#l.)3^td..r..u.
+    0070 - 25 77 ea 1f c1 4c 9e 86-2e ac 2e 9d fd 1d 92 52   %w...L.........R
+    0080 - 53 64 6c 36 ad 9e 71 6e-5e f1 6a 1a dc 32 d9 eb   Sdl6..qn^.j..2..
+    0090 - 98 c5 47 c3 9e ad 7a a1-db 53 8d 4c 53 18 e1 aa   ..G...z..S.LS...
+    00a0 - 49 64 19 f6 e3 d1 db b4-3d d3 55 07 a6 7b 3a 4a   Id......=.U..{:J
+
+    Start Time: 1794049297
+    Timeout   : 7200 (sec)
+    Verify return code: 18 (self-signed certificate)
+    Extended master secret: yes
+---
+DONE

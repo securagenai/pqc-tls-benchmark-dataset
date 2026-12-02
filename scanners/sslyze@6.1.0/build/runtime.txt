@@ -1,0 +1,37 @@
+usage: sslyze [-h] [--update_trust_stores] [--cert CERTIFICATE_FILE]
+              [--key KEY_FILE] [--keyform KEY_FORMAT] [--pass PASSPHRASE]
+              [--json_out JSON_FILE] [--targets_in TARGET_FILE] [--quiet]
+              [--slow_connection] [--https_tunnel PROXY_SETTINGS]
+              [--starttls PROTOCOL] [--xmpp_to HOSTNAME]
+              [--sni SERVER_NAME_INDICATION] [--fallback] [--certinfo]
+              [--certinfo_ca_file CERTINFO_CA_FILE] [--compression]
+              [--http_headers] [--sslv2] [--resum]
+              [--resum_attempts RESUM_ATTEMPTS] [--elliptic_curves] [--ems]
+              [--heartbleed] [--robot] [--sslv3] [--early_data] [--reneg]
+              [--tlsv1_2] [--tlsv1] [--tlsv1_3] [--tlsv1_1] [--openssl_ccs]
+              [--mozilla_config {modern,intermediate,old,disable}]
+              [target ...]
+sslyze: error: unrecognized arguments: --version
+annotated-types==0.8.0
+cffi==2.1.1
+cryptography==44.0.3
+nassl==5.4.0
+pycparser==3.12
+pydantic==2.14.3
+pydantic_core==2.50.4
+sslyze==6.1.0
+tls_parser==2.0.2
+typing-inspection==0.4.5
+typing_extensions==4.16.0
+['BIO', 'OCSP_RESPONSE', 'OpenSSLError', 'SSL', 'SSL_CTX', 'SSL_SESSION', 'SslError', 'WantReadError', 'WantWriteError', 'WantX509LookupError', 'X509', 'X509_STORE_CTX', '__doc__', '__file__', '__loader__', '__name__', '__package__', '__spec__']
+['BIO', 'OCSP_RESPONSE', 'SSL', 'SSL_CTX', 'SSL_SESSION', 'X509', '__doc__', '__file__', '__loader__', '__name__', '__package__', '__spec__']
+/usr/local/lib/python3.13/site-packages/nassl/_nassl.cpython-313-x86_64-linux-gnu.so:
+	linux-vdso.so.1 (0x00007ffe33bd0000)
+	libpthread.so.0 => /lib/x86_64-linux-gnu/libpthread.so.0 (0x00007fc7d2fb4000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007fc7d2dc0000)
+	/lib64/ld-linux-x86-64.so.2 (0x00007fc7d32e1000)
+/usr/local/lib/python3.13/site-packages/nassl/_nassl_legacy.cpython-313-x86_64-linux-gnu.so:
+	linux-vdso.so.1 (0x00007ffd3d9e0000)
+	libpthread.so.0 => /lib/x86_64-linux-gnu/libpthread.so.0 (0x00007f24b9558000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007f24b9364000)
+	/lib64/ld-linux-x86-64.so.2 (0x00007f24b9760000)

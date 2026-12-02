@@ -1,0 +1,1 @@
+[P] states.json contains explicitly synthetic grammar examples, six states per S2 question. HRR/P1 statements outside recognized grammar must abstain or remain derived. Real fixtures are the six captured calibrations under scanners/sslyze@6.3.1/calibration; no scored endpoint outputs are used.

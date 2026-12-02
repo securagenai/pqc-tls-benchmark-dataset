@@ -1,0 +1,165 @@
+# Isolated testbed. Lab only: the network is internal (no route to the internet).
+# Build args come from lab/versions.env:  docker compose --env-file lab/versions.env -f lab/docker-compose.yml ...
+name: pqclab
+
+x-common: &common
+  volumes:
+    - ./certs:/certs:ro
+  restart: "no"
+
+services:
+  img-ossl-fixed:
+    profiles: ["tools"]
+    image: pqclab/nginx-openssl:${OPENSSL_FIXED}
+    build:
+      context: images/nginx-openssl
+      args:
+        DEBIAN_BASE: ${DEBIAN_BASE}
+        OPENSSL_VERSION: ${OPENSSL_FIXED}
+        OPENSSL_SHA256: ${OPENSSL_FIXED_SHA256}
+        NGINX_VERSION: ${NGINX_VERSION}
+        NGINX_SHA256: ${NGINX_SHA256}
+
+  img-ossl-cve:
+    profiles: ["tools"]
+    image: pqclab/nginx-openssl:${OPENSSL_CVE}
+    build:
+      context: images/nginx-openssl
+      args:
+        DEBIAN_BASE: ${DEBIAN_BASE}
+        OPENSSL_VERSION: ${OPENSSL_CVE}
+        OPENSSL_SHA256: ${OPENSSL_CVE_SHA256}
+        NGINX_VERSION: ${NGINX_VERSION}
+        NGINX_SHA256: ${NGINX_SHA256}
+
+  ep-kx01:
+    <<: *common
+    image: pqclab/nginx-openssl:${OPENSSL_FIXED}
+    pull_policy: never
+    container_name: ep-kx01
+    volumes: [./certs:/certs:ro, ./configs/kx01/nginx.conf:/etc/nginx/nginx.conf:ro]
+    networks: {lab: {aliases: [kx01.lab.test]}}
+  ep-kx02:
+    <<: *common
+    image: pqclab/nginx-openssl:${OPENSSL_FIXED}
+    pull_policy: never
+    container_name: ep-kx02
+    volumes: [./certs:/certs:ro, ./configs/kx02/nginx.conf:/etc/nginx/nginx.conf:ro]
+    networks: {lab: {aliases: [kx02.lab.test]}}
+  ep-pv01:
+    <<: *common
+    image: pqclab/nginx-openssl:${OPENSSL_FIXED}
+    pull_policy: never
+    container_name: ep-pv01
+    volumes: [./certs:/certs:ro, ./configs/pv01/nginx.conf:/etc/nginx/nginx.conf:ro]
+    networks: {lab: {aliases: [pv01.lab.test]}}
+  ep-rt01:
+    <<: *common
+    image: pqclab/nginx-openssl:${OPENSSL_FIXED}
+    pull_policy: never
+    container_name: ep-rt01
+    volumes: [./certs:/certs:ro, ./configs/rt01/nginx.conf:/etc/nginx/nginx.conf:ro]
+    networks: {lab: {aliases: [rt01.lab.test]}}
+  ep-rt03-fixed:
+    <<: *common
+    image: pqclab/nginx-openssl:${OPENSSL_FIXED}
+    pull_policy: never
+    container_name: ep-rt03-fixed
+    volumes: [./certs:/certs:ro, ./configs/rt03/nginx.conf:/etc/nginx/nginx.conf:ro]
+    networks: {lab: {aliases: [rt03f.lab.test]}}
+  ep-rt03-cve:
+    <<: *common
+    image: pqclab/nginx-openssl:${OPENSSL_CVE}
+    pull_policy: never
+    container_name: ep-rt03-cve
+    volumes: [./certs:/certs:ro, ./configs/rt03/nginx.conf:/etc/nginx/nginx.conf:ro]
+    networks: {lab: {aliases: [rt03c.lab.test]}}
+
+  ep-kx03:
+    image: pqclab/nginx-openssl:${OPENSSL_FIXED}
+    pull_policy: never
+    container_name: ep-kx03
+    restart: "no"
+    volumes: [./batch2-certs:/certs:ro, ./configs/kx03/nginx.conf:/etc/nginx/nginx.conf:ro]
+    networks: {lab: {aliases: [kx03.lab.test]}}
+
+  ep-kx04:
+    image: pqclab/nginx-openssl:${OPENSSL_FIXED}
+    pull_policy: never
+    container_name: ep-kx04
+    restart: "no"
+    volumes: [./batch2-certs:/certs:ro, ./configs/kx04/nginx.conf:/etc/nginx/nginx.conf:ro]
+    networks: {lab: {aliases: [kx04.lab.test]}}
+
+  ep-kx05:
+    image: pqclab/nginx-openssl:${OPENSSL_FIXED}
+    pull_policy: never
+    container_name: ep-kx05
+    restart: "no"
+    volumes: [./batch2-certs:/certs:ro, ./configs/kx05/nginx.conf:/etc/nginx/nginx.conf:ro]
+    networks: {lab: {aliases: [kx05.lab.test]}}
+
+  ep-kx02t13:
+    image: pqclab/nginx-openssl:${OPENSSL_FIXED}
+    pull_policy: never
+    container_name: ep-kx02t13
+    restart: "no"
+    volumes: [./batch2-certs:/certs:ro, ./configs/kx02t13/nginx.conf:/etc/nginx/nginx.conf:ro]
+    networks: {lab: {aliases: [kx02t13.lab.test]}}
+
+  ep-rt02:
+    image: pqclab/nginx-openssl:${OPENSSL_FIXED}
+    pull_policy: never
+    container_name: ep-rt02
+    restart: "no"
+    volumes: [./batch2-certs:/certs:ro, ./configs/rt02/nginx.conf:/etc/nginx/nginx.conf:ro]
+    networks: {lab: {aliases: [rt02.lab.test]}}
+
+  ep-kx03a:
+    image: pqclab/nginx-openssl:${OPENSSL_FIXED}
+    pull_policy: never
+    container_name: ep-kx03a
+    restart: "no"
+    volumes: [./batch2-certs:/certs:ro, ./configs/kx03a/nginx.conf:/etc/nginx/nginx.conf:ro]
+    networks: {lab: {aliases: [kx03a.lab.test]}}
+
+  ep-cal02:
+    profiles: ["calibration-s2"]
+    image: pqclab/nginx-openssl:${OPENSSL_FIXED}
+    pull_policy: never
+    container_name: ep-cal02
+    restart: "no"
+    volumes: [./cal02-certs:/certs:ro, ./configs/cal02/nginx.conf:/etc/nginx/nginx.conf:ro]
+    networks: {lab: {aliases: [cal02.lab.test]}}
+
+  ep-cal01:
+    profiles: ["calibration"]
+    image: pqclab/nginx-openssl:${OPENSSL_FIXED}
+    pull_policy: never
+    container_name: ep-cal01
+    restart: "no"
+    volumes: [./cal-certs:/certs:ro, ./configs/cal01/nginx.conf:/etc/nginx/nginx.conf:ro]
+    networks: {lab: {aliases: [cal01.lab.test]}}
+
+  # Tool images (built, not run as services)
+  go-client:
+    image: pqclab/go-client:local
+    build:
+      context: ../clients/go
+      args: {GOLANG_BASE: "${GOLANG_BASE}", DEBIAN_BASE: "${DEBIAN_BASE}"}
+    profiles: ["tools"]
+  capture:
+    image: pqclab/capture:local
+    build:
+      context: ..
+      dockerfile: lab/images/capture/Dockerfile
+      args: {DEBIAN_BASE: "${DEBIAN_BASE}"}
+    profiles: ["tools"]
+
+networks:
+  lab:
+    name: pqclab-net
+    internal: true
+    ipam:
+      config:
+        - subnet: 10.211.0.0/24

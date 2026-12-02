@@ -1,0 +1,6 @@
+/usr/local/lib/python3.13/site-packages/nassl/_nassl.cpython-313-x86_64-linux-gnu.so
+9a0dc9c4da5d17acce57eb5b802879115ae9dcb8b428adb7ffe7d597f17cc76c  /usr/local/lib/python3.13/site-packages/nassl/_nassl.cpython-313-x86_64-linux-gnu.so
+OpenSSL 1.1.1w  11 Sep 2023
+/usr/local/lib/python3.13/site-packages/nassl/_nassl_legacy.cpython-313-x86_64-linux-gnu.so
+3fef6dcb5cca7ac10902a344560be1560f62a58d51459d68d6921b2ee7c7ca39  /usr/local/lib/python3.13/site-packages/nassl/_nassl_legacy.cpython-313-x86_64-linux-gnu.so
+OpenSSL 1.0.2e 3 Dec 2015

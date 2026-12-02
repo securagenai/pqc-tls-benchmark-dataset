@@ -1,0 +1,52 @@
+[
+  {
+    "provenance": "synthetic",
+    "description": "Minimal synthetic fixture using the pinned output grammar; not a real endpoint run.",
+    "state": "hybrid_detected",
+    "raw": " KEMs offered                 X25519MLKEM768\n",
+    "execution_status": "completed"
+  },
+  {
+    "provenance": "synthetic",
+    "description": "Minimal synthetic fixture using the pinned output grammar; not a real endpoint run. Explicit TLS version denial used where default output has no explicit hybrid-negative field.",
+    "state": "explicit_negative",
+    "raw": " KEMs offered                 None\n",
+    "execution_status": "completed",
+    "question": "hybrid_supported"
+  },
+  {
+    "provenance": "synthetic",
+    "description": "Minimal synthetic fixture using the pinned output grammar; not a real endpoint run.",
+    "state": "field_absent",
+    "raw": "Version information only",
+    "execution_status": "completed"
+  },
+  {
+    "provenance": "synthetic",
+    "description": "Minimal synthetic fixture using the pinned output grammar; not a real endpoint run. Hypothetical tool limitation message; not observed on CAL-01.",
+    "state": "unsupported",
+    "raw": "Cannot test ML-KEM groups",
+    "execution_status": "completed"
+  },
+  {
+    "provenance": "synthetic",
+    "description": "Minimal synthetic fixture using the pinned output grammar; not a real endpoint run.",
+    "state": "timeout",
+    "raw": " KEMs offered                 X25519MLKEM768\n",
+    "execution_status": "harness_timeout"
+  },
+  {
+    "provenance": "synthetic",
+    "description": "Minimal synthetic fixture using the pinned output grammar; not a real endpoint run.",
+    "state": "failed_execution",
+    "raw": " KEMs offered                 X25519MLKEM768\n",
+    "execution_status": "execution_failed"
+  },
+  {
+    "provenance": "synthetic",
+    "description": "Minimal synthetic fixture using the pinned output grammar; not a real endpoint run.",
+    "state": "inventory_omission",
+    "raw": " KEMs offered                 MLKEM768\n",
+    "execution_status": "completed"
+  }
+]

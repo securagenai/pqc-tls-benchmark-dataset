@@ -1,0 +1,1 @@
+[X] Real M7 KX-01 P0 records/captures/client outputs copied for release-invariant regression tests (phase_c). records.json is a projection omitting client_cmd; source evidence is unchanged. Packet/session values are disposable lab test material, never production credentials.

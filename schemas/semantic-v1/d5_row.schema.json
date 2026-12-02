@@ -1,0 +1,772 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "semantic-v1 symmetric-rule row",
+  "type": "object",
+  "properties": {
+    "scanner": {
+      "type": "string"
+    },
+    "endpoint": {
+      "type": "string"
+    },
+    "policy": {
+      "enum": [
+        "strict",
+        "lenient"
+      ]
+    },
+    "question": {
+      "enum": [
+        "hybrid_supported",
+        "pq_pure_supported",
+        "tls12_supported",
+        "tls13_supported",
+        "tls12_handshake_succeeds",
+        "tls13_handshake_succeeds",
+        "accepts_classical_from_hybrid_capable_client",
+        "classical_forced_by_hrr",
+        "browser_like_outcome",
+        "retry_behaviour"
+      ]
+    },
+    "truth": {
+      "enum": [
+        "accepts_classical_share",
+        "classical",
+        "fail",
+        "hybrid",
+        "no",
+        "not_applicable",
+        "retries_to_hybrid",
+        "unknown",
+        "yes"
+      ]
+    },
+    "answer": {
+      "anyOf": [
+        {
+          "enum": [
+            "accepts_classical_share",
+            "classical",
+            "fail",
+            "hybrid",
+            "no",
+            "not_applicable",
+            "retries_to_hybrid",
+            "unknown",
+            "yes"
+          ]
+        },
+        {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "enum": [
+              "accepts_classical_share",
+              "classical",
+              "fail",
+              "hybrid",
+              "no",
+              "not_applicable",
+              "retries_to_hybrid",
+              "unknown",
+              "yes"
+            ]
+          }
+        }
+      ]
+    },
+    "status": {
+      "enum": [
+        "correct",
+        "wrong",
+        "abstained",
+        "derived",
+        "unlinked",
+        "unstable",
+        "descriptive_only",
+        "excluded"
+      ]
+    },
+    "stable": {
+      "type": "boolean"
+    },
+    "answers_stable": {
+      "type": "boolean"
+    },
+    "repetition_scores": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "correct",
+          "wrong",
+          "abstained",
+          "derived",
+          "unlinked",
+          "unstable",
+          "descriptive_only",
+          "excluded",
+          "not_scored"
+        ]
+      }
+    },
+    "repetitions": {
+      "type": "array",
+      "items": {
+        "$ref": "repetition.schema.json"
+      }
+    },
+    "over_attestations": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "under_attestations": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "version": {
+      "type": "string"
+    },
+    "rule": {
+      "enum": [
+        "discard_nonzero",
+        "retain_completed"
+      ]
+    }
+  },
+  "required": [
+    "scanner",
+    "endpoint",
+    "policy",
+    "question",
+    "answer",
+    "status",
+    "repetitions",
+    "rule"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "question": {
+            "const": "hybrid_supported"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "truth": {
+            "enum": [
+              "yes",
+              "no",
+              "unknown"
+            ]
+          },
+          "answer": {
+            "anyOf": [
+              {
+                "enum": [
+                  "yes",
+                  "no",
+                  "unknown"
+                ]
+              },
+              {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              }
+            ]
+          },
+          "repetitions": {
+            "items": {
+              "properties": {
+                "answer": {
+                  "properties": {
+                    "value": {
+                      "enum": [
+                        "yes",
+                        "no",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "question": {
+            "const": "pq_pure_supported"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "truth": {
+            "enum": [
+              "yes",
+              "no",
+              "unknown"
+            ]
+          },
+          "answer": {
+            "anyOf": [
+              {
+                "enum": [
+                  "yes",
+                  "no",
+                  "unknown"
+                ]
+              },
+              {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              }
+            ]
+          },
+          "repetitions": {
+            "items": {
+              "properties": {
+                "answer": {
+                  "properties": {
+                    "value": {
+                      "enum": [
+                        "yes",
+                        "no",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "question": {
+            "const": "tls12_supported"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "truth": {
+            "enum": [
+              "yes",
+              "no",
+              "unknown"
+            ]
+          },
+          "answer": {
+            "anyOf": [
+              {
+                "enum": [
+                  "yes",
+                  "no",
+                  "unknown"
+                ]
+              },
+              {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              }
+            ]
+          },
+          "repetitions": {
+            "items": {
+              "properties": {
+                "answer": {
+                  "properties": {
+                    "value": {
+                      "enum": [
+                        "yes",
+                        "no",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "question": {
+            "const": "tls13_supported"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "truth": {
+            "enum": [
+              "yes",
+              "no",
+              "unknown"
+            ]
+          },
+          "answer": {
+            "anyOf": [
+              {
+                "enum": [
+                  "yes",
+                  "no",
+                  "unknown"
+                ]
+              },
+              {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              }
+            ]
+          },
+          "repetitions": {
+            "items": {
+              "properties": {
+                "answer": {
+                  "properties": {
+                    "value": {
+                      "enum": [
+                        "yes",
+                        "no",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "question": {
+            "const": "tls12_handshake_succeeds"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "truth": {
+            "enum": [
+              "yes",
+              "no",
+              "unknown"
+            ]
+          },
+          "answer": {
+            "anyOf": [
+              {
+                "enum": [
+                  "yes",
+                  "no",
+                  "unknown"
+                ]
+              },
+              {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              }
+            ]
+          },
+          "repetitions": {
+            "items": {
+              "properties": {
+                "answer": {
+                  "properties": {
+                    "value": {
+                      "enum": [
+                        "yes",
+                        "no",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "question": {
+            "const": "tls13_handshake_succeeds"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "truth": {
+            "enum": [
+              "yes",
+              "no",
+              "unknown"
+            ]
+          },
+          "answer": {
+            "anyOf": [
+              {
+                "enum": [
+                  "yes",
+                  "no",
+                  "unknown"
+                ]
+              },
+              {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              }
+            ]
+          },
+          "repetitions": {
+            "items": {
+              "properties": {
+                "answer": {
+                  "properties": {
+                    "value": {
+                      "enum": [
+                        "yes",
+                        "no",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "question": {
+            "const": "accepts_classical_from_hybrid_capable_client"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "truth": {
+            "enum": [
+              "yes",
+              "no",
+              "unknown",
+              "not_applicable"
+            ]
+          },
+          "answer": {
+            "anyOf": [
+              {
+                "enum": [
+                  "yes",
+                  "no",
+                  "unknown",
+                  "not_applicable"
+                ]
+              },
+              {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown",
+                    "not_applicable"
+                  ]
+                }
+              }
+            ]
+          },
+          "repetitions": {
+            "items": {
+              "properties": {
+                "answer": {
+                  "properties": {
+                    "value": {
+                      "enum": [
+                        "yes",
+                        "no",
+                        "unknown",
+                        "not_applicable"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "question": {
+            "const": "classical_forced_by_hrr"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "truth": {
+            "enum": [
+              "yes",
+              "no",
+              "unknown",
+              "not_applicable"
+            ]
+          },
+          "answer": {
+            "anyOf": [
+              {
+                "enum": [
+                  "yes",
+                  "no",
+                  "unknown",
+                  "not_applicable"
+                ]
+              },
+              {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown",
+                    "not_applicable"
+                  ]
+                }
+              }
+            ]
+          },
+          "repetitions": {
+            "items": {
+              "properties": {
+                "answer": {
+                  "properties": {
+                    "value": {
+                      "enum": [
+                        "yes",
+                        "no",
+                        "unknown",
+                        "not_applicable"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "question": {
+            "const": "browser_like_outcome"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "truth": {
+            "enum": [
+              "classical",
+              "hybrid",
+              "fail",
+              "unknown"
+            ]
+          },
+          "answer": {
+            "anyOf": [
+              {
+                "enum": [
+                  "classical",
+                  "hybrid",
+                  "fail",
+                  "unknown"
+                ]
+              },
+              {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "enum": [
+                    "classical",
+                    "hybrid",
+                    "fail",
+                    "unknown"
+                  ]
+                }
+              }
+            ]
+          },
+          "repetitions": {
+            "items": {
+              "properties": {
+                "answer": {
+                  "properties": {
+                    "value": {
+                      "enum": [
+                        "classical",
+                        "hybrid",
+                        "fail",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "question": {
+            "const": "retry_behaviour"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "truth": {
+            "enum": [
+              "accepts_classical_share",
+              "retries_to_hybrid",
+              "not_applicable",
+              "unknown"
+            ]
+          },
+          "answer": {
+            "anyOf": [
+              {
+                "enum": [
+                  "accepts_classical_share",
+                  "retries_to_hybrid",
+                  "not_applicable",
+                  "unknown"
+                ]
+              },
+              {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "enum": [
+                    "accepts_classical_share",
+                    "retries_to_hybrid",
+                    "not_applicable",
+                    "unknown"
+                  ]
+                }
+              }
+            ]
+          },
+          "repetitions": {
+            "items": {
+              "properties": {
+                "answer": {
+                  "properties": {
+                    "value": {
+                      "enum": [
+                        "accepts_classical_share",
+                        "retries_to_hybrid",
+                        "not_applicable",
+                        "unknown"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "unstable"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "answer": {
+            "type": "array"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# Effective nginx configuration evidence
+
+[X] 2026-11-11: byte comparison of `RT-03-cve.txt` and `RT-03-fixed.txt` confirms identical 831-byte files, SHA-256 `3a828c430ba502b27d01eae054b5f88a5f184bcb125a3f4713bba2b983e9d3d3`. They are archived effective nginx configurations (`nginx -T`), not binary/version output. The RT-03 pair intentionally uses the same configuration and DEFAULT group string on different OpenSSL builds; identical files here are expected, not duplicated runtime-version evidence.
+
+[X] Original corrected runtime evidence: build report, Pinned runtime linkage correction, recording OpenSSL binary/library 3.5.5 versus 3.5.7 and final image IDs; earlier contradictory pre-fix outputs remain explicitly historical. Currency evidence: server currency runtime-linkage check, OpenSSL 3.5.9/nginx 1.30.6 for the fixed endpoint while the pre-fix endpoint stays on 3.5.5/nginx 1.30.4. Image-to-run summary and each sealed run_meta.json bind images to the runs. Config bytes alone do not establish a runtime version. No Docker command was run for this check.

@@ -1,0 +1,167 @@
+CONNECTED(00000003)
+>>> TLS 1.0, RecordHeader [length 0005]
+    16 03 01 00 ec
+>>> TLS 1.3, Handshake [length 00ec], ClientHello
+    01 00 00 e8 03 03 b4 02 c6 44 87 5a 48 82 61 17
+    a8 d0 fe b7 c7 41 42 40 de 09 2a e7 0d 4a 21 8f
+    8a 62 83 8b 92 bb 20 74 fc 76 fc a5 7d bd e3 9f
+    a0 b0 7b 6d 0c ff 80 7b 92 4c e9 6f d1 b9 b7 2d
+    33 a0 2c a2 5b 41 30 00 06 13 02 13 03 13 01 01
+    00 00 99 00 00 00 12 00 10 00 00 0d 6b 78 30 31
+    2e 6c 61 62 2e 74 65 73 74 00 0b 00 04 03 00 01
+    02 00 0a 00 06 00 04 00 1d 00 17 00 23 00 00 00
+    16 00 00 00 17 00 00 00 0d 00 2a 00 28 09 05 09
+    06 09 04 04 03 05 03 06 03 08 07 08 08 08 1a 08
+    1b 08 1c 08 09 08 0a 08 0b 08 04 08 05 08 06 04
+    01 05 01 06 01 00 2b 00 03 02 03 04 00 2d 00 02
+    01 01 00 33 00 26 00 24 00 1d 00 20 05 b5 26 93
+    4d 37 37 11 5b 05 7b c5 02 d1 9d fb 62 49 6e 97
+    f8 9c bc cb 07 01 f2 ca a2 6c e2 24
+<<< TLS 1.2, RecordHeader [length 0005]
+    16 03 03 00 7a
+<<< TLS 1.3, Handshake [length 007a], ServerHello
+    02 00 00 76 03 03 61 26 12 ae 58 db 70 5f b6 25
+    15 18 3c b8 e5 ac eb da 3a 9c 4a 4b 89 0b ec 6e
+    0c 8f d4 be ed 79 20 74 fc 76 fc a5 7d bd e3 9f
+    a0 b0 7b 6d 0c ff 80 7b 92 4c e9 6f d1 b9 b7 2d
+    33 a0 2c a2 5b 41 30 13 02 00 00 2e 00 2b 00 02
+    03 04 00 33 00 24 00 1d 00 20 f5 d8 97 49 af cb
+    d1 8c 20 95 0c b2 25 cd 58 d7 a4 49 16 6b 0d f5
+    13 96 52 ae 96 14 e6 51 30 75
+<<< TLS 1.2, RecordHeader [length 0005]
+    14 03 03 00 01
+<<< TLS 1.3, ChangeCipherSpec [length 0001]
+    01
+<<< TLS 1.2, RecordHeader [length 0005]
+    17 03 03 00 1b
+<<< TLS 1.3, InnerContent [length 0001]
+    16
+<<< TLS 1.3, Handshake [length 000a], EncryptedExtensions
+    08 00 00 06 00 04 00 00 00 00
+<<< TLS 1.2, RecordHeader [length 0005]
+    17 03 03 02 2a
+<<< TLS 1.3, InnerContent [length 0001]
+    16
+<<< TLS 1.3, Handshake [length 0219], Certificate
+    0b 00 02 15 00 00 02 11 00 02 0c 30 82 02 08 30
+    82 01 af a0 03 02 01 02 02 14 67 f1 54 0c 06 3d
+    d0 6c 31 98 ae cd 10 fa 57 37 7f bf ad 12 30 0a
+    06 08 2a 86 48 ce 3d 04 03 02 30 19 31 17 30 15
+    06 03 55 04 03 0c 0e 70 71 63 6c 61 62 20 74 65
+    73 74 20 43 41 30 1e 17 0d 32 36 31 31 30 37 31
+    34 33 36 35 33 5a 17 0d 33 36 31 31 30 34 31 34
+    33 36 35 33 5a 30 13 31 11 30 0f 06 03 55 04 03
+    0c 08 6c 61 62 2e 74 65 73 74 30 59 30 13 06 07
+    2a 86 48 ce 3d 02 01 06 08 2a 86 48 ce 3d 03 01
+    07 03 42 00 04 0d 88 08 4a ec ed 41 d0 fb 9e bd
+    8c 33 66 0d b4 34 a5 84 5f b9 61 cf 35 dc 27 1d
+    e9 63 c6 94 dd 8c fb 31 98 7a f1 3a 43 7d d5 d8
+    41 7a 78 38 68 a5 db 61 78 3c 0a 50 19 52 73 1b
+    a9 59 a6 30 d7 a3 81 da 30 81 d7 30 09 06 03 55
+    1d 13 04 02 30 00 30 0e 06 03 55 1d 0f 01 01 ff
+    04 04 03 02 07 80 30 13 06 03 55 1d 25 04 0c 30
+    0a 06 08 2b 06 01 05 05 07 03 01 30 65 06 03 55
+    1d 11 04 5e 30 5c 82 0d 6b 78 30 31 2e 6c 61 62
+    2e 74 65 73 74 82 0d 6b 78 30 32 2e 6c 61 62 2e
+    74 65 73 74 82 0d 70 76 30 31 2e 6c 61 62 2e 74
+    65 73 74 82 0d 72 74 30 31 2e 6c 61 62 2e 74 65
+    73 74 82 0e 72 74 30 33 66 2e 6c 61 62 2e 74 65
+    73 74 82 0e 72 74 30 33 63 2e 6c 61 62 2e 74 65
+    73 74 30 1d 06 03 55 1d 0e 04 16 04 14 d9 e1 6d
+    77 e0 e9 39 ae ff 87 11 39 ef c7 50 8c 69 26 bd
+    4a 30 1f 06 03 55 1d 23 04 18 30 16 80 14 71 c5
+    aa 39 ca b8 44 45 98 bc e2 56 dc 9f fb 87 71 f7
+    a7 c7 30 0a 06 08 2a 86 48 ce 3d 04 03 02 03 47
+    00 30 44 02 20 61 ea c0 71 48 a3 1b d5 71 0f 6f
+    d4 21 3a 2d 7f 88 90 b1 07 05 f9 fa 14 80 d0 63
+    20 be 16 71 25 02 20 09 a2 f6 54 b2 f6 fe d8 da
+    ba 2e bc 82 ca 01 b6 f7 ed eb cb d3 bd aa 75 1b
+    9e a8 eb c5 5a 71 60 00 00
+<<< TLS 1.2, RecordHeader [length 0005]
+    17 03 03 00 61
+<<< TLS 1.3, InnerContent [length 0001]
+    16
+<<< TLS 1.3, Handshake [length 0050], CertificateVerify
+    0f 00 00 4c 04 03 00 48 30 46 02 21 00 d1 9a 0f
+    1c e3 a3 fb 76 a0 a5 a6 12 90 6e 66 c0 b5 da f4
+    9b 4c 16 a9 79 a4 ad 23 57 d8 ca 72 07 02 21 00
+    b5 06 e2 fd 40 c6 e5 b5 60 54 a3 33 aa c5 9b b8
+    2d 48 c1 33 94 61 4f 96 3b c7 ff f5 d9 59 dd 25
+<<< TLS 1.2, RecordHeader [length 0005]
+    17 03 03 00 45
+<<< TLS 1.3, InnerContent [length 0001]
+    16
+<<< TLS 1.3, Handshake [length 0034], Finished
+    14 00 00 30 84 0e 0e 41 69 49 17 7b 2a a8 db 85
+    9f 10 bb 5b 62 66 a2 f1 f5 d6 ae 36 cb 07 d5 87
+    2e 75 95 e3 14 43 ca e2 56 be 4d da 02 bd 79 a3
+    c9 72 b2 5f
+>>> TLS 1.2, RecordHeader [length 0005]
+    14 03 03 00 01
+>>> TLS 1.3, ChangeCipherSpec [length 0001]
+    01
+>>> TLS 1.2, RecordHeader [length 0005]
+    17 03 03 00 45
+>>> TLS 1.2, InnerContent [length 0001]
+    16
+>>> TLS 1.3, Handshake [length 0034], Finished
+    14 00 00 30 74 67 37 f2 84 f2 94 97 05 07 6f 91
+    60 12 9b f8 0e 93 de f6 99 a7 1e a0 b4 d8 dc ce
+    7e 37 b7 d7 5d 72 83 83 90 34 17 83 58 cb 6e e7
+    c6 22 dd 88
+---
+Certificate chain
+ 0 s:CN=lab.test
+   i:CN=pqclab test CA
+   a:PKEY: EC, (prime256v1); sigalg: ecdsa-with-SHA256
+   v:NotBefore: Nov  7 14:36:53 2026 GMT; NotAfter: Nov  4 14:36:53 2036 GMT
+---
+Server certificate
+-----BEGIN CERTIFICATE-----
+MIICCDCCAa+gAwIBAgIUZ/FUDAY90GwxmK7NEPpXN3+/rRIwCgYIKoZIzj0EAwIw
+GTEXMBUGA1UEAwwOcHFjbGFiIHRlc3QgQ0EwHhcNMjYxMTA3MTQzNjUzWhcNMzYx
+MTA0MTQzNjUzWjATMREwDwYDVQQDDAhsYWIudGVzdDBZMBMGByqGSM49AgEGCCqG
+SM49AwEHA0IABA2ICErs7UHQ+569jDNmDbQ0pYRfuWHPNdwnHeljxpTdjPsxmHrx
+OkN91dhBeng4aKXbYXg8ClAZUnMbqVmmMNejgdowgdcwCQYDVR0TBAIwADAOBgNV
+HQ8BAf8EBAMCB4AwEwYDVR0lBAwwCgYIKwYBBQUHAwEwZQYDVR0RBF4wXIINa3gw
+MS5sYWIudGVzdIINa3gwMi5sYWIudGVzdIINcHYwMS5sYWIudGVzdIINcnQwMS5s
+YWIudGVzdIIOcnQwM2YubGFiLnRlc3SCDnJ0MDNjLmxhYi50ZXN0MB0GA1UdDgQW
+BBTZ4W134Ok5rv+HETnvx1CMaSa9SjAfBgNVHSMEGDAWgBRxxao5yrhERZi84lbc
+n/uHcfenxzAKBggqhkjOPQQDAgNHADBEAiBh6sBxSKMb1XEPb9QhOi1/iJCxBwX5
++hSA0GMgvhZxJQIgCaL2VLL2/tjaui68gsoBtvft68vTvap1G56o68VacWA=
+-----END CERTIFICATE-----
+subject=CN=lab.test
+issuer=CN=pqclab test CA
+---
+No client certificate CA names sent
+Peer signing digest: SHA256
+Peer signature type: ecdsa_secp256r1_sha256
+Peer Temp Key: X25519, 253 bits
+---
+SSL handshake has read 900 bytes and written 321 bytes
+Verification: OK
+---
+New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384
+Protocol: TLSv1.3
+Server public key is 256 bit
+This TLS version forbids renegotiation.
+Compression: NONE
+Expansion: NONE
+No ALPN negotiated
+Early data was not sent
+Verify return code: 0 (ok)
+---
+>>> TLS 1.2, RecordHeader [length 0005]
+    17 03 03 00 13
+>>> TLS 1.2, InnerContent [length 0001]
+    15
+>>> TLS 1.3, Alert [length 0002], warning close_notify
+    01 00
+
+--- stderr ---
+Connecting to 10.211.0.3
+depth=1 CN=pqclab test CA
+verify return:1
+depth=0 CN=lab.test
+verify return:1
+DONE

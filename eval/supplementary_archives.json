@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "purpose": "Supplementary scanner-version evidence",
+  "archives": {
+    "newer-versions-20261118-v3.tar.gz": {
+      "sha256": "dc89e56c514abb5c003d7ca31a3c8c5ca137f750db29ad38cd9cdb82228c70c8",
+      "size": 28334085,
+      "manifest": "docs/runs/newer_versions_20261118_v3_SHA256SUMS",
+      "root": "newer-versions-20261118-v3",
+      "install": false,
+      "members": 1494,
+      "mtime": 0,
+      "owner": "0/0",
+      "member_layout": "repository-relative"
+    },
+    "pqaudit-030-supplement.tar.gz": {
+      "sha256": "d7086b92fff1913ab07f81944edf78d50daedb9a50c03af339c8ecb7e1c20ad1",
+      "size": 1201570,
+      "manifest": "docs/runs/pqaudit_030_SHA256SUMS",
+      "root": "pqaudit-030-supplement",
+      "install": false,
+      "members": 751,
+      "mtime": 0,
+      "owner": "0/0"
+    }
+  },
+  "private_original": {
+    "name": "newer-versions-20261118-v2.tar.gz",
+    "sha256": "e0369c21dafa763dded7e5debc2b4bae53e0b3f2fd5a2e808d3cb9d5cc5042a3",
+    "distribution": "private"
+  }
+}

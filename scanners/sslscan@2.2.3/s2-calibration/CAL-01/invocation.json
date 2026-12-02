@@ -1,0 +1,45 @@
+{
+  "run_id": "S2-a-CAL-01",
+  "scanner": "sslscan",
+  "version": "2.2.3",
+  "target": "cal01.lab.test:443",
+  "image_id": "sha256:cd8bf582f2bbdc37ce1aa5b743d4cd94a01552aeae2f7bc72be7c03e80365579",
+  "argv": [
+    "docker",
+    "create",
+    "--network",
+    "pqclab-net",
+    "--name",
+    "pqclab-s2cal-7cb73abe23e5463f9accb8bcd63a153e",
+    "sha256:cd8bf582f2bbdc37ce1aa5b743d4cd94a01552aeae2f7bc72be7c03e80365579",
+    "cal01.lab.test:443"
+  ],
+  "start_argv": [
+    "docker",
+    "start",
+    "--attach",
+    "pqclab-s2cal-7cb73abe23e5463f9accb8bcd63a153e"
+  ],
+  "started": "2026-11-08T13:28:12.629467+00:00",
+  "commit": "3cc317b362aaff034ab32e4d3bb494d03a4be423",
+  "git_status": "",
+  "status": "completed",
+  "timeout_seconds": 125,
+  "retries": 0,
+  "create_exit": 0,
+  "create_stdout": "69805cac36033ebb77cc30db4f7cd9de0348f69f918c061504c8ea1c8deaf9db\n",
+  "create_stderr": "",
+  "exit_code": 0,
+  "cleanup": {
+    "remove_exit": 0,
+    "remove_stdout": "pqclab-s2cal-7cb73abe23e5463f9accb8bcd63a153e\n",
+    "remove_stderr": "",
+    "inspect_exit": 1,
+    "inspect_stderr": "Error response from daemon: No such container: pqclab-s2cal-7cb73abe23e5463f9accb8bcd63a153e\n"
+  },
+  "elapsed_seconds": 0.8773642420128454,
+  "sha256": {
+    "stdout.txt": "ba0cb128f812a4d14d5aff9d2807fcc913ae40cc01fbed099042505ec1b84024",
+    "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

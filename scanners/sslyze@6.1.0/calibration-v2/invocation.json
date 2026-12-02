@@ -1,0 +1,44 @@
+{
+  "run_id": "S1-b2-CAL-01",
+  "argv": [
+    "docker",
+    "create",
+    "--network",
+    "pqclab-net",
+    "--name",
+    "pqclab-cal-87ea40d176af4303a01e4a64ddb9301f",
+    "sha256:e226a5e324b30e983a1d49dd9a030fff43a1821b6bc53775fc7a85d7e780aafd",
+    "cal01.lab.test:443"
+  ],
+  "start_argv": [
+    "docker",
+    "start",
+    "--attach",
+    "pqclab-cal-87ea40d176af4303a01e4a64ddb9301f"
+  ],
+  "container_name": "pqclab-cal-87ea40d176af4303a01e4a64ddb9301f",
+  "image_id": "sha256:e226a5e324b30e983a1d49dd9a030fff43a1821b6bc53775fc7a85d7e780aafd",
+  "started": "2026-11-07T19:58:48.890564+00:00",
+  "commit": "2008b62654d7e785ad92473a8e92a33ed816db14",
+  "git_status": "?? scanners/pqaudit@0.2.0/calibration-v2/\n?? scanners/sslscan@2.2.3/calibration-v2/\n",
+  "status": "scanner_nonzero",
+  "timeout_seconds": 125,
+  "retries": 0,
+  "create_exit": 0,
+  "create_stdout": "ba7005734e7bd2367f77b81df865bd674c127373434da4318f32b30fb8680e18\n",
+  "create_stderr": "",
+  "exit_code": 1,
+  "cleanup": {
+    "remove_exit": 0,
+    "remove_stdout": "pqclab-cal-87ea40d176af4303a01e4a64ddb9301f\n",
+    "remove_stderr": "",
+    "inspect_exit": 1,
+    "inspect_stderr": "Error response from daemon: No such container: pqclab-cal-87ea40d176af4303a01e4a64ddb9301f\n"
+  },
+  "elapsed_seconds": 1.5389259439980378,
+  "ended": "2026-11-07T19:58:50.432771+00:00",
+  "sha256": {
+    "stdout.txt": "9f5a9b0dc1af3ea705a13de93d3e2e2fb8b786bafd97b20652a1eb4da229010d",
+    "stderr.txt": "9792086e3564e00ac5d22c0511f9822f34bc615b27da3f649bfff9c9f0d371cb"
+  }
+}

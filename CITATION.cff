@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Cite dataset v1.0.0 and the hashes of the evidence archives used. The release contains 15 evidence archives (13 original and 2 supplementary)."
+title: "PQC TLS key-exchange regression dataset"
+type: dataset
+version: "v1.0.0"
+authors:
+  - family-names: "Feretzakis"
+    given-names: "Georgios"
+    affiliation: "securagen.ai, Athens, Greece"
+    orcid: "https://orcid.org/0000-0002-3597-1187"
+  - family-names: "Papaspyridis"
+    given-names: "Alexandros"
+    affiliation: "securagen.ai, Athens, Greece"
+    orcid: "https://orcid.org/0000-0001-9234-8984"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+repository-code: "https://github.com/securagenai/pqc-tls-benchmark-dataset"
+doi: "10.5281/zenodo.24372080"
+abstract: "Controlled nginx/OpenSSL 3.5 negotiation cases and pinned third-party scanner evaluation. Project code: Apache-2.0; project data: CC-BY-4.0; third-party terms remain separate."

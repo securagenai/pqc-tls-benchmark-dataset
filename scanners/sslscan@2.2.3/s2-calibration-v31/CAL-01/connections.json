@@ -1,0 +1,5794 @@
+{
+  "pcap_sha256": "7da6e311c29b15f6dda034d5703a0d7256cdfce0c36b1ade7d59bd701eaf3698",
+  "connections": [
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60638>10.211.0.8:443#1",
+      "client": "10.211.0.16:60638",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60646>10.211.0.8:443#1",
+      "client": "10.211.0.16:60646",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 70
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60652>10.211.0.8:443#1",
+      "client": "10.211.0.16:60652",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": null,
+          "supported_groups": [],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": null,
+          "extensions": [],
+          "message_bytes": 232
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60666>10.211.0.8:443#1",
+      "client": "10.211.0.16:60666",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.0",
+          "supported_groups": [
+            23,
+            25,
+            28,
+            27,
+            24,
+            26,
+            22,
+            14,
+            13,
+            11,
+            12,
+            9,
+            10
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 898
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 70
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60670>10.211.0.8:443#1",
+      "client": "10.211.0.16:60670",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.0",
+          "supported_groups": [
+            29,
+            23,
+            30,
+            24,
+            25
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            22,
+            23,
+            35
+          ],
+          "message_bytes": 174
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 70
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60674>10.211.0.8:443#1",
+      "client": "10.211.0.16:60674",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.1",
+          "supported_groups": [
+            23,
+            25,
+            28,
+            27,
+            24,
+            26,
+            22,
+            14,
+            13,
+            11,
+            12,
+            9,
+            10
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 898
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 70
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60676>10.211.0.8:443#1",
+      "client": "10.211.0.16:60676",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.1",
+          "supported_groups": [
+            29,
+            23,
+            30,
+            24,
+            25
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            22,
+            23,
+            35
+          ],
+          "message_bytes": 174
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 70
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60684>10.211.0.8:443#1",
+      "client": "10.211.0.16:60684",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            23,
+            25,
+            28,
+            27,
+            24,
+            26,
+            22,
+            14,
+            13,
+            11,
+            12,
+            9,
+            10
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 898
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": {
+        "hrr": false,
+        "cipher_suite": 49161,
+        "version": "TLSv1.2",
+        "group": null,
+        "key_share_length": null
+      },
+      "tls12_named_curve": 23,
+      "alerts_server": [],
+      "alerts_client": [],
+      "negotiated_version": "TLSv1.2",
+      "negotiated_group": 23,
+      "outcome": "ok",
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60700>10.211.0.8:443#1",
+      "client": "10.211.0.16:60700",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            23,
+            25,
+            24,
+            29,
+            30,
+            256,
+            257,
+            258,
+            259,
+            260,
+            4588
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            22136,
+            25497
+          ],
+          "message_bytes": 1473
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 50
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60702>10.211.0.8:443#1",
+      "client": "10.211.0.16:60702",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            4588,
+            29,
+            23,
+            30,
+            24,
+            25,
+            256,
+            257
+          ],
+          "key_share_groups": [
+            4588,
+            29
+          ],
+          "key_share_lengths": [
+            1216,
+            32
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            22,
+            23,
+            27,
+            35,
+            43,
+            45,
+            51
+          ],
+          "message_bytes": 1480
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": {
+        "hrr": false,
+        "cipher_suite": 4865,
+        "version": "TLSv1.3",
+        "group": 4588,
+        "key_share_length": 1120
+      },
+      "tls12_named_curve": null,
+      "alerts_server": [],
+      "alerts_client": [],
+      "negotiated_version": "TLSv1.3",
+      "negotiated_group": 4588,
+      "outcome": "ok",
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60718>10.211.0.8:443#1",
+      "client": "10.211.0.16:60718",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            4588,
+            29,
+            23,
+            30,
+            24,
+            25,
+            256,
+            257
+          ],
+          "key_share_groups": [
+            4588,
+            29
+          ],
+          "key_share_lengths": [
+            1216,
+            32
+          ],
+          "supported_versions": [
+            "TLSv1.3",
+            "TLSv1.2",
+            "TLSv1.1",
+            "TLSv1.0"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            22,
+            23,
+            27,
+            35,
+            43,
+            45,
+            51
+          ],
+          "message_bytes": 1694
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": {
+        "hrr": false,
+        "cipher_suite": 4866,
+        "version": "TLSv1.3",
+        "group": 4588,
+        "key_share_length": 1120
+      },
+      "tls12_named_curve": null,
+      "alerts_server": [],
+      "alerts_client": [],
+      "negotiated_version": "TLSv1.3",
+      "negotiated_group": 4588,
+      "outcome": "ok",
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60728>10.211.0.8:443#1",
+      "client": "10.211.0.16:60728",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            29,
+            23,
+            30,
+            24,
+            25
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            22,
+            23,
+            35
+          ],
+          "message_bytes": 353
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 86
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60734>10.211.0.8:443#1",
+      "client": "10.211.0.16:60734",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.0",
+          "supported_groups": [
+            29,
+            23,
+            30,
+            24,
+            25
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            22,
+            23,
+            35
+          ],
+          "message_bytes": 174
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 70
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60746>10.211.0.8:443#1",
+      "client": "10.211.0.16:60746",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.0",
+          "supported_groups": [
+            29,
+            23,
+            30,
+            24,
+            25
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            22,
+            23,
+            35
+          ],
+          "message_bytes": 175
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 70
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60752>10.211.0.8:443#1",
+      "client": "10.211.0.16:60752",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            14,
+            13,
+            25,
+            11,
+            12,
+            24,
+            9,
+            10,
+            22,
+            23,
+            8,
+            6,
+            7,
+            20,
+            21,
+            4,
+            5,
+            18,
+            19,
+            1,
+            2,
+            3,
+            15,
+            16,
+            17
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": null,
+          "extensions": [
+            10,
+            11,
+            15,
+            35
+          ],
+          "message_bytes": 220
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60764>10.211.0.8:443#1",
+      "client": "10.211.0.16:60764",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            14,
+            13,
+            25,
+            11,
+            12,
+            24,
+            9,
+            10,
+            22,
+            23,
+            8,
+            6,
+            7,
+            20,
+            21,
+            4,
+            5,
+            18,
+            19,
+            1,
+            2,
+            3,
+            15,
+            16,
+            17
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": null,
+          "extensions": [
+            10,
+            11,
+            15,
+            35
+          ],
+          "message_bytes": 220
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60774>10.211.0.8:443#1",
+      "client": "10.211.0.16:60774",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            4588,
+            29,
+            23,
+            30,
+            24,
+            25,
+            256,
+            257
+          ],
+          "key_share_groups": [
+            4588,
+            29
+          ],
+          "key_share_lengths": [
+            1216,
+            32
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            22,
+            23,
+            27,
+            35,
+            43,
+            45,
+            51
+          ],
+          "message_bytes": 1480
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": {
+        "hrr": false,
+        "cipher_suite": 4865,
+        "version": "TLSv1.3",
+        "group": 4588,
+        "key_share_length": 1120
+      },
+      "tls12_named_curve": null,
+      "alerts_server": [],
+      "alerts_client": [],
+      "negotiated_version": "TLSv1.3",
+      "negotiated_group": 4588,
+      "outcome": "ok",
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60776>10.211.0.8:443#1",
+      "client": "10.211.0.16:60776",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            4588,
+            29,
+            23,
+            30,
+            24,
+            25,
+            256,
+            257
+          ],
+          "key_share_groups": [
+            4588,
+            29
+          ],
+          "key_share_lengths": [
+            1216,
+            32
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            22,
+            23,
+            27,
+            35,
+            43,
+            45,
+            51
+          ],
+          "message_bytes": 1478
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": {
+        "hrr": false,
+        "cipher_suite": 4866,
+        "version": "TLSv1.3",
+        "group": 4588,
+        "key_share_length": 1120
+      },
+      "tls12_named_curve": null,
+      "alerts_server": [],
+      "alerts_client": [],
+      "negotiated_version": "TLSv1.3",
+      "negotiated_group": 4588,
+      "outcome": "ok",
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60790>10.211.0.8:443#1",
+      "client": "10.211.0.16:60790",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            4588,
+            29,
+            23,
+            30,
+            24,
+            25,
+            256,
+            257
+          ],
+          "key_share_groups": [
+            4588,
+            29
+          ],
+          "key_share_lengths": [
+            1216,
+            32
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            22,
+            23,
+            27,
+            35,
+            43,
+            45,
+            51
+          ],
+          "message_bytes": 1476
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": {
+        "hrr": false,
+        "cipher_suite": 4867,
+        "version": "TLSv1.3",
+        "group": 4588,
+        "key_share_length": 1120
+      },
+      "tls12_named_curve": null,
+      "alerts_server": [],
+      "alerts_client": [],
+      "negotiated_version": "TLSv1.3",
+      "negotiated_group": 4588,
+      "outcome": "ok",
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60794>10.211.0.8:443#1",
+      "client": "10.211.0.16:60794",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            4588,
+            29,
+            23,
+            30,
+            24,
+            25,
+            256,
+            257
+          ],
+          "key_share_groups": [
+            4588,
+            29
+          ],
+          "key_share_lengths": [
+            1216,
+            32
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            22,
+            23,
+            27,
+            35,
+            43,
+            45,
+            51
+          ],
+          "message_bytes": 1474
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60800>10.211.0.8:443#1",
+      "client": "10.211.0.16:60800",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            29,
+            23,
+            30,
+            24,
+            25
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            22,
+            23,
+            35
+          ],
+          "message_bytes": 350
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": {
+        "hrr": false,
+        "cipher_suite": 49196,
+        "version": "TLSv1.2",
+        "group": null,
+        "key_share_length": null
+      },
+      "tls12_named_curve": 29,
+      "alerts_server": [],
+      "alerts_client": [],
+      "negotiated_version": "TLSv1.2",
+      "negotiated_group": 29,
+      "outcome": "ok",
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60814>10.211.0.8:443#1",
+      "client": "10.211.0.16:60814",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            29,
+            23,
+            30,
+            24,
+            25
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            22,
+            23,
+            35
+          ],
+          "message_bytes": 348
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": {
+        "hrr": false,
+        "cipher_suite": 52393,
+        "version": "TLSv1.2",
+        "group": null,
+        "key_share_length": null
+      },
+      "tls12_named_curve": 29,
+      "alerts_server": [],
+      "alerts_client": [],
+      "negotiated_version": "TLSv1.2",
+      "negotiated_group": 29,
+      "outcome": "ok",
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60816>10.211.0.8:443#1",
+      "client": "10.211.0.16:60816",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            29,
+            23,
+            30,
+            24,
+            25
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            22,
+            23,
+            35
+          ],
+          "message_bytes": 346
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": {
+        "hrr": false,
+        "cipher_suite": 49325,
+        "version": "TLSv1.2",
+        "group": null,
+        "key_share_length": null
+      },
+      "tls12_named_curve": 29,
+      "alerts_server": [],
+      "alerts_client": [],
+      "negotiated_version": "TLSv1.2",
+      "negotiated_group": 29,
+      "outcome": "ok",
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60830>10.211.0.8:443#1",
+      "client": "10.211.0.16:60830",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            29,
+            23,
+            30,
+            24,
+            25
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            22,
+            23,
+            35
+          ],
+          "message_bytes": 344
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": {
+        "hrr": false,
+        "cipher_suite": 49245,
+        "version": "TLSv1.2",
+        "group": null,
+        "key_share_length": null
+      },
+      "tls12_named_curve": 29,
+      "alerts_server": [],
+      "alerts_client": [],
+      "negotiated_version": "TLSv1.2",
+      "negotiated_group": 29,
+      "outcome": "ok",
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60846>10.211.0.8:443#1",
+      "client": "10.211.0.16:60846",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            29,
+            23,
+            30,
+            24,
+            25
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            22,
+            23,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": {
+        "hrr": false,
+        "cipher_suite": 49195,
+        "version": "TLSv1.2",
+        "group": null,
+        "key_share_length": null
+      },
+      "tls12_named_curve": 29,
+      "alerts_server": [],
+      "alerts_client": [],
+      "negotiated_version": "TLSv1.2",
+      "negotiated_group": 29,
+      "outcome": "ok",
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60850>10.211.0.8:443#1",
+      "client": "10.211.0.16:60850",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            29,
+            23,
+            30,
+            24,
+            25
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            22,
+            23,
+            35
+          ],
+          "message_bytes": 340
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": {
+        "hrr": false,
+        "cipher_suite": 49324,
+        "version": "TLSv1.2",
+        "group": null,
+        "key_share_length": null
+      },
+      "tls12_named_curve": 29,
+      "alerts_server": [],
+      "alerts_client": [],
+      "negotiated_version": "TLSv1.2",
+      "negotiated_group": 29,
+      "outcome": "ok",
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60864>10.211.0.8:443#1",
+      "client": "10.211.0.16:60864",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            29,
+            23,
+            30,
+            24,
+            25
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            22,
+            23,
+            35
+          ],
+          "message_bytes": 338
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": {
+        "hrr": false,
+        "cipher_suite": 49244,
+        "version": "TLSv1.2",
+        "group": null,
+        "key_share_length": null
+      },
+      "tls12_named_curve": 29,
+      "alerts_server": [],
+      "alerts_client": [],
+      "negotiated_version": "TLSv1.2",
+      "negotiated_group": 29,
+      "outcome": "ok",
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60870>10.211.0.8:443#1",
+      "client": "10.211.0.16:60870",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            29,
+            23,
+            30,
+            24,
+            25
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            22,
+            23,
+            35
+          ],
+          "message_bytes": 336
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": {
+        "hrr": false,
+        "cipher_suite": 49188,
+        "version": "TLSv1.2",
+        "group": null,
+        "key_share_length": null
+      },
+      "tls12_named_curve": 29,
+      "alerts_server": [],
+      "alerts_client": [],
+      "negotiated_version": "TLSv1.2",
+      "negotiated_group": 29,
+      "outcome": "ok",
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60884>10.211.0.8:443#1",
+      "client": "10.211.0.16:60884",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            29,
+            23,
+            30,
+            24,
+            25
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            22,
+            23,
+            35
+          ],
+          "message_bytes": 334
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": {
+        "hrr": false,
+        "cipher_suite": 49267,
+        "version": "TLSv1.2",
+        "group": null,
+        "key_share_length": null
+      },
+      "tls12_named_curve": 29,
+      "alerts_server": [],
+      "alerts_client": [],
+      "negotiated_version": "TLSv1.2",
+      "negotiated_group": 29,
+      "outcome": "ok",
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60890>10.211.0.8:443#1",
+      "client": "10.211.0.16:60890",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            29,
+            23,
+            30,
+            24,
+            25
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            22,
+            23,
+            35
+          ],
+          "message_bytes": 332
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": {
+        "hrr": false,
+        "cipher_suite": 49187,
+        "version": "TLSv1.2",
+        "group": null,
+        "key_share_length": null
+      },
+      "tls12_named_curve": 29,
+      "alerts_server": [],
+      "alerts_client": [],
+      "negotiated_version": "TLSv1.2",
+      "negotiated_group": 29,
+      "outcome": "ok",
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60894>10.211.0.8:443#1",
+      "client": "10.211.0.16:60894",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            29,
+            23,
+            30,
+            24,
+            25
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            22,
+            23,
+            35
+          ],
+          "message_bytes": 330
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": {
+        "hrr": false,
+        "cipher_suite": 49266,
+        "version": "TLSv1.2",
+        "group": null,
+        "key_share_length": null
+      },
+      "tls12_named_curve": 29,
+      "alerts_server": [],
+      "alerts_client": [],
+      "negotiated_version": "TLSv1.2",
+      "negotiated_group": 29,
+      "outcome": "ok",
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60904>10.211.0.8:443#1",
+      "client": "10.211.0.16:60904",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            29,
+            23,
+            30,
+            24,
+            25
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            22,
+            23,
+            35
+          ],
+          "message_bytes": 328
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": {
+        "hrr": false,
+        "cipher_suite": 49162,
+        "version": "TLSv1.2",
+        "group": null,
+        "key_share_length": null
+      },
+      "tls12_named_curve": 29,
+      "alerts_server": [],
+      "alerts_client": [],
+      "negotiated_version": "TLSv1.2",
+      "negotiated_group": 29,
+      "outcome": "ok",
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60918>10.211.0.8:443#1",
+      "client": "10.211.0.16:60918",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            29,
+            23,
+            30,
+            24,
+            25
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            22,
+            23,
+            35
+          ],
+          "message_bytes": 326
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": {
+        "hrr": false,
+        "cipher_suite": 49161,
+        "version": "TLSv1.2",
+        "group": null,
+        "key_share_length": null
+      },
+      "tls12_named_curve": 29,
+      "alerts_server": [],
+      "alerts_client": [],
+      "negotiated_version": "TLSv1.2",
+      "negotiated_group": 29,
+      "outcome": "ok",
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60922>10.211.0.8:443#1",
+      "client": "10.211.0.16:60922",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            29,
+            23,
+            30,
+            24,
+            25
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            22,
+            23,
+            35
+          ],
+          "message_bytes": 324
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60926>10.211.0.8:443#1",
+      "client": "10.211.0.16:60926",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            23,
+            25,
+            28,
+            27,
+            24,
+            26,
+            22,
+            14,
+            13,
+            11,
+            12,
+            9,
+            10
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 1064
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60930>10.211.0.8:443#1",
+      "client": "10.211.0.16:60930",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            1
+          ],
+          "key_share_groups": [
+            1
+          ],
+          "key_share_lengths": [
+            43
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 242
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60936>10.211.0.8:443#1",
+      "client": "10.211.0.16:60936",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            2
+          ],
+          "key_share_groups": [
+            2
+          ],
+          "key_share_lengths": [
+            43
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 242
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60946>10.211.0.8:443#1",
+      "client": "10.211.0.16:60946",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            3
+          ],
+          "key_share_groups": [
+            3
+          ],
+          "key_share_lengths": [
+            43
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 242
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60948>10.211.0.8:443#1",
+      "client": "10.211.0.16:60948",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            4
+          ],
+          "key_share_groups": [
+            4
+          ],
+          "key_share_lengths": [
+            51
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 250
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60962>10.211.0.8:443#1",
+      "client": "10.211.0.16:60962",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            5
+          ],
+          "key_share_groups": [
+            5
+          ],
+          "key_share_lengths": [
+            51
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 250
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60976>10.211.0.8:443#1",
+      "client": "10.211.0.16:60976",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            6
+          ],
+          "key_share_groups": [
+            6
+          ],
+          "key_share_lengths": [
+            61
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 260
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:60992>10.211.0.8:443#1",
+      "client": "10.211.0.16:60992",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            7
+          ],
+          "key_share_groups": [
+            7
+          ],
+          "key_share_lengths": [
+            61
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 260
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:32776>10.211.0.8:443#1",
+      "client": "10.211.0.16:32776",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            8
+          ],
+          "key_share_groups": [
+            8
+          ],
+          "key_share_lengths": [
+            61
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 260
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:32788>10.211.0.8:443#1",
+      "client": "10.211.0.16:32788",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            9
+          ],
+          "key_share_groups": [
+            9
+          ],
+          "key_share_lengths": [
+            73
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 272
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:32800>10.211.0.8:443#1",
+      "client": "10.211.0.16:32800",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            10
+          ],
+          "key_share_groups": [
+            10
+          ],
+          "key_share_lengths": [
+            73
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 272
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:32816>10.211.0.8:443#1",
+      "client": "10.211.0.16:32816",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            11
+          ],
+          "key_share_groups": [
+            11
+          ],
+          "key_share_lengths": [
+            105
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 304
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:32824>10.211.0.8:443#1",
+      "client": "10.211.0.16:32824",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            12
+          ],
+          "key_share_groups": [
+            12
+          ],
+          "key_share_lengths": [
+            105
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 304
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:32836>10.211.0.8:443#1",
+      "client": "10.211.0.16:32836",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            13
+          ],
+          "key_share_groups": [
+            13
+          ],
+          "key_share_lengths": [
+            145
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 344
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:32838>10.211.0.8:443#1",
+      "client": "10.211.0.16:32838",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            14
+          ],
+          "key_share_groups": [
+            14
+          ],
+          "key_share_lengths": [
+            145
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 344
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:32848>10.211.0.8:443#1",
+      "client": "10.211.0.16:32848",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            15
+          ],
+          "key_share_groups": [
+            15
+          ],
+          "key_share_lengths": [
+            41
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 240
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:32858>10.211.0.8:443#1",
+      "client": "10.211.0.16:32858",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            16
+          ],
+          "key_share_groups": [
+            16
+          ],
+          "key_share_lengths": [
+            41
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 240
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:32860>10.211.0.8:443#1",
+      "client": "10.211.0.16:32860",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            17
+          ],
+          "key_share_groups": [
+            17
+          ],
+          "key_share_lengths": [
+            41
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 240
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:32862>10.211.0.8:443#1",
+      "client": "10.211.0.16:32862",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            18
+          ],
+          "key_share_groups": [
+            18
+          ],
+          "key_share_lengths": [
+            49
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 248
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:32864>10.211.0.8:443#1",
+      "client": "10.211.0.16:32864",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            19
+          ],
+          "key_share_groups": [
+            19
+          ],
+          "key_share_lengths": [
+            49
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 248
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:32874>10.211.0.8:443#1",
+      "client": "10.211.0.16:32874",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            20
+          ],
+          "key_share_groups": [
+            20
+          ],
+          "key_share_lengths": [
+            57
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 256
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:32880>10.211.0.8:443#1",
+      "client": "10.211.0.16:32880",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            21
+          ],
+          "key_share_groups": [
+            21
+          ],
+          "key_share_lengths": [
+            57
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 256
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:32882>10.211.0.8:443#1",
+      "client": "10.211.0.16:32882",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            22
+          ],
+          "key_share_groups": [
+            22
+          ],
+          "key_share_lengths": [
+            65
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 264
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:32888>10.211.0.8:443#1",
+      "client": "10.211.0.16:32888",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            23
+          ],
+          "key_share_groups": [
+            23
+          ],
+          "key_share_lengths": [
+            65
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 264
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": {
+        "hrr": false,
+        "cipher_suite": 4865,
+        "version": "TLSv1.3",
+        "group": 23,
+        "key_share_length": 65
+      },
+      "tls12_named_curve": null,
+      "alerts_server": [],
+      "alerts_client": [],
+      "negotiated_version": "TLSv1.3",
+      "negotiated_group": 23,
+      "outcome": "ok",
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:32890>10.211.0.8:443#1",
+      "client": "10.211.0.16:32890",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            24
+          ],
+          "key_share_groups": [
+            24
+          ],
+          "key_share_lengths": [
+            97
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 296
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": {
+        "hrr": false,
+        "cipher_suite": 4865,
+        "version": "TLSv1.3",
+        "group": 24,
+        "key_share_length": 97
+      },
+      "tls12_named_curve": null,
+      "alerts_server": [],
+      "alerts_client": [],
+      "negotiated_version": "TLSv1.3",
+      "negotiated_group": 24,
+      "outcome": "ok",
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:32904>10.211.0.8:443#1",
+      "client": "10.211.0.16:32904",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            25
+          ],
+          "key_share_groups": [
+            25
+          ],
+          "key_share_lengths": [
+            133
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 332
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": {
+        "hrr": false,
+        "cipher_suite": 4865,
+        "version": "TLSv1.3",
+        "group": 25,
+        "key_share_length": 133
+      },
+      "tls12_named_curve": null,
+      "alerts_server": [],
+      "alerts_client": [],
+      "negotiated_version": "TLSv1.3",
+      "negotiated_group": 25,
+      "outcome": "ok",
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:32912>10.211.0.8:443#1",
+      "client": "10.211.0.16:32912",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            26
+          ],
+          "key_share_groups": [
+            26
+          ],
+          "key_share_lengths": [
+            65
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 264
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:32916>10.211.0.8:443#1",
+      "client": "10.211.0.16:32916",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            27
+          ],
+          "key_share_groups": [
+            27
+          ],
+          "key_share_lengths": [
+            97
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 296
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:32922>10.211.0.8:443#1",
+      "client": "10.211.0.16:32922",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            28
+          ],
+          "key_share_groups": [
+            28
+          ],
+          "key_share_lengths": [
+            129
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 328
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:32928>10.211.0.8:443#1",
+      "client": "10.211.0.16:32928",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            29
+          ],
+          "key_share_groups": [
+            29
+          ],
+          "key_share_lengths": [
+            32
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 231
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": {
+        "hrr": false,
+        "cipher_suite": 4865,
+        "version": "TLSv1.3",
+        "group": 29,
+        "key_share_length": 32
+      },
+      "tls12_named_curve": null,
+      "alerts_server": [],
+      "alerts_client": [],
+      "negotiated_version": "TLSv1.3",
+      "negotiated_group": 29,
+      "outcome": "ok",
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:32930>10.211.0.8:443#1",
+      "client": "10.211.0.16:32930",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            30
+          ],
+          "key_share_groups": [
+            30
+          ],
+          "key_share_lengths": [
+            56
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 255
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": {
+        "hrr": false,
+        "cipher_suite": 4865,
+        "version": "TLSv1.3",
+        "group": 30,
+        "key_share_length": 56
+      },
+      "tls12_named_curve": null,
+      "alerts_server": [],
+      "alerts_client": [],
+      "negotiated_version": "TLSv1.3",
+      "negotiated_group": 30,
+      "outcome": "ok",
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:32934>10.211.0.8:443#1",
+      "client": "10.211.0.16:32934",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            31
+          ],
+          "key_share_groups": [
+            31
+          ],
+          "key_share_lengths": [
+            65
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 264
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:32940>10.211.0.8:443#1",
+      "client": "10.211.0.16:32940",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            32
+          ],
+          "key_share_groups": [
+            32
+          ],
+          "key_share_lengths": [
+            97
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 296
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:32954>10.211.0.8:443#1",
+      "client": "10.211.0.16:32954",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            33
+          ],
+          "key_share_groups": [
+            33
+          ],
+          "key_share_lengths": [
+            129
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 328
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:32962>10.211.0.8:443#1",
+      "client": "10.211.0.16:32962",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            41
+          ],
+          "key_share_groups": [
+            41
+          ],
+          "key_share_lengths": [
+            65
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 264
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:32974>10.211.0.8:443#1",
+      "client": "10.211.0.16:32974",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            256
+          ],
+          "key_share_groups": [
+            256
+          ],
+          "key_share_lengths": [
+            256
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 455
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": {
+        "hrr": false,
+        "cipher_suite": 4865,
+        "version": "TLSv1.3",
+        "group": 256,
+        "key_share_length": 256
+      },
+      "tls12_named_curve": null,
+      "alerts_server": [],
+      "alerts_client": [],
+      "negotiated_version": "TLSv1.3",
+      "negotiated_group": 256,
+      "outcome": "ok",
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:32976>10.211.0.8:443#1",
+      "client": "10.211.0.16:32976",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            257
+          ],
+          "key_share_groups": [
+            257
+          ],
+          "key_share_lengths": [
+            384
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 583
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": {
+        "hrr": false,
+        "cipher_suite": 4865,
+        "version": "TLSv1.3",
+        "group": 257,
+        "key_share_length": 384
+      },
+      "tls12_named_curve": null,
+      "alerts_server": [],
+      "alerts_client": [],
+      "negotiated_version": "TLSv1.3",
+      "negotiated_group": 257,
+      "outcome": "ok",
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:32982>10.211.0.8:443#1",
+      "client": "10.211.0.16:32982",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            258
+          ],
+          "key_share_groups": [
+            258
+          ],
+          "key_share_lengths": [
+            512
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 711
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:32986>10.211.0.8:443#1",
+      "client": "10.211.0.16:32986",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            259
+          ],
+          "key_share_groups": [
+            259
+          ],
+          "key_share_lengths": [
+            768
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 967
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33002>10.211.0.8:443#1",
+      "client": "10.211.0.16:33002",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            260
+          ],
+          "key_share_groups": [
+            260
+          ],
+          "key_share_lengths": [
+            1024
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 1223
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33016>10.211.0.8:443#1",
+      "client": "10.211.0.16:33016",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            512
+          ],
+          "key_share_groups": [
+            512
+          ],
+          "key_share_lengths": [
+            800
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 999
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33026>10.211.0.8:443#1",
+      "client": "10.211.0.16:33026",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            513
+          ],
+          "key_share_groups": [
+            513
+          ],
+          "key_share_lengths": [
+            1184
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 1383
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33028>10.211.0.8:443#1",
+      "client": "10.211.0.16:33028",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            514
+          ],
+          "key_share_groups": [
+            514
+          ],
+          "key_share_lengths": [
+            1568
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 1767
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33030>10.211.0.8:443#1",
+      "client": "10.211.0.16:33030",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            4587
+          ],
+          "key_share_groups": [
+            4587
+          ],
+          "key_share_lengths": [
+            1249
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 1448
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33038>10.211.0.8:443#1",
+      "client": "10.211.0.16:33038",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            4588
+          ],
+          "key_share_groups": [
+            4588
+          ],
+          "key_share_lengths": [
+            1216
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 1415
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": {
+        "hrr": false,
+        "cipher_suite": 4865,
+        "version": "TLSv1.3",
+        "group": 4588,
+        "key_share_length": 1120
+      },
+      "tls12_named_curve": null,
+      "alerts_server": [],
+      "alerts_client": [],
+      "negotiated_version": "TLSv1.3",
+      "negotiated_group": 4588,
+      "outcome": "ok",
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33044>10.211.0.8:443#1",
+      "client": "10.211.0.16:33044",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            4589
+          ],
+          "key_share_groups": [
+            4589
+          ],
+          "key_share_lengths": [
+            1665
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 1864
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33048>10.211.0.8:443#1",
+      "client": "10.211.0.16:33048",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            25497
+          ],
+          "key_share_groups": [
+            25497
+          ],
+          "key_share_lengths": [
+            1216
+          ],
+          "supported_versions": [
+            "TLSv1.3"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35,
+            43,
+            51
+          ],
+          "message_bytes": 1415
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33062>10.211.0.8:443#1",
+      "client": "10.211.0.16:33062",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            1
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33064>10.211.0.8:443#1",
+      "client": "10.211.0.16:33064",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            2
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33078>10.211.0.8:443#1",
+      "client": "10.211.0.16:33078",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            3
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33086>10.211.0.8:443#1",
+      "client": "10.211.0.16:33086",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            4
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33092>10.211.0.8:443#1",
+      "client": "10.211.0.16:33092",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            5
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33096>10.211.0.8:443#1",
+      "client": "10.211.0.16:33096",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            6
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33100>10.211.0.8:443#1",
+      "client": "10.211.0.16:33100",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            7
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33110>10.211.0.8:443#1",
+      "client": "10.211.0.16:33110",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            8
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33118>10.211.0.8:443#1",
+      "client": "10.211.0.16:33118",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            9
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33132>10.211.0.8:443#1",
+      "client": "10.211.0.16:33132",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            10
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33138>10.211.0.8:443#1",
+      "client": "10.211.0.16:33138",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            11
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33154>10.211.0.8:443#1",
+      "client": "10.211.0.16:33154",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            12
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33170>10.211.0.8:443#1",
+      "client": "10.211.0.16:33170",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            13
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33182>10.211.0.8:443#1",
+      "client": "10.211.0.16:33182",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            14
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33192>10.211.0.8:443#1",
+      "client": "10.211.0.16:33192",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            15
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33200>10.211.0.8:443#1",
+      "client": "10.211.0.16:33200",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            16
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33210>10.211.0.8:443#1",
+      "client": "10.211.0.16:33210",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            17
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33222>10.211.0.8:443#1",
+      "client": "10.211.0.16:33222",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            18
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33228>10.211.0.8:443#1",
+      "client": "10.211.0.16:33228",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            19
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33234>10.211.0.8:443#1",
+      "client": "10.211.0.16:33234",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            20
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33236>10.211.0.8:443#1",
+      "client": "10.211.0.16:33236",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            21
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33238>10.211.0.8:443#1",
+      "client": "10.211.0.16:33238",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            22
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33252>10.211.0.8:443#1",
+      "client": "10.211.0.16:33252",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            23
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": {
+        "hrr": false,
+        "cipher_suite": 49196,
+        "version": "TLSv1.2",
+        "group": null,
+        "key_share_length": null
+      },
+      "tls12_named_curve": 23,
+      "alerts_server": [],
+      "alerts_client": [],
+      "negotiated_version": "TLSv1.2",
+      "negotiated_group": 23,
+      "outcome": "ok",
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33264>10.211.0.8:443#1",
+      "client": "10.211.0.16:33264",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            24
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33278>10.211.0.8:443#1",
+      "client": "10.211.0.16:33278",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            25
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33290>10.211.0.8:443#1",
+      "client": "10.211.0.16:33290",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            26
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33302>10.211.0.8:443#1",
+      "client": "10.211.0.16:33302",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            27
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33310>10.211.0.8:443#1",
+      "client": "10.211.0.16:33310",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            28
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33318>10.211.0.8:443#1",
+      "client": "10.211.0.16:33318",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            29
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33322>10.211.0.8:443#1",
+      "client": "10.211.0.16:33322",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            30
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33324>10.211.0.8:443#1",
+      "client": "10.211.0.16:33324",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            41
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33332>10.211.0.8:443#1",
+      "client": "10.211.0.16:33332",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            256
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33338>10.211.0.8:443#1",
+      "client": "10.211.0.16:33338",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            257
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33344>10.211.0.8:443#1",
+      "client": "10.211.0.16:33344",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            258
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33352>10.211.0.8:443#1",
+      "client": "10.211.0.16:33352",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            259
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33364>10.211.0.8:443#1",
+      "client": "10.211.0.16:33364",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            260
+          ],
+          "key_share_groups": [],
+          "key_share_lengths": [],
+          "supported_versions": [],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            35
+          ],
+          "message_bytes": 342
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": null,
+      "tls12_named_curve": null,
+      "alerts_server": [
+        {
+          "level": 2,
+          "description": 40
+        }
+      ],
+      "alerts_client": [],
+      "outcome": "failed",
+      "negotiated_version": null,
+      "negotiated_group": null,
+      "p1_conformant": false
+    },
+    {
+      "connection_id": "7da6e311c29b15f6:10.211.0.16:33370>10.211.0.8:443#1",
+      "client": "10.211.0.16:33370",
+      "server": "10.211.0.8:443",
+      "epoch": 1,
+      "tcp_gap": false,
+      "syn_seen": true,
+      "client_hellos": [
+        {
+          "legacy_version": "TLSv1.2",
+          "supported_groups": [
+            4588,
+            29,
+            23,
+            30,
+            24,
+            25,
+            256,
+            257
+          ],
+          "key_share_groups": [
+            4588,
+            29
+          ],
+          "key_share_lengths": [
+            1216,
+            32
+          ],
+          "supported_versions": [
+            "TLSv1.3",
+            "TLSv1.2",
+            "TLSv1.1",
+            "TLSv1.0"
+          ],
+          "sni": "cal01.lab.test",
+          "extensions": [
+            0,
+            10,
+            11,
+            13,
+            22,
+            23,
+            27,
+            35,
+            43,
+            45,
+            51
+          ],
+          "message_bytes": 1694
+        }
+      ],
+      "hrr_seen": false,
+      "hrr_selected_group": null,
+      "server_hello": {
+        "hrr": false,
+        "cipher_suite": 4866,
+        "version": "TLSv1.3",
+        "group": 4588,
+        "key_share_length": 1120
+      },
+      "tls12_named_curve": null,
+      "alerts_server": [],
+      "alerts_client": [],
+      "negotiated_version": "TLSv1.3",
+      "negotiated_group": 4588,
+      "outcome": "ok",
+      "p1_conformant": false
+    }
+  ]
+}

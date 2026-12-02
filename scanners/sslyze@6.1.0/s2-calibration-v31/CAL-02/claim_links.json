@@ -1,0 +1,26 @@
+{
+  "strict": {
+    "browser_like_outcome": {
+      "eligible": false,
+      "connection_id": null,
+      "reason": "unlinked"
+    },
+    "classical_forced_by_hrr": {
+      "eligible": false,
+      "connection_id": null,
+      "reason": "unlinked"
+    }
+  },
+  "lenient": {
+    "browser_like_outcome": {
+      "eligible": false,
+      "connection_id": null,
+      "reason": "unlinked"
+    },
+    "classical_forced_by_hrr": {
+      "eligible": false,
+      "connection_id": null,
+      "reason": "unlinked"
+    }
+  }
+}

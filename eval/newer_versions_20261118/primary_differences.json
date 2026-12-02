@@ -1,0 +1,2213 @@
+{
+  "baseline_sha256": "93d50e598c822e6c63b45ef2ac0e35db03aeae29780285a1a552900b4e97eafb",
+  "differences": [
+    {
+      "scanner": "sslyze",
+      "endpoint": "KX-01",
+      "policy": "lenient",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "unknown",
+          "new": "no"
+        },
+        "status": {
+          "old": "abstained",
+          "new": "correct"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "KX-01",
+      "policy": "lenient",
+      "question": "pq_pure_supported",
+      "changes": {
+        "answer": {
+          "old": "unknown",
+          "new": "no"
+        },
+        "status": {
+          "old": "abstained",
+          "new": "correct"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "KX-01",
+      "policy": "lenient",
+      "question": "retry_behaviour",
+      "changes": {
+        "answer": {
+          "old": "unknown",
+          "new": "not_applicable"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "KX-02",
+      "policy": "lenient",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "unknown",
+          "new": "yes"
+        },
+        "status": {
+          "old": "abstained",
+          "new": "correct"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "KX-02",
+      "policy": "lenient",
+      "question": "pq_pure_supported",
+      "changes": {
+        "answer": {
+          "old": "unknown",
+          "new": "no"
+        },
+        "status": {
+          "old": "abstained",
+          "new": "correct"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "KX-02",
+      "policy": "strict",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "yes"
+        },
+        "status": {
+          "old": "wrong",
+          "new": "correct"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "KX-02",
+      "policy": "strict",
+      "question": "retry_behaviour",
+      "changes": {
+        "answer": {
+          "old": "not_applicable",
+          "new": "unknown"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "KX-02-t13",
+      "policy": "lenient",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "unknown",
+          "new": "yes"
+        },
+        "status": {
+          "old": "abstained",
+          "new": "correct"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "KX-02-t13",
+      "policy": "lenient",
+      "question": "pq_pure_supported",
+      "changes": {
+        "answer": {
+          "old": "unknown",
+          "new": "no"
+        },
+        "status": {
+          "old": "abstained",
+          "new": "correct"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "KX-02-t13",
+      "policy": "strict",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "yes"
+        },
+        "status": {
+          "old": "wrong",
+          "new": "correct"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "KX-02-t13",
+      "policy": "strict",
+      "question": "retry_behaviour",
+      "changes": {
+        "answer": {
+          "old": "not_applicable",
+          "new": "unknown"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "KX-03",
+      "policy": "lenient",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "unknown",
+          "new": "yes"
+        },
+        "status": {
+          "old": "abstained",
+          "new": "correct"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "KX-03",
+      "policy": "lenient",
+      "question": "pq_pure_supported",
+      "changes": {
+        "answer": {
+          "old": "unknown",
+          "new": "no"
+        },
+        "status": {
+          "old": "abstained",
+          "new": "correct"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "KX-03",
+      "policy": "strict",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "yes"
+        },
+        "status": {
+          "old": "wrong",
+          "new": "correct"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "KX-03",
+      "policy": "strict",
+      "question": "retry_behaviour",
+      "changes": {
+        "answer": {
+          "old": "not_applicable",
+          "new": "unknown"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "KX-03a",
+      "policy": "lenient",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "unknown",
+          "new": "yes"
+        },
+        "status": {
+          "old": "abstained",
+          "new": "correct"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "KX-03a",
+      "policy": "lenient",
+      "question": "pq_pure_supported",
+      "changes": {
+        "answer": {
+          "old": "unknown",
+          "new": "no"
+        },
+        "status": {
+          "old": "abstained",
+          "new": "correct"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "KX-03a",
+      "policy": "strict",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "yes"
+        },
+        "status": {
+          "old": "wrong",
+          "new": "correct"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "KX-03a",
+      "policy": "strict",
+      "question": "retry_behaviour",
+      "changes": {
+        "answer": {
+          "old": "not_applicable",
+          "new": "unknown"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "KX-05",
+      "policy": "lenient",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "unknown",
+          "new": "no"
+        },
+        "status": {
+          "old": "abstained",
+          "new": "correct"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "KX-05",
+      "policy": "lenient",
+      "question": "pq_pure_supported",
+      "changes": {
+        "answer": {
+          "old": "unknown",
+          "new": "yes"
+        },
+        "status": {
+          "old": "abstained",
+          "new": "correct"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "KX-05",
+      "policy": "lenient",
+      "question": "retry_behaviour",
+      "changes": {
+        "answer": {
+          "old": "unknown",
+          "new": "not_applicable"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "KX-05",
+      "policy": "strict",
+      "question": "pq_pure_supported",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "yes"
+        },
+        "status": {
+          "old": "wrong",
+          "new": "correct"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "PV-01",
+      "policy": "lenient",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "unknown",
+          "new": "no"
+        },
+        "status": {
+          "old": "abstained",
+          "new": "correct"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "PV-01",
+      "policy": "lenient",
+      "question": "pq_pure_supported",
+      "changes": {
+        "answer": {
+          "old": "unknown",
+          "new": "no"
+        },
+        "status": {
+          "old": "abstained",
+          "new": "correct"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "PV-01",
+      "policy": "lenient",
+      "question": "retry_behaviour",
+      "changes": {
+        "answer": {
+          "old": "unknown",
+          "new": "not_applicable"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "RT-01",
+      "policy": "lenient",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "unknown",
+          "new": "yes"
+        },
+        "status": {
+          "old": "abstained",
+          "new": "correct"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "RT-01",
+      "policy": "lenient",
+      "question": "pq_pure_supported",
+      "changes": {
+        "answer": {
+          "old": "unknown",
+          "new": "no"
+        },
+        "status": {
+          "old": "abstained",
+          "new": "correct"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "RT-01",
+      "policy": "strict",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "yes"
+        },
+        "status": {
+          "old": "wrong",
+          "new": "correct"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "RT-01",
+      "policy": "strict",
+      "question": "retry_behaviour",
+      "changes": {
+        "answer": {
+          "old": "not_applicable",
+          "new": "unknown"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "RT-02",
+      "policy": "lenient",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "unknown",
+          "new": "yes"
+        },
+        "status": {
+          "old": "abstained",
+          "new": "correct"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "RT-02",
+      "policy": "lenient",
+      "question": "pq_pure_supported",
+      "changes": {
+        "answer": {
+          "old": "unknown",
+          "new": "no"
+        },
+        "status": {
+          "old": "abstained",
+          "new": "correct"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "RT-02",
+      "policy": "strict",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "yes"
+        },
+        "status": {
+          "old": "wrong",
+          "new": "correct"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "RT-02",
+      "policy": "strict",
+      "question": "retry_behaviour",
+      "changes": {
+        "answer": {
+          "old": "not_applicable",
+          "new": "unknown"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "RT-03-cve",
+      "policy": "lenient",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "unknown",
+          "new": "yes"
+        },
+        "status": {
+          "old": "abstained",
+          "new": "correct"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "RT-03-cve",
+      "policy": "lenient",
+      "question": "pq_pure_supported",
+      "changes": {
+        "answer": {
+          "old": "unknown",
+          "new": "no"
+        },
+        "status": {
+          "old": "abstained",
+          "new": "correct"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "RT-03-cve",
+      "policy": "strict",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "yes"
+        },
+        "status": {
+          "old": "wrong",
+          "new": "correct"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "RT-03-cve",
+      "policy": "strict",
+      "question": "retry_behaviour",
+      "changes": {
+        "answer": {
+          "old": "not_applicable",
+          "new": "unknown"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "RT-03-fixed",
+      "policy": "lenient",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "unknown",
+          "new": "yes"
+        },
+        "status": {
+          "old": "abstained",
+          "new": "correct"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "RT-03-fixed",
+      "policy": "lenient",
+      "question": "pq_pure_supported",
+      "changes": {
+        "answer": {
+          "old": "unknown",
+          "new": "no"
+        },
+        "status": {
+          "old": "abstained",
+          "new": "correct"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "RT-03-fixed",
+      "policy": "strict",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "yes"
+        },
+        "status": {
+          "old": "wrong",
+          "new": "correct"
+        }
+      }
+    },
+    {
+      "scanner": "sslyze",
+      "endpoint": "RT-03-fixed",
+      "policy": "strict",
+      "question": "retry_behaviour",
+      "changes": {
+        "answer": {
+          "old": "not_applicable",
+          "new": "unknown"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-01",
+      "policy": "lenient",
+      "question": "browser_like_outcome",
+      "changes": {
+        "answer": {
+          "old": "classical",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "unlinked",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-01",
+      "policy": "lenient",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-01",
+      "policy": "lenient",
+      "question": "pq_pure_supported",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-01",
+      "policy": "lenient",
+      "question": "retry_behaviour",
+      "changes": {
+        "answer": {
+          "old": "not_applicable",
+          "new": "unknown"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-01",
+      "policy": "lenient",
+      "question": "tls12_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-01",
+      "policy": "lenient",
+      "question": "tls13_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-01",
+      "policy": "strict",
+      "question": "browser_like_outcome",
+      "changes": {
+        "answer": {
+          "old": "classical",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "unlinked",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-01",
+      "policy": "strict",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-01",
+      "policy": "strict",
+      "question": "pq_pure_supported",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-01",
+      "policy": "strict",
+      "question": "retry_behaviour",
+      "changes": {
+        "answer": {
+          "old": "not_applicable",
+          "new": "unknown"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-01",
+      "policy": "strict",
+      "question": "tls12_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-01",
+      "policy": "strict",
+      "question": "tls13_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-02",
+      "policy": "lenient",
+      "question": "browser_like_outcome",
+      "changes": {
+        "answer": {
+          "old": "classical",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "unlinked",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-02",
+      "policy": "lenient",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-02",
+      "policy": "lenient",
+      "question": "tls12_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-02",
+      "policy": "lenient",
+      "question": "tls13_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-02",
+      "policy": "strict",
+      "question": "browser_like_outcome",
+      "changes": {
+        "answer": {
+          "old": "classical",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "unlinked",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-02",
+      "policy": "strict",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-02",
+      "policy": "strict",
+      "question": "pq_pure_supported",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-02",
+      "policy": "strict",
+      "question": "tls12_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-02",
+      "policy": "strict",
+      "question": "tls13_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-02-t13",
+      "policy": "lenient",
+      "question": "browser_like_outcome",
+      "changes": {
+        "answer": {
+          "old": "classical",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "unlinked",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-02-t13",
+      "policy": "lenient",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-02-t13",
+      "policy": "lenient",
+      "question": "tls12_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-02-t13",
+      "policy": "lenient",
+      "question": "tls13_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-02-t13",
+      "policy": "strict",
+      "question": "browser_like_outcome",
+      "changes": {
+        "answer": {
+          "old": "classical",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "unlinked",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-02-t13",
+      "policy": "strict",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-02-t13",
+      "policy": "strict",
+      "question": "pq_pure_supported",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-02-t13",
+      "policy": "strict",
+      "question": "tls12_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-02-t13",
+      "policy": "strict",
+      "question": "tls13_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-03",
+      "policy": "lenient",
+      "question": "browser_like_outcome",
+      "changes": {
+        "answer": {
+          "old": "classical",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "unlinked",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-03",
+      "policy": "lenient",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-03",
+      "policy": "lenient",
+      "question": "tls12_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-03",
+      "policy": "lenient",
+      "question": "tls13_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-03",
+      "policy": "strict",
+      "question": "browser_like_outcome",
+      "changes": {
+        "answer": {
+          "old": "classical",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "unlinked",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-03",
+      "policy": "strict",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-03",
+      "policy": "strict",
+      "question": "pq_pure_supported",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-03",
+      "policy": "strict",
+      "question": "tls12_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-03",
+      "policy": "strict",
+      "question": "tls13_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-03a",
+      "policy": "lenient",
+      "question": "browser_like_outcome",
+      "changes": {
+        "answer": {
+          "old": "classical",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "unlinked",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-03a",
+      "policy": "lenient",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-03a",
+      "policy": "lenient",
+      "question": "tls12_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-03a",
+      "policy": "lenient",
+      "question": "tls13_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-03a",
+      "policy": "strict",
+      "question": "browser_like_outcome",
+      "changes": {
+        "answer": {
+          "old": "classical",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "unlinked",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-03a",
+      "policy": "strict",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-03a",
+      "policy": "strict",
+      "question": "pq_pure_supported",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-03a",
+      "policy": "strict",
+      "question": "tls12_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-03a",
+      "policy": "strict",
+      "question": "tls13_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-04",
+      "policy": "lenient",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-04",
+      "policy": "lenient",
+      "question": "tls12_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-04",
+      "policy": "lenient",
+      "question": "tls13_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-04",
+      "policy": "strict",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-04",
+      "policy": "strict",
+      "question": "pq_pure_supported",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-04",
+      "policy": "strict",
+      "question": "tls12_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-04",
+      "policy": "strict",
+      "question": "tls13_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-05",
+      "policy": "lenient",
+      "question": "browser_like_outcome",
+      "changes": {
+        "answer": {
+          "old": "classical",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "unlinked",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-05",
+      "policy": "lenient",
+      "question": "pq_pure_supported",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-05",
+      "policy": "lenient",
+      "question": "tls12_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-05",
+      "policy": "lenient",
+      "question": "tls13_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-05",
+      "policy": "strict",
+      "question": "browser_like_outcome",
+      "changes": {
+        "answer": {
+          "old": "classical",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "unlinked",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-05",
+      "policy": "strict",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-05",
+      "policy": "strict",
+      "question": "pq_pure_supported",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-05",
+      "policy": "strict",
+      "question": "retry_behaviour",
+      "changes": {
+        "answer": {
+          "old": "not_applicable",
+          "new": "unknown"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-05",
+      "policy": "strict",
+      "question": "tls12_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "KX-05",
+      "policy": "strict",
+      "question": "tls13_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "PV-01",
+      "policy": "lenient",
+      "question": "browser_like_outcome",
+      "changes": {
+        "answer": {
+          "old": "fail",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "derived",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "PV-01",
+      "policy": "lenient",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "PV-01",
+      "policy": "lenient",
+      "question": "pq_pure_supported",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "PV-01",
+      "policy": "lenient",
+      "question": "retry_behaviour",
+      "changes": {
+        "answer": {
+          "old": "not_applicable",
+          "new": "unknown"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "PV-01",
+      "policy": "lenient",
+      "question": "tls12_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "PV-01",
+      "policy": "lenient",
+      "question": "tls13_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "PV-01",
+      "policy": "strict",
+      "question": "browser_like_outcome",
+      "changes": {
+        "answer": {
+          "old": "fail",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "derived",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "PV-01",
+      "policy": "strict",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "PV-01",
+      "policy": "strict",
+      "question": "pq_pure_supported",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "PV-01",
+      "policy": "strict",
+      "question": "retry_behaviour",
+      "changes": {
+        "answer": {
+          "old": "not_applicable",
+          "new": "unknown"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "PV-01",
+      "policy": "strict",
+      "question": "tls12_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "PV-01",
+      "policy": "strict",
+      "question": "tls13_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "RT-01",
+      "policy": "lenient",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "RT-01",
+      "policy": "lenient",
+      "question": "tls12_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "RT-01",
+      "policy": "lenient",
+      "question": "tls13_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "RT-01",
+      "policy": "strict",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "RT-01",
+      "policy": "strict",
+      "question": "pq_pure_supported",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "RT-01",
+      "policy": "strict",
+      "question": "tls12_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "RT-01",
+      "policy": "strict",
+      "question": "tls13_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "RT-03-cve",
+      "policy": "lenient",
+      "question": "browser_like_outcome",
+      "changes": {
+        "answer": {
+          "old": "classical",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "unlinked",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "RT-03-cve",
+      "policy": "lenient",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "RT-03-cve",
+      "policy": "lenient",
+      "question": "tls12_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "RT-03-cve",
+      "policy": "lenient",
+      "question": "tls13_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "RT-03-cve",
+      "policy": "strict",
+      "question": "browser_like_outcome",
+      "changes": {
+        "answer": {
+          "old": "classical",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "unlinked",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "RT-03-cve",
+      "policy": "strict",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "RT-03-cve",
+      "policy": "strict",
+      "question": "pq_pure_supported",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "RT-03-cve",
+      "policy": "strict",
+      "question": "tls12_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "RT-03-cve",
+      "policy": "strict",
+      "question": "tls13_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "RT-03-fixed",
+      "policy": "lenient",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "RT-03-fixed",
+      "policy": "lenient",
+      "question": "tls12_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "RT-03-fixed",
+      "policy": "lenient",
+      "question": "tls13_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "RT-03-fixed",
+      "policy": "strict",
+      "question": "hybrid_supported",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "RT-03-fixed",
+      "policy": "strict",
+      "question": "pq_pure_supported",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "RT-03-fixed",
+      "policy": "strict",
+      "question": "tls12_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "no",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    },
+    {
+      "scanner": "testssl.sh",
+      "endpoint": "RT-03-fixed",
+      "policy": "strict",
+      "question": "tls13_handshake_succeeds",
+      "changes": {
+        "answer": {
+          "old": "yes",
+          "new": "unknown"
+        },
+        "status": {
+          "old": "correct",
+          "new": "abstained"
+        }
+      }
+    }
+  ]
+}

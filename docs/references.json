@@ -1,0 +1,259 @@
+{
+  "source": "Bibliography of the paper 'A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange'",
+  "accessed_note": "Dates of access are given in the individual entries where relevant.",
+  "references": [
+    {
+      "key": "rfc9846",
+      "reference": "E. Rescorla. The Transport Layer Security (TLS) Protocol Version 1.3. RFC 9846, July 2026 (obsoletes RFC 8446).",
+      "urls": []
+    },
+    {
+      "key": "rfc10024",
+      "reference": "K. Kwiatkowski, P. Kampanakis, B. E. Westerbaan and D. Stebila. Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3. RFC 10024, August 2026.",
+      "urls": []
+    },
+    {
+      "key": "mlkemdraft",
+      "reference": "D. Connolly. ML-KEM Post-Quantum Key Agreement for TLS 1.3. Internet-Draft draft-ietf-tls-mlkem-11, 17 September 2026, work in progress (intended status Informational).",
+      "urls": []
+    },
+    {
+      "key": "fips203",
+      "reference": "NIST. Module-Lattice-Based Key-Encapsulation Mechanism Standard. FIPS 203, August 2024. doi:10.6028/NIST.FIPS.203.",
+      "urls": []
+    },
+    {
+      "key": "g7ceg",
+      "reference": "G7 Cyber Expert Group. G7 Cyber Expert Group Statement on Advancing a Coordinated Roadmap for the Transition to Post-Quantum Cryptography in the Financial Sector. U.S. Department of the Treasury, January 2026. https://home.treasury.gov/system/files/136/G7-CEG-Quantum-Roadmap.pdf.",
+      "urls": [
+        "https://home.treasury.gov/system/files/136/G7-CEG-Quantum-Roadmap.pdf"
+      ]
+    },
+    {
+      "key": "keyshareprediction",
+      "reference": "D. Benjamin. TLS Key Share Prediction. Internet-Draft draft-ietf-tls-key-share-prediction-05, 15 October 2026, work in progress.",
+      "urls": []
+    },
+    {
+      "key": "cloudflareake",
+      "reference": "Cloudflare. Automatic Key Exchange: faster, post-quantum secure origin handshakes for 45 billion daily connections (and counting). Blog, 8 September 2026. https://blog.cloudflare.com/automatic-key-exchange-for-origins/.",
+      "urls": [
+        "https://blog.cloudflare.com/automatic-key-exchange-for-origins/"
+      ]
+    },
+    {
+      "key": "opensslsecadv",
+      "reference": "OpenSSL Project. OpenSSL Security Advisory, 13 March 2026 (CVE-2026-2673). https://openssl-library.org/news/secadv/20260313.txt.",
+      "urls": [
+        "https://openssl-library.org/news/secadv/20260313.txt"
+      ]
+    },
+    {
+      "key": "delgado2026",
+      "reference": "J. L. Delgado. Observability for Post-Quantum TLS Readiness: A Multi-Surface Evidence Framework. arXiv:2605.02978, 2026.",
+      "urls": []
+    },
+    {
+      "key": "han2026",
+      "reference": "Y. Han. Nothing Breaks: No Single Peer Can Soundly Gate Post-Quantum Delivery. arXiv:2609.07849, 2026.",
+      "urls": []
+    },
+    {
+      "key": "dissectls",
+      "reference": "M. Sosnowski, J. Zirngibl, P. Sattler and G. Carle. DissecTLS: A Scalable Active Scanner for TLS Server Configurations, Capabilities, and TLS Fingerprinting. In Passive and Active Measurement (PAM), LNCS, Springer, 2023. doi:10.1007/978-3-031-28486-1_6.",
+      "urls": []
+    },
+    {
+      "key": "ibrahim2026",
+      "reference": "M. Ibrahim, V. Ajith and M. S. Haroon. Detecting Post-Quantum and Hybrid TLS Deployments via Raw TLS Record Inspection. IACR Cryptology ePrint Archive, Paper 2026/834, 2026.",
+      "urls": []
+    },
+    {
+      "key": "cicpqc",
+      "reference": "Canadian Institute for Cybersecurity, University of New Brunswick. CIC-PQC_OAV v1 Dataset: Hybrid Post-Quantum TLS 1.3 Anomaly Detection, 2025. https://www.unb.ca/cic/datasets/pqc-oav-dataset-2025.html. The dataset page recommends citing its associated 2025 paper by M. O. Mills and A. A. Ghorbani.",
+      "urls": [
+        "https://www.unb.ca/cic/datasets/pqc-oav-dataset-2025.html"
+      ]
+    },
+    {
+      "key": "dubey2026",
+      "reference": "V. M. Dubey and G. Varshney. Measurement Study of Post-Quantum Readiness of Internet: 2026. arXiv:2606.16473, 2026.",
+      "urls": []
+    },
+    {
+      "key": "wickramasinghe2026",
+      "reference": "N. Wickramasinghe, F. Li, S. Jha and A. Shaghaghi. Mind the Gap: Policy vs Reality in Post-Quantum TLS Deployment. In Proceedings of the 2026 ACM Internet Measurement Conference (IMC), pp. 256–275, 2026. doi:10.1145/3777912.3839797. Also arXiv:2607.29005.",
+      "urls": []
+    },
+    {
+      "key": "loizou2026",
+      "reference": "K. Loizou and E. Ghadafi. Measuring Post-Quantum TLS Deployment Across UK Internet Sectors. arXiv:2608.02147, 2026.",
+      "urls": []
+    },
+    {
+      "key": "pqscan",
+      "reference": "pqscan. https://github.com/shsingh/pqscan.",
+      "urls": [
+        "https://github.com/shsingh/pqscan"
+      ]
+    },
+    {
+      "key": "pqcscan",
+      "reference": "Anvil Secure. pqcscan, a tool in the pqcutils repository. https://github.com/anvilsecure/pqcutils.",
+      "urls": [
+        "https://github.com/anvilsecure/pqcutils"
+      ]
+    },
+    {
+      "key": "sslyze665",
+      "reference": "SSLyze issue #665, \"The WSL bash exit code is 0, even though an error occurred\" (closed as not planned, 19 October 2024). https://github.com/nabla-c0d3/sslyze/issues/665.",
+      "urls": [
+        "https://github.com/nabla-c0d3/sslyze/issues/665"
+      ]
+    },
+    {
+      "key": "sslyze700",
+      "reference": "SSLyze issue #700, \"Add support to discover X25519MLKEM768\". https://github.com/nabla-c0d3/sslyze/issues/700 (open on 15 November 2026).",
+      "urls": [
+        "https://github.com/nabla-c0d3/sslyze/issues/700"
+      ]
+    },
+    {
+      "key": "sslyze737",
+      "reference": "SSLyze pull request #737, \"[#700] Fix scanning servers that only accept post-quantum groups\". https://github.com/nabla-c0d3/sslyze/pull/737 (open draft on 15 November 2026).",
+      "urls": [
+        "https://github.com/nabla-c0d3/sslyze/pull/737"
+      ]
+    },
+    {
+      "key": "sslyzedev",
+      "reference": "SSLyze, branch dev: commits f9e8276 (\"Integrate nassl 7.0.0\", 3 May 2026) and e151952 (\"[#700] Add plugin to test for Post-Quantum/Hybrid key exchange group support\", 8 May 2026). https://github.com/nabla-c0d3/sslyze/tree/dev (accessed 15 November 2026).",
+      "urls": [
+        "https://github.com/nabla-c0d3/sslyze/tree/dev"
+      ]
+    },
+    {
+      "key": "sslyze700release",
+      "reference": "SSLyze 7.0.0 release notes and announcement, 29 November 2026. https://github.com/nabla-c0d3/sslyze/releases/tag/7.0.0; https://blog.adqt.fr/blog/2026/11/29/sslyze-7-0-0-released/.",
+      "urls": [
+        "https://github.com/nabla-c0d3/sslyze/releases/tag/7.0.0",
+        "https://blog.adqt.fr/blog/2026/11/29/sslyze-7-0-0-released/"
+      ]
+    },
+    {
+      "key": "sslscan",
+      "reference": "sslscan. https://github.com/rbsec/sslscan.",
+      "urls": [
+        "https://github.com/rbsec/sslscan"
+      ]
+    },
+    {
+      "key": "testssl",
+      "reference": "testssl.sh. https://github.com/testssl/testssl.sh.",
+      "urls": [
+        "https://github.com/testssl/testssl.sh"
+      ]
+    },
+    {
+      "key": "sslyze",
+      "reference": "SSLyze. https://github.com/nabla-c0d3/sslyze.",
+      "urls": [
+        "https://github.com/nabla-c0d3/sslyze"
+      ]
+    },
+    {
+      "key": "pqaudit",
+      "reference": "pqaudit (Rust crate). https://crates.io/crates/pqaudit; source https://github.com/YasogaN/pqaudit.",
+      "urls": [
+        "https://crates.io/crates/pqaudit",
+        "https://github.com/YasogaN/pqaudit"
+      ]
+    },
+    {
+      "key": "nmapenum",
+      "reference": "Nmap script ssl-enum-ciphers. https://nmap.org/nsedoc/scripts/ssl-enum-ciphers.html.",
+      "urls": [
+        "https://nmap.org/nsedoc/scripts/ssl-enum-ciphers.html"
+      ]
+    },
+    {
+      "key": "cryptolyzer",
+      "reference": "CryptoLyzer. https://gitlab.com/coroner/cryptolyzer.",
+      "urls": [
+        "https://gitlab.com/coroner/cryptolyzer"
+      ]
+    },
+    {
+      "key": "chung2022",
+      "reference": "J. Chung and N. Vlajic. Survey of Remote TLS Vulnerability Scanning Tools and Snapshot of TLS Use in Banking Sector. In 2022 IEEE Conference on Communications and Network Security (CNS), pp. 1–2, 2022. doi:10.1109/CNS56114.2022.9947230.",
+      "urls": []
+    },
+    {
+      "key": "cho2025",
+      "reference": "S. Cho, Y. Hyoung, H. Kim, M. Sim, A. Chattopadhyay, H. Seo and H. Kim. Toward Crypto Agility: Automated Analysis of Quantum-Vulnerable TLS via Packet Inspection. In Security, Privacy, and Applied Cryptography Engineering (SPACE 2025), LNCS 16406, pp. 114–133, Springer, 2026. doi:10.1007/978-3-032-16342-4_7.",
+      "urls": []
+    },
+    {
+      "key": "balaji2026",
+      "reference": "H. Balaji, A. Varshney, P. Ravi, S. Jain, R. Foe, J. Seet, H. Wang, K.-Y. Lam and A. Chattopadhyay. Operationalising Post-Quantum TLS: Automated Configuration Profiling and Hybrid PQC Deployment in Financial Infrastructure. arXiv:2605.17955, 2026.",
+      "urls": []
+    },
+    {
+      "key": "testssl3222",
+      "reference": "testssl.sh issue #3222, \"[BUG] TLS 1.3 only hosts will see a CCS injection check\", 16 November 2026. https://github.com/testssl/testssl.sh/issues/3222.",
+      "urls": [
+        "https://github.com/testssl/testssl.sh/issues/3222"
+      ]
+    },
+    {
+      "key": "testssl3223",
+      "reference": "testssl.sh pull request #3223, merged 17 November 2026 (fix for issue #3222). https://github.com/testssl/testssl.sh/pull/3223.",
+      "urls": [
+        "https://github.com/testssl/testssl.sh/pull/3223"
+      ]
+    },
+    {
+      "key": "sslscanfix",
+      "reference": "sslscan project. commit 5b59cf3a13708b0d5b4f66d41cbc244d75979570, 14 November 2026. https://github.com/rbsec/sslscan/commit/5b59cf3a13708b0d5b4f66d41cbc244d75979570.",
+      "urls": [
+        "https://github.com/rbsec/sslscan/commit/5b59cf3a13708b0d5b4f66d41cbc244d75979570"
+      ]
+    },
+    {
+      "key": "sslscanrel",
+      "reference": "sslscan project. release 2.2.4 (tag commit ff6763d), 14 November 2026. https://github.com/rbsec/sslscan/releases/tag/2.2.4.",
+      "urls": [
+        "https://github.com/rbsec/sslscan/releases/tag/2.2.4"
+      ]
+    },
+    {
+      "key": "pqaudit030",
+      "reference": "pqaudit release 0.3.0, 20 November 2026. https://github.com/YasogaN/pqaudit/releases/tag/v0.3.0.",
+      "urls": [
+        "https://github.com/YasogaN/pqaudit/releases/tag/v0.3.0"
+      ]
+    },
+    {
+      "key": "pqaudit040",
+      "reference": "pqaudit release 0.4.0, 22 November 2026, and its README. https://github.com/YasogaN/pqaudit/releases/tag/v0.4.0; https://github.com/YasogaN/pqaudit/blob/v0.4.0/README.md.",
+      "urls": [
+        "https://github.com/YasogaN/pqaudit/releases/tag/v0.4.0",
+        "https://github.com/YasogaN/pqaudit/blob/v0.4.0/README.md"
+      ]
+    },
+    {
+      "key": "testssl33changelog",
+      "reference": "testssl.sh, changelog of the 3.3dev branch. https://github.com/testssl/testssl.sh/blob/3.3dev/CHANGELOG.md.",
+      "urls": [
+        "https://github.com/testssl/testssl.sh/blob/3.3dev/CHANGELOG.md"
+      ]
+    },
+    {
+      "key": "dataset",
+      "reference": "G. Feretzakis and A. Papaspyridis. PQC TLS Key-Exchange Regression Dataset. doi:10.5281/zenodo.24372080, 2026.",
+      "urls": [
+        "https://doi.org/10.5281/zenodo.24372080"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+All lab certificates, packet fixtures, session IDs, TLS secrets printed by s_client and synthetic test values in this package are disposable lab test material. They are not production credentials. No lab private signing key is shipped; scripts/gen_certs.sh generates fresh lab-only keys for L3. Historical raw/frozen records are evidence, not current normative claims.

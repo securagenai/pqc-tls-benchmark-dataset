@@ -1,0 +1,182 @@
+[
+  {
+    "endpoint": "KX-01",
+    "command": [
+      "docker",
+      "exec",
+      "ep-kx01",
+      "/opt/nginx/sbin/nginx",
+      "-T",
+      "-c",
+      "/etc/nginx/nginx.conf"
+    ],
+    "stdout_sha256": "fb82fa7a14bb8e3e637a3af6f74c77ab346475727470063488a5c3d5f2fcc902",
+    "read_at": "2026-11-08T17:59:07.558225+00:00",
+    "returncode": 0
+  },
+  {
+    "endpoint": "KX-02",
+    "command": [
+      "docker",
+      "exec",
+      "ep-kx02",
+      "/opt/nginx/sbin/nginx",
+      "-T",
+      "-c",
+      "/etc/nginx/nginx.conf"
+    ],
+    "stdout_sha256": "01a51f0f180ab9cb83178a6a6cf76baab6dff5b7bf161910c28dfb8b42aaa26e",
+    "read_at": "2026-11-08T17:59:07.604690+00:00",
+    "returncode": 0
+  },
+  {
+    "endpoint": "PV-01",
+    "command": [
+      "docker",
+      "exec",
+      "ep-pv01",
+      "/opt/nginx/sbin/nginx",
+      "-T",
+      "-c",
+      "/etc/nginx/nginx.conf"
+    ],
+    "stdout_sha256": "abafbc24e05968d678c781329e16f95fbd7026bab07ad4d740ed12492ecc5d39",
+    "read_at": "2026-11-08T17:59:07.650912+00:00",
+    "returncode": 0
+  },
+  {
+    "endpoint": "RT-01",
+    "command": [
+      "docker",
+      "exec",
+      "ep-rt01",
+      "/opt/nginx/sbin/nginx",
+      "-T",
+      "-c",
+      "/etc/nginx/nginx.conf"
+    ],
+    "stdout_sha256": "5ef1178310b002936b95136d73d2841770a930424bf30353356676e7b9735e52",
+    "read_at": "2026-11-08T17:59:07.698389+00:00",
+    "returncode": 0
+  },
+  {
+    "endpoint": "RT-03-fixed",
+    "command": [
+      "docker",
+      "exec",
+      "ep-rt03-fixed",
+      "/opt/nginx/sbin/nginx",
+      "-T",
+      "-c",
+      "/etc/nginx/nginx.conf"
+    ],
+    "stdout_sha256": "954ea31437a923dcd1a6dea650455aac3626f4107a7d4ce5aaa7aaac7f002065",
+    "read_at": "2026-11-08T17:59:07.742331+00:00",
+    "returncode": 0
+  },
+  {
+    "endpoint": "RT-03-cve",
+    "command": [
+      "docker",
+      "exec",
+      "ep-rt03-cve",
+      "/opt/nginx/sbin/nginx",
+      "-T",
+      "-c",
+      "/etc/nginx/nginx.conf"
+    ],
+    "stdout_sha256": "954ea31437a923dcd1a6dea650455aac3626f4107a7d4ce5aaa7aaac7f002065",
+    "read_at": "2026-11-08T17:59:07.804291+00:00",
+    "returncode": 0
+  },
+  {
+    "endpoint": "KX-03",
+    "command": [
+      "docker",
+      "exec",
+      "ep-kx03",
+      "/opt/nginx/sbin/nginx",
+      "-T",
+      "-c",
+      "/etc/nginx/nginx.conf"
+    ],
+    "stdout_sha256": "44630dfa345e190c0af8307edb1b4448c9214259a4df27dcbc89af1b43176d46",
+    "read_at": "2026-11-08T17:59:07.845933+00:00",
+    "returncode": 0
+  },
+  {
+    "endpoint": "KX-03a",
+    "command": [
+      "docker",
+      "exec",
+      "ep-kx03a",
+      "/opt/nginx/sbin/nginx",
+      "-T",
+      "-c",
+      "/etc/nginx/nginx.conf"
+    ],
+    "stdout_sha256": "ee6be5b272fcfee48bbfa7e9096b6651427fa7b58a7d16ccdbd27b3de3fdbbe3",
+    "read_at": "2026-11-08T17:59:07.887357+00:00",
+    "returncode": 0
+  },
+  {
+    "endpoint": "KX-04",
+    "command": [
+      "docker",
+      "exec",
+      "ep-kx04",
+      "/opt/nginx/sbin/nginx",
+      "-T",
+      "-c",
+      "/etc/nginx/nginx.conf"
+    ],
+    "stdout_sha256": "b805aa01c8a8b6cddaa2e215d586ff22bac903f42b1378b1792fc6c652c7db82",
+    "read_at": "2026-11-08T17:59:07.929324+00:00",
+    "returncode": 0
+  },
+  {
+    "endpoint": "KX-05",
+    "command": [
+      "docker",
+      "exec",
+      "ep-kx05",
+      "/opt/nginx/sbin/nginx",
+      "-T",
+      "-c",
+      "/etc/nginx/nginx.conf"
+    ],
+    "stdout_sha256": "7f2760767ddc1360c663c92fc0af0774f81184832a158f7013c4a509ff47591f",
+    "read_at": "2026-11-08T17:59:07.971185+00:00",
+    "returncode": 0
+  },
+  {
+    "endpoint": "KX-02-t13",
+    "command": [
+      "docker",
+      "exec",
+      "ep-kx02t13",
+      "/opt/nginx/sbin/nginx",
+      "-T",
+      "-c",
+      "/etc/nginx/nginx.conf"
+    ],
+    "stdout_sha256": "2ff3b85fd7a25d133f35f838bcfb195c4230611b2767601fc02028c488bc2910",
+    "read_at": "2026-11-08T17:59:08.017234+00:00",
+    "returncode": 0
+  },
+  {
+    "endpoint": "RT-02",
+    "command": [
+      "docker",
+      "exec",
+      "ep-rt02",
+      "/opt/nginx/sbin/nginx",
+      "-T",
+      "-c",
+      "/etc/nginx/nginx.conf"
+    ],
+    "stdout_sha256": "59d4fc7a072724d5a068401773ee7625e3d90dc55e1d383750d2da64d920dc1a",
+    "read_at": "2026-11-08T17:59:08.059631+00:00",
+    "returncode": 0
+  }
+]

@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "semantic-v1 label",
+  "type": "object",
+  "properties": {
+    "endpoint_id": {
+      "type": "string"
+    },
+    "profile": {
+      "type": "string",
+      "pattern": "^P[0-5]$"
+    },
+    "status": {
+      "enum": [
+        "confirmed",
+        "confirmed_single_client",
+        "expectation_mismatch",
+        "nonconformant_offer",
+        "parser_disagreement",
+        "contradiction",
+        "nondeterministic",
+        "insufficient_evidence",
+        "harness_error"
+      ]
+    },
+    "observed": {
+      "anyOf": [
+        {
+          "$ref": "observation.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "n_handshakes": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "detail": {
+      "type": "array",
+      "items": {
+        "$ref": "diagnostic.schema.json"
+      }
+    }
+  },
+  "required": [
+    "endpoint_id",
+    "profile",
+    "status",
+    "observed",
+    "n_handshakes"
+  ],
+  "additionalProperties": false
+}

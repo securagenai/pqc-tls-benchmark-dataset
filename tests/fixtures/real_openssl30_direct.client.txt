@@ -1,0 +1,271 @@
+CONNECTED(00000003)
+>>> TLS 1.0, RecordHeader [length 0005]
+    16 03 01 01 21
+>>> TLS 1.3, Handshake [length 0121], ClientHello
+    01 00 01 1d 03 03 2f a0 67 ee ee 42 d3 a8 92 b3
+    85 4a d3 da c9 0b 89 9d fd 9a ec 03 e6 f9 48 66
+    a2 2b 25 c6 7e b2 20 12 f4 42 c1 06 6b f5 3f 30
+    80 15 70 55 56 d3 5a 81 ef 00 28 35 a2 f0 5e 49
+    a5 ff d4 01 e3 4a 25 00 3e 13 02 13 03 13 01 c0
+    2c c0 30 00 9f cc a9 cc a8 cc aa c0 2b c0 2f 00
+    9e c0 24 c0 28 00 6b c0 23 c0 27 00 67 c0 0a c0
+    14 00 39 c0 09 c0 13 00 33 00 9d 00 9c 00 3d 00
+    3c 00 35 00 2f 00 ff 01 00 00 96 00 00 00 0f 00
+    0d 00 00 0a 78 2e 6c 61 62 2e 74 65 73 74 00 0b
+    00 04 03 00 01 02 00 0a 00 04 00 02 00 1d 00 23
+    00 00 00 16 00 00 00 17 00 00 00 0d 00 2a 00 28
+    04 03 05 03 06 03 08 07 08 08 08 09 08 0a 08 0b
+    08 04 08 05 08 06 04 01 05 01 06 01 03 03 03 01
+    03 02 04 02 05 02 06 02 00 2b 00 05 04 03 04 03
+    03 00 2d 00 02 01 01 00 33 00 26 00 24 00 1d 00
+    20 0a 76 10 4f b3 8a 36 ca 3a 73 61 ba 05 07 97
+    f7 6e c4 1b 96 d7 4f 0c ed 07 ab 26 82 81 13 cb
+    4b
+<<< TLS 1.2, RecordHeader [length 0005]
+    16 03 03 00 7a
+<<< TLS 1.3, Handshake [length 007a], ServerHello
+    02 00 00 76 03 03 25 d8 e1 04 9a 22 99 6c 1f 6d
+    b7 bd 79 26 42 b6 7a 59 b5 3b 6b 0c e0 a7 53 8a
+    96 51 c2 c6 0f d2 20 12 f4 42 c1 06 6b f5 3f 30
+    80 15 70 55 56 d3 5a 81 ef 00 28 35 a2 f0 5e 49
+    a5 ff d4 01 e3 4a 25 13 02 00 00 2e 00 2b 00 02
+    03 04 00 33 00 24 00 1d 00 20 b2 87 21 2b 8a 1b
+    79 a0 9d b3 7c ee 1e 8b a4 de df 20 2c 84 6e e7
+    88 ff f0 a8 e3 45 99 47 08 45
+<<< TLS 1.2, RecordHeader [length 0005]
+    14 03 03 00 01
+<<< TLS 1.2, RecordHeader [length 0005]
+    17 03 03 00 17
+<<< TLS 1.3, InnerContent [length 0001]
+    16
+<<< TLS 1.3, Handshake [length 0006], EncryptedExtensions
+    08 00 00 02 00 00
+<<< TLS 1.2, RecordHeader [length 0005]
+    17 03 03 01 90
+<<< TLS 1.3, InnerContent [length 0001]
+    16
+<<< TLS 1.3, Handshake [length 017f], Certificate
+    0b 00 01 7b 00 00 01 77 00 01 72 30 82 01 6e 30
+    82 01 13 a0 03 02 01 02 02 14 56 e4 a7 0e a1 1f
+    5b 10 70 f9 dd ee cc e6 70 cf 79 3d 25 5f 30 0a
+    06 08 2a 86 48 ce 3d 04 03 02 30 0c 31 0a 30 08
+    06 03 55 04 03 0c 01 74 30 1e 17 0d 32 36 31 31
+    30 37 31 31 30 30 33 39 5a 17 0d 32 36 31 31 30
+    38 31 31 30 30 33 39 5a 30 0c 31 0a 30 08 06 03
+    55 04 03 0c 01 74 30 59 30 13 06 07 2a 86 48 ce
+    3d 02 01 06 08 2a 86 48 ce 3d 03 01 07 03 42 00
+    04 69 38 48 86 33 05 eb 64 e7 0f bf d8 de c4 d9
+    ad 84 a4 db 07 c8 76 70 62 20 0a 05 ed 50 20 2c
+    e0 24 0b 7e 76 ca 7e 89 fc 33 49 fb 5a fc dc f0
+    01 57 4e 9e 43 08 c9 35 7f f7 b0 39 28 3c 40 14
+    58 a3 53 30 51 30 1d 06 03 55 1d 0e 04 16 04 14
+    40 d5 04 55 e6 20 56 e7 25 2a 03 68 92 ae b4 f7
+    77 79 e1 bc 30 1f 06 03 55 1d 23 04 18 30 16 80
+    14 40 d5 04 55 e6 20 56 e7 25 2a 03 68 92 ae b4
+    f7 77 79 e1 bc 30 0f 06 03 55 1d 13 01 01 ff 04
+    05 30 03 01 01 ff 30 0a 06 08 2a 86 48 ce 3d 04
+    03 02 03 49 00 30 46 02 21 00 99 01 20 c5 0d a8
+    68 96 37 61 33 c5 60 7b c7 eb c6 7c e1 66 69 bb
+    b7 0e 5e cb ff cf c9 99 b5 38 02 21 00 c8 8c 9c
+    d3 fa c9 76 78 44 b3 c2 9d e3 6c e1 e3 65 e3 4d
+    97 e7 cc cd db d9 ff d0 a0 bc 11 3a 80 00 00
+depth=0 CN = t
+verify error:num=18:self-signed certificate
+verify return:1
+depth=0 CN = t
+verify return:1
+<<< TLS 1.2, RecordHeader [length 0005]
+    17 03 03 00 60
+<<< TLS 1.3, InnerContent [length 0001]
+    16
+<<< TLS 1.3, Handshake [length 004f], CertificateVerify
+    0f 00 00 4b 04 03 00 47 30 45 02 20 50 66 88 cd
+    04 9f 4a f6 51 3e dc ec ff b9 75 b3 cc dc 03 f6
+    ce cd 97 91 ad cb c7 2b b7 ad 5a 39 02 21 00 fa
+    b7 d1 de 72 50 a9 b7 98 ea 10 54 3f 8e dd ed 92
+    bb b3 85 2d b6 42 9a b1 e4 f3 7a ae 7c 8c e1
+<<< TLS 1.2, RecordHeader [length 0005]
+    17 03 03 00 45
+<<< TLS 1.3, InnerContent [length 0001]
+    16
+<<< TLS 1.3, Handshake [length 0034], Finished
+    14 00 00 30 f1 06 3f c6 78 88 9c aa 2b 07 61 b8
+    45 37 3c 27 2a f1 8b 2a 79 c5 1f f3 00 3b cb d2
+    b3 c5 47 fe 2d aa 3b 04 c3 46 32 cc 94 d4 b3 33
+    43 9f 42 7d
+>>> TLS 1.2, RecordHeader [length 0005]
+    14 03 03 00 01
+>>> TLS 1.3, ChangeCipherSpec [length 0001]
+    01
+>>> TLS 1.2, RecordHeader [length 0005]
+    17 03 03 00 45
+>>> TLS 1.2, InnerContent [length 0001]
+    16
+>>> TLS 1.3, Handshake [length 0034], Finished
+    14 00 00 30 90 56 fc 98 e9 cc 57 27 80 b2 3b 55
+    9a 38 28 7e c9 1e d1 27 3d 7e 1b 9f 2f 7c 09 79
+    1e 57 f4 49 dd 71 f0 0d 1e 7d f6 96 ec 78 48 11
+    87 86 ab f4
+---
+Certificate chain
+ 0 s:CN = t
+   i:CN = t
+   a:PKEY: id-ecPublicKey, 256 (bit); sigalg: ecdsa-with-SHA256
+   v:NotBefore: Nov  7 11:00:39 2026 GMT; NotAfter: Nov  8 11:00:39 2026 GMT
+---
+Server certificate
+-----BEGIN CERTIFICATE-----
+MIIBbjCCAROgAwIBAgIUVuSnDqEfWxBw+d3uzOZwz3k9JV8wCgYIKoZIzj0EAwIw
+DDEKMAgGA1UEAwwBdDAeFw0yNjExMDcxMTAwMzlaFw0yNjExMDgxMTAwMzlaMAwx
+CjAIBgNVBAMMAXQwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAARpOEiGMwXrZOcP
+v9jexNmthKTbB8h2cGIgCgXtUCAs4CQLfnbKfon8M0n7Wvzc8AFXTp5DCMk1f/ew
+OSg8QBRYo1MwUTAdBgNVHQ4EFgQUQNUEVeYgVuclKgNokq6093d54bwwHwYDVR0j
+BBgwFoAUQNUEVeYgVuclKgNokq6093d54bwwDwYDVR0TAQH/BAUwAwEB/zAKBggq
+hkjOPQQDAgNJADBGAiEAmQEgxQ2oaJY3YTPFYHvH68Z84WZpu7cOXsv/z8mZtTgC
+IQDIjJzT+sl2eESzwp3jbOHjZeNNl+fMzdvZ/9CgvBE6gA==
+-----END CERTIFICATE-----
+subject=CN = t
+issuer=CN = t
+---
+No client certificate CA names sent
+Peer signing digest: SHA256
+Peer signature type: ECDSA
+Server Temp Key: X25519, 253 bits
+---
+SSL handshake has read 741 bytes and written 374 bytes
+Verification error: self-signed certificate
+---
+New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384
+Server public key is 256 bit
+Secure Renegotiation IS NOT supported
+Compression: NONE
+Expansion: NONE
+No ALPN negotiated
+Early data was not sent
+Verify return code: 18 (self-signed certificate)
+---
+>>> TLS 1.2, RecordHeader [length 0005]
+    17 03 03 00 12
+>>> TLS 1.2, InnerContent [length 0001]
+    17
+<<< TLS 1.2, RecordHeader [length 0005]
+    17 03 03 00 fa
+<<< TLS 1.3, InnerContent [length 0001]
+    16
+<<< TLS 1.3, Handshake [length 00e9], NewSessionTicket
+    04 00 00 e5 00 00 1c 20 6f 87 c4 16 08 00 00 00
+    00 00 00 00 00 00 d0 a7 f6 5e e5 f3 1a a3 f7 4f
+    64 8a db 8b f2 e5 19 28 df 96 ae 4f 3f 89 53 d0
+    c9 15 b6 0c 6f 60 01 03 aa 72 06 30 b5 fa 0f 0a
+    98 86 6a b1 51 56 a6 86 a6 fd 54 7b 2f 99 f6 e1
+    15 f7 69 28 78 4e ea cc 91 41 d6 ea 0b 87 ce 9f
+    2d fa 67 66 14 bd 96 0c 9e 00 65 ca 85 50 ec aa
+    d9 1e 9c 98 26 32 9b a1 45 16 bf a1 b0 d3 07 32
+    8a a7 8c b4 b1 70 f3 7d ee 24 c1 b6 47 bf 7c 16
+    29 69 f9 58 07 6e 5d 3c c5 a0 40 c5 84 43 0e c1
+    c8 cf 62 80 40 cd f1 bf 70 65 ce 3a 4d 92 47 35
+    1a 78 25 5f 42 ac 52 6f 9c 27 38 21 ff a4 af 92
+    68 44 e2 da c6 82 87 da c0 74 37 ee cb e8 5a 4e
+    4b cc 70 4e ab fe 48 fd bd dd cf 8c bf 36 f2 f3
+    ce a0 62 85 ec 64 7f 00 00
+---
+Post-Handshake New Session Ticket arrived:
+SSL-Session:
+    Protocol  : TLSv1.3
+    Cipher    : TLS_AES_256_GCM_SHA384
+    Session-ID: 6EA4B7A7CBA999137BF8183295506032B189BBEAC7237B32D1E80E97DF4123F9
+    Session-ID-ctx: 
+    Resumption PSK: B6510A8A033DE04418D4DEE31AC0187CEA66F18E433C5513CC9EAA6EBC76F6A1A9B61238131906A23DAD62A3D7BF9F2F
+    PSK identity: None
+    PSK identity hint: None
+    SRP username: None
+    TLS session ticket lifetime hint: 7200 (seconds)
+    TLS session ticket:
+    0000 - a7 f6 5e e5 f3 1a a3 f7-4f 64 8a db 8b f2 e5 19   ..^.....Od......
+    0010 - 28 df 96 ae 4f 3f 89 53-d0 c9 15 b6 0c 6f 60 01   (...O?.S.....o`.
+    0020 - 03 aa 72 06 30 b5 fa 0f-0a 98 86 6a b1 51 56 a6   ..r.0......j.QV.
+    0030 - 86 a6 fd 54 7b 2f 99 f6-e1 15 f7 69 28 78 4e ea   ...T{/.....i(xN.
+    0040 - cc 91 41 d6 ea 0b 87 ce-9f 2d fa 67 66 14 bd 96   ..A......-.gf...
+    0050 - 0c 9e 00 65 ca 85 50 ec-aa d9 1e 9c 98 26 32 9b   ...e..P......&2.
+    0060 - a1 45 16 bf a1 b0 d3 07-32 8a a7 8c b4 b1 70 f3   .E......2.....p.
+    0070 - 7d ee 24 c1 b6 47 bf 7c-16 29 69 f9 58 07 6e 5d   }.$..G.|.)i.X.n]
+    0080 - 3c c5 a0 40 c5 84 43 0e-c1 c8 cf 62 80 40 cd f1   <..@..C....b.@..
+    0090 - bf 70 65 ce 3a 4d 92 47-35 1a 78 25 5f 42 ac 52   .pe.:M.G5.x%_B.R
+    00a0 - 6f 9c 27 38 21 ff a4 af-92 68 44 e2 da c6 82 87   o.'8!....hD.....
+    00b0 - da c0 74 37 ee cb e8 5a-4e 4b cc 70 4e ab fe 48   ..t7...ZNK.pN..H
+    00c0 - fd bd dd cf 8c bf 36 f2-f3 ce a0 62 85 ec 64 7f   ......6....b..d.
+
+    Start Time: 1794049240
+    Timeout   : 7200 (sec)
+    Verify return code: 18 (self-signed certificate)
+    Extended master secret: no
+    Max Early Data: 0
+---
+read R BLOCK
+<<< TLS 1.2, RecordHeader [length 0005]
+    17 03 03 00 fa
+<<< TLS 1.3, InnerContent [length 0001]
+    16
+<<< TLS 1.3, Handshake [length 00e9], NewSessionTicket
+    04 00 00 e5 00 00 1c 20 5b d1 aa 87 08 00 00 00
+    00 00 00 00 01 00 d0 a7 f6 5e e5 f3 1a a3 f7 4f
+    64 8a db 8b f2 e5 19 41 aa 59 27 ca 67 3e dd 89
+    e3 86 98 f9 b0 ec 91 e1 41 ef ce 38 ec 34 d1 e9
+    fa 90 27 8b c0 88 3a ab 4c c6 8b bb 60 09 6c 12
+    61 63 82 81 29 76 8b 67 fb 36 09 03 1c 6d 6d 46
+    53 78 ac 6f ea 79 bc 31 24 5a e8 e7 3e 09 51 42
+    2b 6b d0 68 be 90 50 e1 7b de 2a ce 84 b8 1e d7
+    40 ea 6c c7 c0 02 97 50 e5 7b 7d 7c d4 0b df 53
+    7f aa 38 1d 88 9f c5 28 61 7b 8d 03 70 a4 6b ea
+    e8 98 f9 31 65 5f 23 9e 6a 15 a5 e0 83 28 f9 a7
+    f6 6a ef 19 53 d3 68 b2 a4 de e1 17 d8 4b 7c 17
+    c4 49 55 6c bd df 24 73 84 fe f9 2c 5b 18 81 4b
+    91 ea 2c 06 11 82 84 dc 70 ae 31 05 65 a6 a8 a5
+    31 91 38 d2 81 cf e5 00 00
+---
+Post-Handshake New Session Ticket arrived:
+SSL-Session:
+    Protocol  : TLSv1.3
+    Cipher    : TLS_AES_256_GCM_SHA384
+    Session-ID: AF43849105AEFCA6FB9974DC81B8E94FC4C6465466C90944A4B8D8B10BFC9930
+    Session-ID-ctx: 
+    Resumption PSK: B292FDD0ABE6A3A3B65544ED70C9627BF35EC31E13C4BB9D79E814899564BD7B15270FEC2EC8AB5DC0FF31C095CAE028
+    PSK identity: None
+    PSK identity hint: None
+    SRP username: None
+    TLS session ticket lifetime hint: 7200 (seconds)
+    TLS session ticket:
+    0000 - a7 f6 5e e5 f3 1a a3 f7-4f 64 8a db 8b f2 e5 19   ..^.....Od......
+    0010 - 41 aa 59 27 ca 67 3e dd-89 e3 86 98 f9 b0 ec 91   A.Y'.g>.........
+    0020 - e1 41 ef ce 38 ec 34 d1-e9 fa 90 27 8b c0 88 3a   .A..8.4....'...:
+    0030 - ab 4c c6 8b bb 60 09 6c-12 61 63 82 81 29 76 8b   .L...`.l.ac..)v.
+    0040 - 67 fb 36 09 03 1c 6d 6d-46 53 78 ac 6f ea 79 bc   g.6...mmFSx.o.y.
+    0050 - 31 24 5a e8 e7 3e 09 51-42 2b 6b d0 68 be 90 50   1$Z..>.QB+k.h..P
+    0060 - e1 7b de 2a ce 84 b8 1e-d7 40 ea 6c c7 c0 02 97   .{.*.....@.l....
+    0070 - 50 e5 7b 7d 7c d4 0b df-53 7f aa 38 1d 88 9f c5   P.{}|...S..8....
+    0080 - 28 61 7b 8d 03 70 a4 6b-ea e8 98 f9 31 65 5f 23   (a{..p.k....1e_#
+    0090 - 9e 6a 15 a5 e0 83 28 f9-a7 f6 6a ef 19 53 d3 68   .j....(...j..S.h
+    00a0 - b2 a4 de e1 17 d8 4b 7c-17 c4 49 55 6c bd df 24   ......K|..IUl..$
+    00b0 - 73 84 fe f9 2c 5b 18 81-4b 91 ea 2c 06 11 82 84   s...,[..K..,....
+    00c0 - dc 70 ae 31 05 65 a6 a8-a5 31 91 38 d2 81 cf e5   .p.1.e...1.8....
+
+    Start Time: 1794049240
+    Timeout   : 7200 (sec)
+    Verify return code: 18 (self-signed certificate)
+    Extended master secret: no
+    Max Early Data: 0
+---
+read R BLOCK
+<<< TLS 1.2, RecordHeader [length 0005]
+    17 03 03 00 13
+<<< TLS 1.3, InnerContent [length 0001]
+    15
+<<< TLS 1.3, Alert [length 0002], warning close_notify
+    01 00
+closed
+>>> TLS 1.2, RecordHeader [length 0005]
+    17 03 03 00 13
+>>> TLS 1.2, InnerContent [length 0001]
+    15
+>>> TLS 1.3, Alert [length 0002], warning close_notify
+    01 00

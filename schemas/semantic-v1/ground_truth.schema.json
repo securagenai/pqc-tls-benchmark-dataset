@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "semantic-v1 ground_truth",
+  "type": "object",
+  "properties": {
+    "endpoints": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "truth_questions.schema.json"
+      }
+    }
+  },
+  "required": [
+    "endpoints"
+  ],
+  "additionalProperties": true
+}

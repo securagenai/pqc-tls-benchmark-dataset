@@ -1,0 +1,128 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "semantic-v1 diagnostic",
+  "anyOf": [
+    {
+      "type": "string"
+    },
+    {
+      "anyOf": [
+        {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "prefixItems": [
+            {
+              "enum": [
+                "failed"
+              ]
+            },
+            {
+              "type": "null"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "items": false
+        },
+        {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "prefixItems": [
+            {
+              "enum": [
+                "ok"
+              ]
+            },
+            {
+              "enum": [
+                "TLSv1.2"
+              ]
+            },
+            {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 65535
+            },
+            {
+              "enum": [
+                false
+              ]
+            }
+          ],
+          "items": false
+        },
+        {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "prefixItems": [
+            {
+              "enum": [
+                "ok"
+              ]
+            },
+            {
+              "enum": [
+                "TLSv1.3"
+              ]
+            },
+            {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 65535
+            },
+            {
+              "type": "boolean"
+            }
+          ],
+          "items": false
+        }
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "tshark_coverage": {
+          "type": "object",
+          "properties": {
+            "with": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "without": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "with",
+            "without"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "tshark_coverage"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "array",
+      "items": {
+        "$ref": "diagnostic.schema.json"
+      }
+    }
+  ]
+}

@@ -1,0 +1,527 @@
+{
+  "schema_version": 1,
+  "commits": {
+    "52373a26daadc63a688fb7c3eeb041b537d87c91": {
+      "tools/parse_scanner.py": {
+        "sha256": "08c903ad71d62d4ab7f118c4b9d446870fa9789266ea93fd350a73ae6c432101",
+        "original_commit": "52373a26daadc63a688fb7c3eeb041b537d87c91"
+      },
+      "tools/scanner_adapters/__init__.py": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "original_commit": "52373a26daadc63a688fb7c3eeb041b537d87c91"
+      },
+      "tools/scanner_adapters/common.py": {
+        "sha256": "e5e5cd7fed449fba7af0f8cbceaf5d76f6d7894fa603ec3d18ef4a1548a1f56c",
+        "original_commit": "52373a26daadc63a688fb7c3eeb041b537d87c91"
+      },
+      "tools/scanner_adapters/pqaudit.py": {
+        "sha256": "85335e4521fc00fc9d373278ad0f1b52f20a41105ef6689b53a0fcbc7e29e867",
+        "original_commit": "52373a26daadc63a688fb7c3eeb041b537d87c91"
+      },
+      "tools/scanner_adapters/sslscan.py": {
+        "sha256": "3e93e3de3c4a30885902a946e56501cd9ff7d41a19fcd347ed281e48fa4ad3e1",
+        "original_commit": "52373a26daadc63a688fb7c3eeb041b537d87c91"
+      },
+      "tools/scanner_adapters/sslyze.py": {
+        "sha256": "a0573dc186f799deb8cc729163411951e89b120946d93e2215a722a4f250eb43",
+        "original_commit": "52373a26daadc63a688fb7c3eeb041b537d87c91"
+      },
+      "tools/scanner_adapters/testssl.py": {
+        "sha256": "b9f2154e8c290ee67e58a9afbe167aac4f97532c260d524824d06d0c6d19fa94",
+        "original_commit": "52373a26daadc63a688fb7c3eeb041b537d87c91"
+      }
+    },
+    "31eff924d93158ffa231cf6e93640c9a88a173c9": {
+      "eval/ground_truth_s2.json": {
+        "sha256": "683316218aeb8fcc590dbb26d1e82b47c1bec3e92be484e86d9d915ad5094fdd",
+        "original_commit": "31eff924d93158ffa231cf6e93640c9a88a173c9"
+      },
+      "tools/parse_scanner.py": {
+        "sha256": "08c903ad71d62d4ab7f118c4b9d446870fa9789266ea93fd350a73ae6c432101",
+        "original_commit": "31eff924d93158ffa231cf6e93640c9a88a173c9"
+      },
+      "tools/parse_scanner_v3.py": {
+        "sha256": "50db17c838f43a95acce1947675e1eb64c45db45d75a650d00966b6337afc0ae",
+        "original_commit": "31eff924d93158ffa231cf6e93640c9a88a173c9"
+      },
+      "tools/run_calibration.py": {
+        "sha256": "30c28178b87bc467ee0e3291da1bfddea233dc9cf71c148663551801530fac0d",
+        "original_commit": "31eff924d93158ffa231cf6e93640c9a88a173c9"
+      },
+      "tools/run_scanners.py": {
+        "sha256": "17a22610723ef0181ce11a48eafa73265ac71adcf301d76963513afee25ffcd0",
+        "original_commit": "31eff924d93158ffa231cf6e93640c9a88a173c9"
+      },
+      "tools/scanner_adapters/__init__.py": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "original_commit": "31eff924d93158ffa231cf6e93640c9a88a173c9"
+      },
+      "tools/scanner_adapters/common.py": {
+        "sha256": "e5e5cd7fed449fba7af0f8cbceaf5d76f6d7894fa603ec3d18ef4a1548a1f56c",
+        "original_commit": "31eff924d93158ffa231cf6e93640c9a88a173c9"
+      },
+      "tools/scanner_adapters/pqaudit.py": {
+        "sha256": "85335e4521fc00fc9d373278ad0f1b52f20a41105ef6689b53a0fcbc7e29e867",
+        "original_commit": "31eff924d93158ffa231cf6e93640c9a88a173c9"
+      },
+      "tools/scanner_adapters/sslscan.py": {
+        "sha256": "3e93e3de3c4a30885902a946e56501cd9ff7d41a19fcd347ed281e48fa4ad3e1",
+        "original_commit": "31eff924d93158ffa231cf6e93640c9a88a173c9"
+      },
+      "tools/scanner_adapters/sslyze.py": {
+        "sha256": "a0573dc186f799deb8cc729163411951e89b120946d93e2215a722a4f250eb43",
+        "original_commit": "31eff924d93158ffa231cf6e93640c9a88a173c9"
+      },
+      "tools/scanner_adapters/testssl.py": {
+        "sha256": "b9f2154e8c290ee67e58a9afbe167aac4f97532c260d524824d06d0c6d19fa94",
+        "original_commit": "31eff924d93158ffa231cf6e93640c9a88a173c9"
+      },
+      "tools/scanner_connections.py": {
+        "sha256": "686122fdccc7ca355b6c7b757fce8ffb185e0eb7f0e7cf27254b7636caba054a",
+        "original_commit": "31eff924d93158ffa231cf6e93640c9a88a173c9"
+      },
+      "tools/score_scanners.py": {
+        "sha256": "4e92beed495c47d9b6a5e81385914f241b8e01cdea2b3c5cedea33397cbf3d96",
+        "original_commit": "31eff924d93158ffa231cf6e93640c9a88a173c9"
+      },
+      "tools/score_scanners_s2.py": {
+        "sha256": "e8650e56a0e254fbdfea6d35a4108fbadf4fa5c5918241939961d1dfb6b15706",
+        "original_commit": "31eff924d93158ffa231cf6e93640c9a88a173c9"
+      },
+      "tools/tlsparse.py": {
+        "sha256": "126fee4952114c776f32e755aeaebdd0c5da385aa4c1d42ea6809ea2b6afb29b",
+        "original_commit": "31eff924d93158ffa231cf6e93640c9a88a173c9"
+      }
+    },
+    "ff41af62d6befb799af7c7eda1dee2c1ea546701": {
+      "docs/preregistration_S2.md": {
+        "sha256": "a8dc3ae1e702d584cede63cca3b5a3fe95fd8e245c1bc83d069620413be53f24",
+        "original_commit": "ff41af62d6befb799af7c7eda1dee2c1ea546701"
+      }
+    },
+    "42c6a4d9494b3541bb0cf63e0352ae3cd8015ec5": {
+      "tools/parse_scanner.py": {
+        "sha256": "08c903ad71d62d4ab7f118c4b9d446870fa9789266ea93fd350a73ae6c432101",
+        "original_commit": "42c6a4d9494b3541bb0cf63e0352ae3cd8015ec5"
+      },
+      "tools/parse_scanner_v3.py": {
+        "sha256": "50db17c838f43a95acce1947675e1eb64c45db45d75a650d00966b6337afc0ae",
+        "original_commit": "42c6a4d9494b3541bb0cf63e0352ae3cd8015ec5"
+      },
+      "tools/parse_scanner_v32.py": {
+        "sha256": "a57eb063425658a1f39e88611eb3235e47d5006874780f6d18d311e559ed4153",
+        "original_commit": "42c6a4d9494b3541bb0cf63e0352ae3cd8015ec5"
+      },
+      "tools/run_calibration.py": {
+        "sha256": "30c28178b87bc467ee0e3291da1bfddea233dc9cf71c148663551801530fac0d",
+        "original_commit": "42c6a4d9494b3541bb0cf63e0352ae3cd8015ec5"
+      },
+      "tools/run_scanners.py": {
+        "sha256": "17a22610723ef0181ce11a48eafa73265ac71adcf301d76963513afee25ffcd0",
+        "original_commit": "42c6a4d9494b3541bb0cf63e0352ae3cd8015ec5"
+      },
+      "tools/scanner_adapters/__init__.py": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "original_commit": "42c6a4d9494b3541bb0cf63e0352ae3cd8015ec5"
+      },
+      "tools/scanner_adapters/common.py": {
+        "sha256": "e5e5cd7fed449fba7af0f8cbceaf5d76f6d7894fa603ec3d18ef4a1548a1f56c",
+        "original_commit": "42c6a4d9494b3541bb0cf63e0352ae3cd8015ec5"
+      },
+      "tools/scanner_adapters/pqaudit.py": {
+        "sha256": "85335e4521fc00fc9d373278ad0f1b52f20a41105ef6689b53a0fcbc7e29e867",
+        "original_commit": "42c6a4d9494b3541bb0cf63e0352ae3cd8015ec5"
+      },
+      "tools/scanner_adapters/sslscan.py": {
+        "sha256": "3e93e3de3c4a30885902a946e56501cd9ff7d41a19fcd347ed281e48fa4ad3e1",
+        "original_commit": "42c6a4d9494b3541bb0cf63e0352ae3cd8015ec5"
+      },
+      "tools/scanner_adapters/sslyze.py": {
+        "sha256": "a0573dc186f799deb8cc729163411951e89b120946d93e2215a722a4f250eb43",
+        "original_commit": "42c6a4d9494b3541bb0cf63e0352ae3cd8015ec5"
+      },
+      "tools/scanner_adapters/testssl.py": {
+        "sha256": "b9f2154e8c290ee67e58a9afbe167aac4f97532c260d524824d06d0c6d19fa94",
+        "original_commit": "42c6a4d9494b3541bb0cf63e0352ae3cd8015ec5"
+      },
+      "tools/scanner_connections.py": {
+        "sha256": "686122fdccc7ca355b6c7b757fce8ffb185e0eb7f0e7cf27254b7636caba054a",
+        "original_commit": "42c6a4d9494b3541bb0cf63e0352ae3cd8015ec5"
+      },
+      "tools/score_scanners.py": {
+        "sha256": "4e92beed495c47d9b6a5e81385914f241b8e01cdea2b3c5cedea33397cbf3d96",
+        "original_commit": "42c6a4d9494b3541bb0cf63e0352ae3cd8015ec5"
+      },
+      "tools/score_scanners_s2.py": {
+        "sha256": "e8650e56a0e254fbdfea6d35a4108fbadf4fa5c5918241939961d1dfb6b15706",
+        "original_commit": "42c6a4d9494b3541bb0cf63e0352ae3cd8015ec5"
+      },
+      "tools/tlsparse.py": {
+        "sha256": "126fee4952114c776f32e755aeaebdd0c5da385aa4c1d42ea6809ea2b6afb29b",
+        "original_commit": "42c6a4d9494b3541bb0cf63e0352ae3cd8015ec5"
+      }
+    },
+    "e1f8479561fa50f52020e020df7afa638bbe3de8": {
+      "docs/preregistration_S1.md": {
+        "sha256": "8a2eac607207e2108659f83f98669f47748c124a0f1c2ef56ff5b7546999f63c",
+        "original_commit": "e1f8479561fa50f52020e020df7afa638bbe3de8"
+      },
+      "eval/ground_truth_batch1.json": {
+        "sha256": "3b853a7ca955b3a982562672c318b0fa2dcd9e460eb1577494d80ae243c218c7",
+        "original_commit": "e1f8479561fa50f52020e020df7afa638bbe3de8"
+      },
+      "manifests/endpoints.json": {
+        "sha256": "d5e79f30af980eb04d8c71a35774bf86f87001ecca92d3892db2654331176f9b",
+        "original_commit": "e1f8479561fa50f52020e020df7afa638bbe3de8"
+      },
+      "profiles/profiles.json": {
+        "sha256": "215900d3ab263658d6e55edff685c1b7f1fc6f40614f05bc3293040ee6431e1f",
+        "original_commit": "e1f8479561fa50f52020e020df7afa638bbe3de8"
+      },
+      "registry/groups.json": {
+        "sha256": "c2b98224a50fa92a797ecea03164c3a009a9dfe026cef2ca786771d1e7971df2",
+        "original_commit": "e1f8479561fa50f52020e020df7afa638bbe3de8"
+      },
+      "tools/client_obs.py": {
+        "sha256": "0e5542cd60eb8237678c3161c1adc6375ffb9cd338b72399c93e968907ad9b34",
+        "original_commit": "e1f8479561fa50f52020e020df7afa638bbe3de8"
+      },
+      "tools/derive_endpoint_labels.py": {
+        "sha256": "127c9afe4bbcbab233ca850a7e2d36f8e88426dcd13520ce5ff2722ed50bdbc7",
+        "original_commit": "e1f8479561fa50f52020e020df7afa638bbe3de8"
+      },
+      "tools/identify.py": {
+        "sha256": "42ea056cf7626329a7f79e230f4cca4912609104389409581298fd4015a06ac2",
+        "original_commit": "e1f8479561fa50f52020e020df7afa638bbe3de8"
+      },
+      "tools/parse_scanner.py": {
+        "sha256": "08c903ad71d62d4ab7f118c4b9d446870fa9789266ea93fd350a73ae6c432101",
+        "original_commit": "e1f8479561fa50f52020e020df7afa638bbe3de8"
+      },
+      "tools/run_calibration.py": {
+        "sha256": "30c28178b87bc467ee0e3291da1bfddea233dc9cf71c148663551801530fac0d",
+        "original_commit": "e1f8479561fa50f52020e020df7afa638bbe3de8"
+      },
+      "tools/run_matrix.py": {
+        "sha256": "9d236a9b718b544d0bd8a2321f8d4f63ca9c3b27d7fbc3a7fe8cf311fd9e7302",
+        "original_commit": "e1f8479561fa50f52020e020df7afa638bbe3de8"
+      },
+      "tools/run_scanners.py": {
+        "sha256": "17a22610723ef0181ce11a48eafa73265ac71adcf301d76963513afee25ffcd0",
+        "original_commit": "e1f8479561fa50f52020e020df7afa638bbe3de8"
+      },
+      "tools/scanner_adapters/__init__.py": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "original_commit": "e1f8479561fa50f52020e020df7afa638bbe3de8"
+      },
+      "tools/scanner_adapters/common.py": {
+        "sha256": "e5e5cd7fed449fba7af0f8cbceaf5d76f6d7894fa603ec3d18ef4a1548a1f56c",
+        "original_commit": "e1f8479561fa50f52020e020df7afa638bbe3de8"
+      },
+      "tools/scanner_adapters/pqaudit.py": {
+        "sha256": "85335e4521fc00fc9d373278ad0f1b52f20a41105ef6689b53a0fcbc7e29e867",
+        "original_commit": "e1f8479561fa50f52020e020df7afa638bbe3de8"
+      },
+      "tools/scanner_adapters/sslscan.py": {
+        "sha256": "3e93e3de3c4a30885902a946e56501cd9ff7d41a19fcd347ed281e48fa4ad3e1",
+        "original_commit": "e1f8479561fa50f52020e020df7afa638bbe3de8"
+      },
+      "tools/scanner_adapters/sslyze.py": {
+        "sha256": "a0573dc186f799deb8cc729163411951e89b120946d93e2215a722a4f250eb43",
+        "original_commit": "e1f8479561fa50f52020e020df7afa638bbe3de8"
+      },
+      "tools/scanner_adapters/testssl.py": {
+        "sha256": "b9f2154e8c290ee67e58a9afbe167aac4f97532c260d524824d06d0c6d19fa94",
+        "original_commit": "e1f8479561fa50f52020e020df7afa638bbe3de8"
+      },
+      "tools/score_scanners.py": {
+        "sha256": "4e92beed495c47d9b6a5e81385914f241b8e01cdea2b3c5cedea33397cbf3d96",
+        "original_commit": "e1f8479561fa50f52020e020df7afa638bbe3de8"
+      },
+      "tools/tlsparse.py": {
+        "sha256": "126fee4952114c776f32e755aeaebdd0c5da385aa4c1d42ea6809ea2b6afb29b",
+        "original_commit": "e1f8479561fa50f52020e020df7afa638bbe3de8"
+      },
+      "tools/tshark_adapter.py": {
+        "sha256": "3906748c9f224841d21b3fa66c362235d3c4a4b229b07611ff77197925935c3e",
+        "original_commit": "e1f8479561fa50f52020e020df7afa638bbe3de8"
+      },
+      "tools/verify.py": {
+        "sha256": "1ff7a45e40bfbd6be4785d105a8030c0c16c56f6838ceabff815341c54017d54",
+        "original_commit": "e1f8479561fa50f52020e020df7afa638bbe3de8"
+      }
+    },
+    "2bc735aae957e2872954c16adbc17192972d2578": {
+      "docs/preregistration_S1.md": {
+        "sha256": "8a2eac607207e2108659f83f98669f47748c124a0f1c2ef56ff5b7546999f63c",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "docs/preregistration_S2.md": {
+        "sha256": "d44df05612605031fadeaf4d3041353920cdba21e5bb2cc86af0e3df9aa435c4",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "eval/ground_truth_batch1.json": {
+        "sha256": "3b853a7ca955b3a982562672c318b0fa2dcd9e460eb1577494d80ae243c218c7",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "eval/ground_truth_s2.json": {
+        "sha256": "683316218aeb8fcc590dbb26d1e82b47c1bec3e92be484e86d9d915ad5094fdd",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "eval/s2_adapter_v32_SHA256SUMS": {
+        "sha256": "af95c061918f67b09ede417d0cbfa6e8e77fb4d21a219cc9b47220e09db574ad",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "eval/s2_frozen_inputs.json": {
+        "sha256": "699189faaaa9d00de3dc2d3abf478b36014984f56dfd4e0c86c53c6d576aa7de",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "eval/s2_frozen_inputs_v32.json": {
+        "sha256": "70cb21987fe6bb5f66ae75e49c2aabb2532e34687b616b5b1106b20f74e69bfc",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "manifests/endpoints.json": {
+        "sha256": "992d606090f86de61ceea91fced4a909eb2279cac6baba5489ef0d13315ff80e",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "manifests/endpoints_batch2.json": {
+        "sha256": "0fdeff5057962956269ca2f8addcd4d7ee1a7bf62e88ed6c1e4f93c38b36bece",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "profiles/profiles.json": {
+        "sha256": "215900d3ab263658d6e55edff685c1b7f1fc6f40614f05bc3293040ee6431e1f",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "profiles/profiles_batch2.json": {
+        "sha256": "8d616c215b3a3827ce2e2c1cba719217d50cb08b6cfb8b02a36420f69d415a72",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "registry/groups.json": {
+        "sha256": "c2b98224a50fa92a797ecea03164c3a009a9dfe026cef2ca786771d1e7971df2",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "tools/client_obs.py": {
+        "sha256": "73eda485d25eea7e2b9e62239aae1bbbc953e95d3f2faec03a50a2e4622be650",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "tools/compare_adapters_v32.py": {
+        "sha256": "c5baed67c6c37946f878a79ff446ceecfcc891f8160a35f296f9a18f4af812b9",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "tools/derive_endpoint_labels.py": {
+        "sha256": "943185dd58e94525df9b208fd57d7648e866003250c0056f0006caef0d11a022",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "tools/design_batch2.py": {
+        "sha256": "03629bf8f52d1cfc057fe0d7e5511b6c34966734977c3ca83fc1a4951f0ca8be",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "tools/evaluate_s2.py": {
+        "sha256": "997bc1efcd2e023f8f8b11d7522f9e131db4c54c324ecfa425aa4b906e8baabc",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "tools/evaluate_s2_versions.py": {
+        "sha256": "fb892de871e837b4597741413674441cf655e12358cf31e14a680c876b1377a8",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "tools/identify.py": {
+        "sha256": "e1058021d22ac3a104c7f251e75d70198f5b3f86ba2a4e0e18e39c2614c92933",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "tools/parse_scanner.py": {
+        "sha256": "08c903ad71d62d4ab7f118c4b9d446870fa9789266ea93fd350a73ae6c432101",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "tools/parse_scanner_v3.py": {
+        "sha256": "50db17c838f43a95acce1947675e1eb64c45db45d75a650d00966b6337afc0ae",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "tools/parse_scanner_v32.py": {
+        "sha256": "a57eb063425658a1f39e88611eb3235e47d5006874780f6d18d311e559ed4153",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "tools/rederive_s2_attribution.py": {
+        "sha256": "e6c690b4c98e3705a7f85ac2188045ef4ca80b83c07f05f1d9bf512524127683",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "tools/renormalize_clients.py": {
+        "sha256": "e1b908aed7981d5833a871fe45ed455925aadc4b8e585d9b28baad96b912a51a",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "tools/report_s2.py": {
+        "sha256": "1e45f52a5a3a1c87792a48046a77eeb256a2d0eaee1d18fdbb63b9152ec5ca51",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "tools/run_calibration.py": {
+        "sha256": "30c28178b87bc467ee0e3291da1bfddea233dc9cf71c148663551801530fac0d",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "tools/run_calibration_capture.py": {
+        "sha256": "df9bae0bfbea624e5a15d2828aa3ec2d4630267b1969f89f85757ac3f7fbbdd8",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "tools/run_calibration_s2.py": {
+        "sha256": "56bfa07473851e88be2d7de14454d1dcbb3d850d69cfe8f0e0487ff4987b97a2",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "tools/run_matrix.py": {
+        "sha256": "da12d3d062579d8fc4a6c35a013020f61cabb96e9e0a3b23466244ed25bce654",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "tools/run_scanners.py": {
+        "sha256": "17a22610723ef0181ce11a48eafa73265ac71adcf301d76963513afee25ffcd0",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "tools/run_scanners_s2.py": {
+        "sha256": "2ec35488774d2877145776fab3715ba210416c7a41ecc001c88bb2ed59591214",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "tools/scanner_adapters/__init__.py": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "tools/scanner_adapters/common.py": {
+        "sha256": "e5e5cd7fed449fba7af0f8cbceaf5d76f6d7894fa603ec3d18ef4a1548a1f56c",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "tools/scanner_adapters/pqaudit.py": {
+        "sha256": "85335e4521fc00fc9d373278ad0f1b52f20a41105ef6689b53a0fcbc7e29e867",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "tools/scanner_adapters/sslscan.py": {
+        "sha256": "3e93e3de3c4a30885902a946e56501cd9ff7d41a19fcd347ed281e48fa4ad3e1",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "tools/scanner_adapters/sslyze.py": {
+        "sha256": "a0573dc186f799deb8cc729163411951e89b120946d93e2215a722a4f250eb43",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "tools/scanner_adapters/testssl.py": {
+        "sha256": "b9f2154e8c290ee67e58a9afbe167aac4f97532c260d524824d06d0c6d19fa94",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "tools/scanner_connections.py": {
+        "sha256": "686122fdccc7ca355b6c7b757fce8ffb185e0eb7f0e7cf27254b7636caba054a",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "tools/score_scanners.py": {
+        "sha256": "290381ccd14fdd4df54fafef5e34686b7a902949be5e1a5956f33879d95ca3c4",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "tools/score_scanners_s2.py": {
+        "sha256": "e8650e56a0e254fbdfea6d35a4108fbadf4fa5c5918241939961d1dfb6b15706",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "tools/smoke_batch2.py": {
+        "sha256": "8196048e43c3407af7fc617f4f595af075e5fef3c73b72ed5628bf99e2059045",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "tools/tlsparse.py": {
+        "sha256": "126fee4952114c776f32e755aeaebdd0c5da385aa4c1d42ea6809ea2b6afb29b",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "tools/tshark_adapter.py": {
+        "sha256": "3906748c9f224841d21b3fa66c362235d3c4a4b229b07611ff77197925935c3e",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      },
+      "tools/verify.py": {
+        "sha256": "70d831d25f0b13e0b515c626a4136943435e55c05a94e5371dbeca12c3cecacd",
+        "original_commit": "2bc735aae957e2872954c16adbc17192972d2578"
+      }
+    },
+    "07d51b0854719be5eb38fed06f8d67d601949d74": {
+      "tools/parse_scanner.py": {
+        "sha256": "08c903ad71d62d4ab7f118c4b9d446870fa9789266ea93fd350a73ae6c432101",
+        "original_commit": "07d51b0854719be5eb38fed06f8d67d601949d74"
+      },
+      "tools/parse_scanner_v3.py": {
+        "sha256": "50db17c838f43a95acce1947675e1eb64c45db45d75a650d00966b6337afc0ae",
+        "original_commit": "07d51b0854719be5eb38fed06f8d67d601949d74"
+      },
+      "tools/parse_scanner_v32.py": {
+        "sha256": "a57eb063425658a1f39e88611eb3235e47d5006874780f6d18d311e559ed4153",
+        "original_commit": "07d51b0854719be5eb38fed06f8d67d601949d74"
+      },
+      "tools/run_calibration.py": {
+        "sha256": "30c28178b87bc467ee0e3291da1bfddea233dc9cf71c148663551801530fac0d",
+        "original_commit": "07d51b0854719be5eb38fed06f8d67d601949d74"
+      },
+      "tools/run_scanners.py": {
+        "sha256": "17ab8541e88c7aaac7f3348f3d0e17d892a226978e3a33dbed09762f5dde6766",
+        "original_commit": "07d51b0854719be5eb38fed06f8d67d601949d74"
+      },
+      "tools/scanner_adapters/__init__.py": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "original_commit": "07d51b0854719be5eb38fed06f8d67d601949d74"
+      },
+      "tools/scanner_adapters/common.py": {
+        "sha256": "e5e5cd7fed449fba7af0f8cbceaf5d76f6d7894fa603ec3d18ef4a1548a1f56c",
+        "original_commit": "07d51b0854719be5eb38fed06f8d67d601949d74"
+      },
+      "tools/scanner_adapters/pqaudit.py": {
+        "sha256": "85335e4521fc00fc9d373278ad0f1b52f20a41105ef6689b53a0fcbc7e29e867",
+        "original_commit": "07d51b0854719be5eb38fed06f8d67d601949d74"
+      },
+      "tools/scanner_adapters/sslscan.py": {
+        "sha256": "3e93e3de3c4a30885902a946e56501cd9ff7d41a19fcd347ed281e48fa4ad3e1",
+        "original_commit": "07d51b0854719be5eb38fed06f8d67d601949d74"
+      },
+      "tools/scanner_adapters/sslyze.py": {
+        "sha256": "a0573dc186f799deb8cc729163411951e89b120946d93e2215a722a4f250eb43",
+        "original_commit": "07d51b0854719be5eb38fed06f8d67d601949d74"
+      },
+      "tools/scanner_adapters/testssl.py": {
+        "sha256": "b9f2154e8c290ee67e58a9afbe167aac4f97532c260d524824d06d0c6d19fa94",
+        "original_commit": "07d51b0854719be5eb38fed06f8d67d601949d74"
+      },
+      "tools/scanner_connections.py": {
+        "sha256": "686122fdccc7ca355b6c7b757fce8ffb185e0eb7f0e7cf27254b7636caba054a",
+        "original_commit": "07d51b0854719be5eb38fed06f8d67d601949d74"
+      },
+      "tools/score_scanners.py": {
+        "sha256": "290381ccd14fdd4df54fafef5e34686b7a902949be5e1a5956f33879d95ca3c4",
+        "original_commit": "07d51b0854719be5eb38fed06f8d67d601949d74"
+      },
+      "tools/score_scanners_s2.py": {
+        "sha256": "e8650e56a0e254fbdfea6d35a4108fbadf4fa5c5918241939961d1dfb6b15706",
+        "original_commit": "07d51b0854719be5eb38fed06f8d67d601949d74"
+      },
+      "tools/tlsparse.py": {
+        "sha256": "126fee4952114c776f32e755aeaebdd0c5da385aa4c1d42ea6809ea2b6afb29b",
+        "original_commit": "07d51b0854719be5eb38fed06f8d67d601949d74"
+      },
+      "tools/parse_sslyze631.py": {
+        "sha256": "0e7877911b97eb74de2b20eba5f0d958aa0e4e0e23c2ec06b28721f65cd024ef",
+        "original_commit": "07d51b0854719be5eb38fed06f8d67d601949d74"
+      },
+      "tools/run_calibration_631.py": {
+        "sha256": "348781ce246a774d0b23fd409783c956c35af33eefd729a620c076bc8cb7135f",
+        "original_commit": "07d51b0854719be5eb38fed06f8d67d601949d74"
+      },
+      "docs/preregistration_S2.md": {
+        "sha256": "b6bd143bb36c4af7c04c793f870ebd9325109bd9455dfceb177227cb56bc1b25",
+        "original_commit": "07d51b0854719be5eb38fed06f8d67d601949d74"
+      },
+      "eval/ground_truth_s2.json": {
+        "sha256": "683316218aeb8fcc590dbb26d1e82b47c1bec3e92be484e86d9d915ad5094fdd",
+        "original_commit": "07d51b0854719be5eb38fed06f8d67d601949d74"
+      },
+      "scanners/sslyze@6.3.1/build/image_id.txt": {
+        "sha256": "2432fdab3be213ae851cae2a4d46f5b1865e00cb7494321f0f2b4093bf1ae540",
+        "original_commit": "07d51b0854719be5eb38fed06f8d67d601949d74"
+      },
+      "scanners/sslyze@6.3.1/build/requirements.lock": {
+        "sha256": "8ccc0218f89561c164770902cc7c5cb7eddf4047a52c9651caf4b2a13e70b2b4",
+        "original_commit": "07d51b0854719be5eb38fed06f8d67d601949d74"
+      },
+      "scanners/sslyze@6.3.1/build/artifacts.json": {
+        "sha256": "2f64433d5d8bb28cc469c6129469131320603c96d2d21a7627935b9b34c1ec7a",
+        "original_commit": "07d51b0854719be5eb38fed06f8d67d601949d74"
+      },
+      "tests/fixtures/sslyze631/states.json": {
+        "sha256": "016903a7afa0c45e817a98cce897c5d478ed1f9cfc9766d1e9d517f682a253c2",
+        "original_commit": "07d51b0854719be5eb38fed06f8d67d601949d74"
+      }
+    }
+  }
+}

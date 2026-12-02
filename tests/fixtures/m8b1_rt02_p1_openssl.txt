@@ -1,0 +1,283 @@
+CONNECTED(00000003)
+>>> TLS 1.0, RecordHeader [length 0005]
+    16 03 01 05 b2
+>>> TLS 1.3, Handshake [length 05b2], ClientHello
+    01 00 05 ae 03 03 10 93 4d 42 96 f5 7d bc df 52
+    12 29 92 c5 b0 95 08 31 06 2b 13 59 f4 95 cc 48
+    bc 1d a2 27 34 b0 20 df f2 c1 dd 04 80 c0 5f 6b
+    12 cb 09 e9 13 aa 63 29 b9 8a 72 ca 0b 49 20 d6
+    fa cf d7 57 07 8b 02 00 06 13 02 13 03 13 01 01
+    00 05 5f 00 00 00 12 00 10 00 00 0d 72 74 30 32
+    2e 6c 61 62 2e 74 65 73 74 00 0b 00 04 03 00 01
+    02 00 0a 00 08 00 06 11 ec 00 1d 00 17 00 23 00
+    00 00 16 00 00 00 17 00 00 00 0d 00 2a 00 28 09
+    05 09 06 09 04 04 03 05 03 06 03 08 07 08 08 08
+    1a 08 1b 08 1c 08 09 08 0a 08 0b 08 04 08 05 08
+    06 04 01 05 01 06 01 00 2b 00 03 02 03 04 00 2d
+    00 02 01 01 00 33 04 ea 04 e8 11 ec 04 c0 38 7b
+    b2 ef 61 3e 53 95 bc 49 09 06 4a e8 b8 18 f3 8a
+    e1 ea 47 12 28 65 ef 17 2d d2 c7 29 6a f5 c9 48
+    77 83 20 48 47 4a 10 34 2e c1 bd 1c 9b 94 b2 10
+    0f a3 66 21 88 5c 64 ca d3 26 bd f4 2d 2e 1a c1
+    53 a0 92 d8 51 41 e8 22 93 0c 82 5b 73 63 1f 29
+    dc 9a 65 ec 89 d9 b5 b7 27 54 72 f2 b1 a5 e1 0b
+    4b 05 a5 cb c5 63 69 6a 25 78 92 30 99 94 fc 57
+    83 d9 40 e8 22 c8 b8 e3 33 e7 53 a5 99 20 7a e6
+    05 15 02 96 33 32 38 6e e0 95 b3 6a dc 21 45 b1
+    bc de 10 be 89 ec 54 14 93 cc 50 24 c6 82 35 a9
+    ea d5 b4 fd 14 26 71 f2 9f 6d a0 bd aa 94 2e 3a
+    39 b8 da 47 ab db a8 88 73 07 67 5a 71 32 44 00
+    7d fd 94 66 64 2a 1c 4d 37 3c bc 6c 8d 2f 04 c3
+    5c 36 50 5b 19 2b 9a d0 9b 35 46 a0 d6 31 6d f1
+    07 9a ce c8 16 eb ec 9c 0d 78 cc 36 f9 69 38 b9
+    b2 f6 e0 14 f5 69 cc 17 f4 58 0e 48 0b 32 a2 b9
+    82 f5 79 5f 74 4c 6f 59 a1 fe 97 13 f1 e9 c3 84
+    f4 87 e6 00 87 db 49 80 4f fc 9b 33 ca b0 a9 c6
+    55 bd 13 c1 bd 62 5a c2 45 6e ef 13 ba e8 60 5e
+    8f f7 bb c9 d7 15 ee b9 84 b5 fc 5f 65 fa a0 41
+    56 4c 4b 5b 09 62 62 26 46 cc aa 94 17 c5 8c dc
+    c0 94 b9 1d 1a 7c b1 31 88 62 cb 74 c0 41 dc 11
+    6d 7a 76 e0 e6 cc a9 aa 78 09 1a 52 29 39 03 f0
+    63 ca d9 06 18 c4 83 85 39 7a b2 cc 67 1a b1 78
+    08 93 ab 64 eb 69 02 e2 31 7a 66 09 b5 f0 39 3d
+    a3 08 82 06 02 13 d0 c8 c9 18 55 40 6a 76 34 6a
+    4c bf 0d f0 02 db a7 ab 24 e7 1b 06 39 68 6d 61
+    7a ca d5 20 16 ba 65 a3 d5 1f ea c9 46 8c 32 bc
+    75 e6 95 4b 8a 38 ff 35 4d 0a e9 bb 71 0b 66 bf
+    50 42 27 50 c4 58 4b 5c b7 75 57 c7 f3 94 9c 72
+    46 f8 d6 6e a4 54 63 22 4c 0c 95 59 af 72 41 ce
+    dc fa 51 7c 93 6a 54 0c 01 1c f3 c4 bd 30 01 b3
+    fc 65 d1 4a 7f c5 c6 87 b7 31 71 02 57 c2 6e 36
+    a1 33 ea a3 46 6a 82 2a d5 51 93 a3 a8 89 77 53
+    45 11 8a d8 4c 7e da 22 a7 4d 63 58 80 b7 a1 11
+    06 c5 46 c5 16 0b a2 bc 51 60 60 4f 72 98 bc a5
+    37 5f b7 8a 55 88 26 86 b0 ad 13 00 1f 25 2c a6
+    5f 54 c3 15 38 14 71 4a 99 fc d3 71 97 e3 01 f8
+    6a 58 13 59 62 0a 29 0d ee db 59 c1 90 8d 6a fb
+    15 b3 b4 bf ca 89 48 45 9a 78 86 21 32 ed d1 c6
+    32 b2 ca be d1 09 d6 ac 8b 44 92 5f 9c e9 cb a7
+    7c 5e cb 7b 5c 7e e1 81 ad 12 be ee 2b 66 19 c4
+    2b fa b6 19 93 a7 65 bb bc 19 72 84 53 bd 89 03
+    e7 07 77 ac e6 2c ee b0 61 19 73 8e e3 d7 8d 66
+    d7 1e a4 7c 27 ac 72 18 f1 79 90 51 8b 56 00 d3
+    78 bc 09 24 3e 90 46 54 a6 34 b8 6b c8 c8 94 82
+    76 27 ac 9d 79 c3 20 10 1f 1e 17 a0 53 c0 6a a0
+    a9 60 87 b5 5f 44 fa 1f be 94 8c 6e 62 a1 be 55
+    9e 8c e2 07 ee 5c 61 c3 a4 92 cc f1 32 f4 44 78
+    62 74 9a 14 b3 8a ec 31 32 6f b6 89 d6 77 b1 84
+    d1 18 4f 90 0b 75 55 15 63 5b a4 84 30 67 04 2b
+    83 96 09 a5 d9 86 48 f7 d4 5f 62 3a 53 a8 a8 9b
+    2d d0 6b 00 c9 1e c7 1a 0e e2 94 39 e0 bc a6 e2
+    cb c1 6e e4 be 73 ac ab 6c aa 0d 9c 79 ba 8d fb
+    c6 24 a9 ca f1 9c 93 34 70 85 79 cc 35 93 db 94
+    4b 0b 98 1e 12 1e 06 f6 6a 47 50 20 af e7 06 4c
+    c7 36 da 03 94 50 3a 8f 98 8a 52 97 33 a2 68 77
+    2d 59 b1 c0 09 84 60 22 59 4d e5 61 78 76 18 cb
+    2f 46 8f 27 a3 2d 16 1c 1a c0 4a 3b c1 b3 a6 61
+    27 32 b5 fa ba bf a4 b6 f0 32 8b 90 88 6b 11 b7
+    45 bc 92 96 7d 40 6a 4e 01 96 22 a6 8d f4 c6 40
+    b9 50 62 01 a0 aa 3b 24 16 3d a2 15 eb 47 c7 3a
+    70 ca 50 33 25 19 86 4c af 54 1c 77 81 42 e2 03
+    83 17 d7 94 81 d8 0d f9 a5 2e 33 e1 b6 92 04 6d
+    92 17 b8 34 25 24 27 0b 51 90 e4 2b 44 98 20 50
+    88 ce f4 9c bd 5c db 97 a3 7c b4 81 bb 10 01 77
+    02 61 8b 82 1b 56 52 28 20 ac 29 91 62 6a e5 93
+    4d 82 64 a4 68 13 9c e7 b0 42 2c 0c a9 99 61 dd
+    2c 4d 33 02 84 b8 03 67 d5 72 a1 e2 6c 1f ab 47
+    16 a2 82 91 bf e2 ac 3a 31 72 e6 27 8b 71 78 51
+    96 82 5f a8 70 93 2f 15 2f 7e 30 21 80 06 2e 54
+    c2 bd db a9 9b 16 f1 98 cb cc 78 17 25 28 1c 54
+    c0 eb 6a 6a fa f8 e9 9d c5 29 41 99 45 47 8d 38
+    d5 03 a2 17 9c 53 71 e2 11 87 64 77 a4 c2 e9 73
+    83 a0 56 b8 04 e4 2f 5b 8b 98 81 92 5c d8 cf 62
+    28 2d a8 5a 4e f9 bd 44 8d 95 e4 1a 78 2e 00 1d
+    00 20 a6 f7 97 5f 06 e8 93 76 48 84 24 0d e0 6b
+    ed d5 a2 18 28 51 0d 91 a9 86 8b 4e bc 0d 30 ff
+    17 72
+<<< TLS 1.2, RecordHeader [length 0005]
+    16 03 03 00 58
+<<< TLS 1.3, Handshake [length 0058], ServerHello
+    02 00 00 54 03 03 cf 21 ad 74 e5 9a 61 11 be 1d
+    8c 02 1e 65 b8 91 c2 a2 11 16 7a bb 8c 5e 07 9e
+    09 e2 c8 a8 33 9c 20 df f2 c1 dd 04 80 c0 5f 6b
+    12 cb 09 e9 13 aa 63 29 b9 8a 72 ca 0b 49 20 d6
+    fa cf d7 57 07 8b 02 13 02 00 00 0c 00 2b 00 02
+    03 04 00 33 00 02 00 17
+>>> TLS 1.2, RecordHeader [length 0005]
+    14 03 03 00 01
+>>> TLS 1.3, ChangeCipherSpec [length 0001]
+    01
+>>> TLS 1.2, RecordHeader [length 0005]
+    16 03 03 01 0f
+>>> TLS 1.3, Handshake [length 010f], ClientHello
+    01 00 01 0b 03 03 10 93 4d 42 96 f5 7d bc df 52
+    12 29 92 c5 b0 95 08 31 06 2b 13 59 f4 95 cc 48
+    bc 1d a2 27 34 b0 20 df f2 c1 dd 04 80 c0 5f 6b
+    12 cb 09 e9 13 aa 63 29 b9 8a 72 ca 0b 49 20 d6
+    fa cf d7 57 07 8b 02 00 06 13 02 13 03 13 01 01
+    00 00 bc 00 00 00 12 00 10 00 00 0d 72 74 30 32
+    2e 6c 61 62 2e 74 65 73 74 00 0b 00 04 03 00 01
+    02 00 0a 00 08 00 06 11 ec 00 1d 00 17 00 23 00
+    00 00 16 00 00 00 17 00 00 00 0d 00 2a 00 28 09
+    05 09 06 09 04 04 03 05 03 06 03 08 07 08 08 08
+    1a 08 1b 08 1c 08 09 08 0a 08 0b 08 04 08 05 08
+    06 04 01 05 01 06 01 00 2b 00 03 02 03 04 00 2d
+    00 02 01 01 00 33 00 47 00 45 00 17 00 41 04 72
+    d9 c1 64 e6 6c b0 0c b8 5e d3 1c f9 74 6f d0 6f
+    a8 24 29 59 da 1a f5 c7 ad f3 75 02 98 94 44 8c
+    f2 49 7d 82 ea 94 42 85 48 1a 14 57 04 8c 3e bc
+    88 8c 26 18 6f 5f e0 92 dc 10 2c ae c2 3e b3
+<<< TLS 1.2, RecordHeader [length 0005]
+    14 03 03 00 01
+<<< TLS 1.3, ChangeCipherSpec [length 0001]
+    01
+<<< TLS 1.2, RecordHeader [length 0005]
+    16 03 03 00 9b
+<<< TLS 1.3, Handshake [length 009b], ServerHello
+    02 00 00 97 03 03 f1 d2 d4 15 b5 54 0d 6b f5 dc
+    97 29 57 c5 c6 52 bf 75 53 8a 54 0f cd 2e b3 63
+    0c af ea 4b ec c7 20 df f2 c1 dd 04 80 c0 5f 6b
+    12 cb 09 e9 13 aa 63 29 b9 8a 72 ca 0b 49 20 d6
+    fa cf d7 57 07 8b 02 13 02 00 00 4f 00 2b 00 02
+    03 04 00 33 00 45 00 17 00 41 04 cd 4b 5d c0 0c
+    45 60 f2 76 38 46 7f 40 4c ae 91 90 65 1e 3e 59
+    55 cb 50 c8 25 b7 b9 08 b2 e9 c6 fc 6b d8 29 a7
+    f1 64 13 18 e2 6b ea 9c 6c a1 8a 52 44 5e 1e 60
+    48 e9 b5 76 28 b4 1f c4 22 9f 4d
+<<< TLS 1.2, RecordHeader [length 0005]
+    17 03 03 00 1b
+<<< TLS 1.3, InnerContent [length 0001]
+    16
+<<< TLS 1.3, Handshake [length 000a], EncryptedExtensions
+    08 00 00 06 00 04 00 00 00 00
+<<< TLS 1.2, RecordHeader [length 0005]
+    17 03 03 02 8d
+<<< TLS 1.3, InnerContent [length 0001]
+    16
+<<< TLS 1.3, Handshake [length 027c], Certificate
+    0b 00 02 78 00 00 02 74 00 02 6f 30 82 02 6b 30
+    82 02 11 a0 03 02 01 02 02 13 47 88 81 c3 6c b3
+    3e 82 9e f2 f3 1b 8c b3 a4 7f 72 a2 91 30 0a 06
+    08 2a 86 48 ce 3d 04 03 02 30 19 31 17 30 15 06
+    03 55 04 03 0c 0e 70 71 63 6c 61 62 20 74 65 73
+    74 20 43 41 30 1e 17 0d 32 36 31 31 30 37 32 31
+    32 34 33 34 5a 17 0d 33 36 31 31 30 34 32 31 32
+    34 33 34 5a 30 13 31 11 30 0f 06 03 55 04 03 0c
+    08 6c 61 62 2e 74 65 73 74 30 59 30 13 06 07 2a
+    86 48 ce 3d 02 01 06 08 2a 86 48 ce 3d 03 01 07
+    03 42 00 04 ff 31 95 2c 9c 8f a3 c4 29 af 60 16
+    7b 45 46 3e 11 dc 58 c1 69 72 30 36 cf f2 a3 7d
+    6e 3a 47 93 54 c8 2d 46 e0 bc 39 22 55 0a 01 a6
+    14 17 a1 fb 48 8f 7f 0c 1b 7e 0f 34 88 2d 04 11
+    d6 13 a2 9d a3 82 01 3c 30 82 01 38 30 09 06 03
+    55 1d 13 04 02 30 00 30 0e 06 03 55 1d 0f 01 01
+    ff 04 04 03 02 07 80 30 13 06 03 55 1d 25 04 0c
+    30 0a 06 08 2b 06 01 05 05 07 03 01 30 81 c5 06
+    03 55 1d 11 04 81 bd 30 81 ba 82 0d 6b 78 30 31
+    2e 6c 61 62 2e 74 65 73 74 82 0d 6b 78 30 32 2e
+    6c 61 62 2e 74 65 73 74 82 0d 70 76 30 31 2e 6c
+    61 62 2e 74 65 73 74 82 0d 72 74 30 31 2e 6c 61
+    62 2e 74 65 73 74 82 0e 72 74 30 33 66 2e 6c 61
+    62 2e 74 65 73 74 82 0e 72 74 30 33 63 2e 6c 61
+    62 2e 74 65 73 74 82 0d 6b 78 30 33 2e 6c 61 62
+    2e 74 65 73 74 82 0d 6b 78 30 34 2e 6c 61 62 2e
+    74 65 73 74 82 0d 6b 78 30 35 2e 6c 61 62 2e 74
+    65 73 74 82 10 6b 78 30 32 74 31 33 2e 6c 61 62
+    2e 74 65 73 74 82 0d 72 74 30 32 2e 6c 61 62 2e
+    74 65 73 74 82 0e 6b 78 30 33 61 2e 6c 61 62 2e
+    74 65 73 74 30 1d 06 03 55 1d 0e 04 16 04 14 c6
+    60 ce 60 11 ec 63 a8 5c 7f cd 50 50 7c 86 a5 3c
+    97 04 d4 30 1f 06 03 55 1d 23 04 18 30 16 80 14
+    71 c5 aa 39 ca b8 44 45 98 bc e2 56 dc 9f fb 87
+    71 f7 a7 c7 30 0a 06 08 2a 86 48 ce 3d 04 03 02
+    03 48 00 30 45 02 20 1c 8d 4f 3c 2f c3 9f 2c c9
+    c8 cd c4 ad a7 66 76 a4 2a 7d 3c e7 c9 c5 d4 78
+    48 2f 5b 93 65 f4 56 02 21 00 93 10 9c bf 10 a1
+    d9 1e 4f df 88 c8 c9 db f0 09 8e ab bb 9a 51 18
+    7e 72 82 0e 47 d9 5f f4 50 1d 00 00
+<<< TLS 1.2, RecordHeader [length 0005]
+    17 03 03 00 60
+<<< TLS 1.3, InnerContent [length 0001]
+    16
+<<< TLS 1.3, Handshake [length 004f], CertificateVerify
+    0f 00 00 4b 04 03 00 47 30 45 02 20 2f 04 25 7b
+    00 f9 36 7d f4 fe 12 0c c5 b8 bc 1d 74 ba 76 16
+    b9 a2 cb 1d 61 41 b6 bf 86 53 07 57 02 21 00 8f
+    0d c1 19 69 8e ac 48 e7 34 85 65 c4 b1 26 84 54
+    e0 1e b8 48 f0 22 65 04 62 39 19 31 94 84 55
+<<< TLS 1.2, RecordHeader [length 0005]
+    17 03 03 00 45
+<<< TLS 1.3, InnerContent [length 0001]
+    16
+<<< TLS 1.3, Handshake [length 0034], Finished
+    14 00 00 30 7b f3 83 22 3b b3 30 19 83 db 6a db
+    0f 7c 5f 2f 34 bc ce e8 01 07 43 c2 3b 57 f4 f7
+    91 f6 ef 74 27 73 e3 c6 57 80 b8 d8 d2 b9 46 a5
+    ff 81 00 19
+>>> TLS 1.2, RecordHeader [length 0005]
+    17 03 03 00 45
+>>> TLS 1.2, InnerContent [length 0001]
+    16
+>>> TLS 1.3, Handshake [length 0034], Finished
+    14 00 00 30 05 d3 8d 2f dc 78 39 01 35 b7 f5 67
+    f1 51 3f 74 c6 f1 b1 32 a1 13 6f ce bf 25 c0 f7
+    47 c7 93 dd c6 14 ee 83 83 a8 b5 3b 89 2b 13 6c
+    99 c3 42 8b
+---
+Certificate chain
+ 0 s:CN=lab.test
+   i:CN=pqclab test CA
+   a:PKEY: EC, (prime256v1); sigalg: ecdsa-with-SHA256
+   v:NotBefore: Nov  7 21:24:34 2026 GMT; NotAfter: Nov  4 21:24:34 2036 GMT
+---
+Server certificate
+-----BEGIN CERTIFICATE-----
+MIICazCCAhGgAwIBAgITR4iBw2yzPoKe8vMbjLOkf3KikTAKBggqhkjOPQQDAjAZ
+MRcwFQYDVQQDDA5wcWNsYWIgdGVzdCBDQTAeFw0yNjExMDcyMTI0MzRaFw0zNjEx
+MDQyMTI0MzRaMBMxETAPBgNVBAMMCGxhYi50ZXN0MFkwEwYHKoZIzj0CAQYIKoZI
+zj0DAQcDQgAE/zGVLJyPo8Qpr2AWe0VGPhHcWMFpcjA2z/KjfW46R5NUyC1G4Lw5
+IlUKAaYUF6H7SI9/DBt+DzSILQQR1hOinaOCATwwggE4MAkGA1UdEwQCMAAwDgYD
+VR0PAQH/BAQDAgeAMBMGA1UdJQQMMAoGCCsGAQUFBwMBMIHFBgNVHREEgb0wgbqC
+DWt4MDEubGFiLnRlc3SCDWt4MDIubGFiLnRlc3SCDXB2MDEubGFiLnRlc3SCDXJ0
+MDEubGFiLnRlc3SCDnJ0MDNmLmxhYi50ZXN0gg5ydDAzYy5sYWIudGVzdIINa3gw
+My5sYWIudGVzdIINa3gwNC5sYWIudGVzdIINa3gwNS5sYWIudGVzdIIQa3gwMnQx
+My5sYWIudGVzdIINcnQwMi5sYWIudGVzdIIOa3gwM2EubGFiLnRlc3QwHQYDVR0O
+BBYEFMZgzmAR7GOoXH/NUFB8hqU8lwTUMB8GA1UdIwQYMBaAFHHFqjnKuERFmLzi
+Vtyf+4dx96fHMAoGCCqGSM49BAMCA0gAMEUCIByNTzwvw58sycjNxK2nZnakKn08
+58nF1HhIL1uTZfRWAiEAkxCcvxCh2R5P34jIydvwCY6ru5pRGH5ygg5H2V/0UB0=
+-----END CERTIFICATE-----
+subject=CN=lab.test
+issuer=CN=pqclab test CA
+---
+No client certificate CA names sent
+Peer signing digest: SHA256
+Peer signature type: ecdsa_secp256r1_sha256
+Peer Temp Key: ECDH, prime256v1, 256 bits
+---
+SSL handshake has read 1124 bytes and written 1819 bytes
+Verification: OK
+---
+New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384
+Protocol: TLSv1.3
+Server public key is 256 bit
+This TLS version forbids renegotiation.
+Compression: NONE
+Expansion: NONE
+No ALPN negotiated
+Early data was not sent
+Verify return code: 0 (ok)
+---
+>>> TLS 1.2, RecordHeader [length 0005]
+    17 03 03 00 13
+>>> TLS 1.2, InnerContent [length 0001]
+    15
+>>> TLS 1.3, Alert [length 0002], warning close_notify
+    01 00
+
+--- stderr ---
+Connecting to 10.211.0.13
+depth=1 CN=pqclab test CA
+verify return:1
+depth=0 CN=lab.test
+verify return:1
+DONE
