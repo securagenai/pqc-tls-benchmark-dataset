@@ -48,7 +48,7 @@ class CitationIdentityTests(unittest.TestCase):
         self.assertIn(f'repository-code: "{repository}"', citation)
         self.assertIn(f'doi: "{doi}"', citation)
         self.assertNotIn('reserved', citation)
-        self.assertIn('version: "v1.0.0"', citation)
+        self.assertIn('version: "v1.0.1"', citation)
         for name in ('README.md', 'DATASET_CARD.md', 'NOTICE', 'docs/public_claims_trace.md'):
             text = (base / name).read_text()
             self.assertIn(repository, text)

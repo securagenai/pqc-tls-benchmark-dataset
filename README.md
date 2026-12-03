@@ -177,7 +177,7 @@ The public testssl.sh issue #3222 records the CCS-injection check on TLS 1.3-onl
 
 pqaudit 0.3.0 added a CA option and revised downgrade handling. Section 8 of the paper reports the lab results for that release. [S] [R75](docs/public_claims_trace.md#r75)
 
-Release version: v1.0.0. Public repository: https://github.com/securagenai/pqc-tls-benchmark-dataset. Dataset DOI: 10.5281/zenodo.24372080. Paper: “A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange” (accompanying paper, `docs/documentation.pdf`). [S] [R76](docs/public_claims_trace.md#r76)
+Release version: v1.0.1 (documentation update of v1.0.0: the accompanying paper is Version 1.1; data, code, labels and scores are unchanged). Public repository: https://github.com/securagenai/pqc-tls-benchmark-dataset. Dataset DOI: 10.5281/zenodo.24372080. Paper: “A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange” (accompanying paper, `docs/documentation.pdf`). [S] [R76](docs/public_claims_trace.md#r76)
 
 See [upstream changes](docs/upstream_changes.md) for the public record.
 
