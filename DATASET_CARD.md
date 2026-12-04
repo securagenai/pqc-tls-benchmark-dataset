@@ -44,7 +44,7 @@ Primary coverage is limited to twelve nginx/OpenSSL 3.5 endpoints and the pinned
 
 Archive and label reproduction is level L1, archived-output rescoring is L2, and rebuilding and re-running the pinned testbed is L3. The authors reproduced the recorded results offline; no independent lab rebuild is claimed. [S] [K13](docs/public_claims_trace.md#k13)
 
-Use CITATION.cff with release version v1.0.1 and relevant archive hashes. Public repository: https://github.com/securagenai/pqc-tls-benchmark-dataset. Dataset DOI: 10.5281/zenodo.24372080. [S] [K14](docs/public_claims_trace.md#k14)
+Use CITATION.cff with release version v1.0.2 and relevant archive hashes. Public repository: https://github.com/securagenai/pqc-tls-benchmark-dataset. Dataset DOI: 10.5281/zenodo.24372079 (all versions). [S] [K14](docs/public_claims_trace.md#k14)
 
 The authors are affiliated with securagen.ai, which develops SecuraPQC, a software product for managing evidence in the transition to post-quantum cryptography; its roadmap includes importing results from third-party TLS scanners. This interest influenced the inclusion of the questions on client outcome and retry behaviour. No securagen.ai software was evaluated, and any future evaluation of such software on this benchmark will be pre-specified and reported separately. [S] [K15](docs/public_claims_trace.md#k15)
 
@@ -79,7 +79,7 @@ Under a rule that discards every nonzero exit SSLyze has no scored answer; under
 |---|---|---|
 | sslscan 2.2.3 | Upstream release 2.2.1 introduced PQ hybrid key-exchange group support. [V] [K42](docs/public_claims_trace.md#k42) | [Upstream](https://github.com/rbsec/sslscan/releases/tag/2.2.1) |
 | testssl.sh 3.2.5 | The pinned changelog documents six KEM checks; its output separates KEMs offered from elliptic curves. [V] [K43](docs/public_claims_trace.md#k43) | [Upstream](https://github.com/testssl/testssl.sh/blob/v3.2.5/CHANGELOG.md) |
-| SSLyze 6.1.0 / 6.3.1 | No ML-KEM support claim was found in the two pinned READMEs; the ML-KEM discovery request (issue #700) was open at our 15 November 2026 check. [V] [K44](docs/public_claims_trace.md#k44) | [Upstream](https://github.com/nabla-c0d3/sslyze/issues/700) |
+| SSLyze 6.1.0 / 6.3.1 | No ML-KEM support claim was found in the two pinned READMEs; the ML-KEM discovery request (issue #700) was open at our 15 November 2026 check and was later closed with release 7.0.0 (29 November 2026), which was not evaluated. [V] [K44](docs/public_claims_trace.md#k44) | [Upstream](https://github.com/nabla-c0d3/sslyze/issues/700) |
 | pqaudit 0.2.0 | The pinned README presents a PQC-specific readiness scanner, including hybrid/pure offers and HRR reporting. [V] [K45](docs/public_claims_trace.md#k45) | [Upstream](https://github.com/YasogaN/pqaudit/blob/v0.2.0/README.md) |
 
 ## Endpoint inventory
@@ -157,7 +157,7 @@ SSLyze 6.3.1, checked on 2026-11-10, uses nassl 5.4.0 with bundled OpenSSL 1.1.1
 
 ## Evidence archives and download location
 
-Download location: https://zenodo.org/records/24372080
+Download location: https://zenodo.org/doi/10.5281/zenodo.24372079 (latest version; the evidence archives are identical in every version). Mirror: https://huggingface.co/datasets/securagenai/pqc-tls-benchmark-dataset.
 
 The source package contains catalogues and code. Download the evidence archives separately. For the newer-scanner replay, also download both supplementary archives, `newer-versions-20261118-v3.tar.gz` and `pqaudit-030-supplement.tar.gz`, listed in [the supplementary catalogue](eval/supplementary_archives.json). With all downloads in the same directory, run `make replay-newer SOURCE=/path/to/evidence OUT=/path/to/fresh/output`.
 
@@ -227,7 +227,7 @@ The public testssl.sh issue #3222 records the CCS-injection check on TLS 1.3-onl
 
 pqaudit 0.3.0 added a CA option and revised downgrade handling. Section 8 of the paper reports the lab results for that release. [S] [K75](docs/public_claims_trace.md#k75)
 
-Paper: “A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange” (accompanying paper, `docs/documentation.pdf`). [S] [K76](docs/public_claims_trace.md#k76)
+Paper: “A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange” (arXiv:2612.05462; accompanying paper, `docs/documentation.pdf`). [S] [K76](docs/public_claims_trace.md#k76)
 
 See [upstream changes](docs/upstream_changes.md) for the public record.
 

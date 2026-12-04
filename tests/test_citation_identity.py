@@ -35,7 +35,7 @@ class CitationIdentityTests(unittest.TestCase):
             self.assertNotIn('proposed only',text);self.assertNotIn('PROPOSED LICENCES',text)
         self.assertIn('Copyright 2026 securagen.ai',(base/'NOTICE').read_text())
         for name in ('README.md','DATASET_CARD.md'):
-            self.assertIn('https://zenodo.org/records/24372080',(base/name).read_text())
+            self.assertIn('https://zenodo.org/doi/10.5281/zenodo.24372079',(base/name).read_text())
             self.assertEqual((base/name).read_text().count('https://orcid.org/'),2)
 
     def test_release_identifiers_agree_with_rendered_claims(self):
@@ -44,25 +44,27 @@ class CitationIdentityTests(unittest.TestCase):
         base = self.public_root()
         citation = (base / 'CITATION.cff').read_text()
         repository = 'https://github.com/securagenai/pqc-tls-benchmark-dataset'
-        doi = '10.5281/zenodo.24372080'
+        doi = '10.5281/zenodo.24372079'
         self.assertIn(f'repository-code: "{repository}"', citation)
         self.assertIn(f'doi: "{doi}"', citation)
         self.assertNotIn('reserved', citation)
-        self.assertIn('version: "v1.0.1"', citation)
+        self.assertIn('version: "v1.0.2"', citation)
         for name in ('README.md', 'DATASET_CARD.md', 'NOTICE', 'docs/public_claims_trace.md'):
             text = (base / name).read_text()
             self.assertIn(repository, text)
-            self.assertIn(f'Dataset DOI: {doi}.', text)
+            self.assertIn(f'Dataset DOI: {doi} (all versions).', text)
             self.assertNotIn(f'https://doi.org/{doi}', text)
         claims = {row['id']: row['sentence']
                   for row in json.loads((base / 'release/claims.json').read_text())}
         for name in ('R76', 'K14'):
             self.assertIn(repository, claims[name])
-            self.assertIn(f'Dataset DOI: {doi}.', claims[name])
+            self.assertIn(f'Dataset DOI: {doi} (all versions).', claims[name])
         title = 'A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange'
         for name in ('R76', 'K76'):
-            self.assertIn(f'“{title}” (accompanying paper, `docs/documentation.pdf`)', claims[name])
+            self.assertIn(f'“{title}” (arXiv:2612.05462; accompanying paper, `docs/documentation.pdf`)', claims[name])
         for name in ('README.md', 'DATASET_CARD.md', 'docs/replay.md'):
             text = (base / name).read_text()
-            self.assertIn('https://zenodo.org/records/24372080', text)
-            self.assertIn('Download location: https://zenodo.org/records/24372080', text)
+            self.assertIn('https://zenodo.org/doi/10.5281/zenodo.24372079', text)
+            self.assertIn('Download location: https://zenodo.org/doi/10.5281/zenodo.24372079 '
+                          '(latest version; the evidence archives are identical in every version). '
+                          'Mirror: https://huggingface.co/datasets/securagenai/pqc-tls-benchmark-dataset.', text)

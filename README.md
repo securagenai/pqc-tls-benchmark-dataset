@@ -34,7 +34,7 @@ P3 is a retry probe: it elicits a HelloRetryRequest only where the server prefer
 
 Under the primary output mappings described below, sslscan 2.2.3 has no wrong scored answer across twelve lab endpoints and testssl.sh 3.2.5 has none across the eleven endpoints with retained scored output; unanswered and unscored questions are excluded. [X] [R25](docs/public_claims_trace.md#r25)
 
-In this lab, SSLyze 6.1.0 has nine strict-policy disagreements: ML-KEM groups omitted from its supported-curves list (counted as no under the strict policy, abstention under the lenient one), consistent with bundled OpenSSL 1.1.1w, which predates ML-KEM; version 6.3.1 gave identical answers. The request for ML-KEM discovery (issue #700) was open at our 15 November 2026 check. [S] [R26](docs/public_claims_trace.md#r26)
+In this lab, SSLyze 6.1.0 has nine strict-policy disagreements: ML-KEM groups omitted from its supported-curves list (counted as no under the strict policy, abstention under the lenient one), consistent with bundled OpenSSL 1.1.1w, which predates ML-KEM; version 6.3.1 gave identical answers. The request for ML-KEM discovery (issue #700) was open at our 15 November 2026 check; it was later closed with release 7.0.0 (29 November 2026), which adds a supported-groups check and was not evaluated. [S] [R26](docs/public_claims_trace.md#r26)
 
 pqaudit 0.2.0 could not complete certificate validation against the lab’s private certificate authority and therefore produced no scorable answer on the four primary accuracy questions. [X] [R27](docs/public_claims_trace.md#r27)
 
@@ -72,7 +72,7 @@ The links into `runs/` in this paragraph are available after `make fetch-evidenc
 |---|---|---|
 | sslscan 2.2.3 | Upstream release 2.2.1 introduced PQ hybrid key-exchange group support. [V] [R50](docs/public_claims_trace.md#r50) | [Upstream](https://github.com/rbsec/sslscan/releases/tag/2.2.1) |
 | testssl.sh 3.2.5 | The pinned changelog documents six KEM checks; its output separates KEMs offered from elliptic curves. [V] [R51](docs/public_claims_trace.md#r51) | [Upstream](https://github.com/testssl/testssl.sh/blob/v3.2.5/CHANGELOG.md) |
-| SSLyze 6.1.0 / 6.3.1 | No ML-KEM support claim was found in the two pinned READMEs; the ML-KEM discovery request (issue #700) was open at our 15 November 2026 check. [V] [R52](docs/public_claims_trace.md#r52) | [Upstream](https://github.com/nabla-c0d3/sslyze/issues/700) |
+| SSLyze 6.1.0 / 6.3.1 | No ML-KEM support claim was found in the two pinned READMEs; the ML-KEM discovery request (issue #700) was open at our 15 November 2026 check and was later closed with release 7.0.0 (29 November 2026), which was not evaluated. [V] [R52](docs/public_claims_trace.md#r52) | [Upstream](https://github.com/nabla-c0d3/sslyze/issues/700) |
 | pqaudit 0.2.0 | The pinned README presents a PQC-specific readiness scanner, including hybrid/pure offers and HRR reporting. [V] [R53](docs/public_claims_trace.md#r53) | [Upstream](https://github.com/YasogaN/pqaudit/blob/v0.2.0/README.md) |
 
 ## Offline quick start
@@ -80,7 +80,7 @@ The links into `runs/` in this paragraph are available after `make fetch-evidenc
 The offline quick start was tested on Linux with CPython 3.12.3 and tshark 4.2.2; it requires Python 3.11 or later, make, sh, bash, awk and the coreutils commands cat, chmod, dirname, mkdir and sha256sum, plus writable temporary/destination space and local evidence archives. No third-party Python packages, Git history or Docker are required. [X] [R04](docs/public_claims_trace.md#r04)
 
 
-Download location: https://zenodo.org/records/24372080
+Download location: https://zenodo.org/doi/10.5281/zenodo.24372079 (latest version; the evidence archives are identical in every version). Mirror: https://huggingface.co/datasets/securagenai/pqc-tls-benchmark-dataset.
 
 [X] Download the thirteen original archives listed in [the original catalogue](eval/evidence_archives.json) for fetch-evidence, replay and release-check. For replay-newer, also download the two files in [the supplementary catalogue](eval/supplementary_archives.json), `newer-versions-20261118-v3.tar.gz` and `pqaudit-030-supplement.tar.gz`. Keep all fifteen in the same directory for a zero-skip test run.
 
@@ -177,7 +177,7 @@ The public testssl.sh issue #3222 records the CCS-injection check on TLS 1.3-onl
 
 pqaudit 0.3.0 added a CA option and revised downgrade handling. Section 8 of the paper reports the lab results for that release. [S] [R75](docs/public_claims_trace.md#r75)
 
-Release version: v1.0.1 (documentation update of v1.0.0: the accompanying paper is Version 1.1; data, code, labels and scores are unchanged). Public repository: https://github.com/securagenai/pqc-tls-benchmark-dataset. Dataset DOI: 10.5281/zenodo.24372080. Paper: “A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange” (accompanying paper, `docs/documentation.pdf`). [S] [R76](docs/public_claims_trace.md#r76)
+Release version: v1.0.2 (documentation update: citation metadata and links; data, code, labels and scores are unchanged from v1.0.0, and the accompanying paper is Version 1.1). Public repository: https://github.com/securagenai/pqc-tls-benchmark-dataset. Dataset DOI: 10.5281/zenodo.24372079 (all versions). Paper: “A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange” (arXiv:2612.05462; accompanying paper, `docs/documentation.pdf`). [S] [R76](docs/public_claims_trace.md#r76)
 
 See [upstream changes](docs/upstream_changes.md) for the public record.
 

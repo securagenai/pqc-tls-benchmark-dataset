@@ -1,8 +1,8 @@
 cff-version: 1.2.0
-message: "Cite dataset v1.0.1 and the hashes of the evidence archives used. The release contains 15 evidence archives (13 original and 2 supplementary)."
+message: "Cite dataset v1.0.2 and the hashes of the evidence archives used. The release contains 15 evidence archives (13 original and 2 supplementary). The DOI identifies all versions."
 title: "PQC TLS key-exchange regression dataset"
 type: dataset
-version: "v1.0.1"
+version: "v1.0.2"
 authors:
   - family-names: "Feretzakis"
     given-names: "Georgios"
@@ -16,5 +16,5 @@ license:
   - Apache-2.0
   - CC-BY-4.0
 repository-code: "https://github.com/securagenai/pqc-tls-benchmark-dataset"
-doi: "10.5281/zenodo.24372080"
+doi: "10.5281/zenodo.24372079"
 abstract: "Controlled nginx/OpenSSL 3.5 negotiation cases and pinned third-party scanner evaluation. Project code: Apache-2.0; project data: CC-BY-4.0; third-party terms remain separate."

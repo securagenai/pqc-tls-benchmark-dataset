@@ -29,7 +29,7 @@ class ContentTests(unittest.TestCase):
     def test_candidate_citation_has_people_and_release_placeholders(self):
         template=self.public_root()/'CITATION.cff'
         text=template.read_text()
-        for field in ('given-names: "Georgios"','given-names: "Alexandros"','affiliation: "securagen.ai, Athens, Greece"','version: "v1.0.1"','  - Apache-2.0','  - CC-BY-4.0','repository-code: "https://github.com/securagenai/pqc-tls-benchmark-dataset"'):
+        for field in ('given-names: "Georgios"','given-names: "Alexandros"','affiliation: "securagen.ai, Athens, Greece"','version: "v1.0.2"','  - Apache-2.0','  - CC-BY-4.0','repository-code: "https://github.com/securagenai/pqc-tls-benchmark-dataset"'):
             self.assertIn(field,text)
         self.assertNotIn('  - name:',text)
     def test_third_party_licences_are_exact_and_exceptions_explicit(self):
@@ -47,7 +47,7 @@ class ContentTests(unittest.TestCase):
         readme=(base/'README.md').read_text();card=(base/'DATASET_CARD.md').read_text()
         for value in ('José Luis Delgado', 'Yunze Han', 'https://arxiv.org/abs/2605.02978', 'https://arxiv.org/abs/2609.07849', 'Observability for Post-Quantum TLS Readiness', 'Nothing Breaks: No Single Peer Can Soundly Gate Post-Quantum Delivery'):
             self.assertIn(value,readme)
-        for text in (readme,card):self.assertIn('https://zenodo.org/records/24372080',text)
+        for text in (readme,card):self.assertIn('https://zenodo.org/doi/10.5281/zenodo.24372079',text)
 
     def test_licence_notices_cover_patches_archives_and_pinned_wheels(self):
         import hashlib

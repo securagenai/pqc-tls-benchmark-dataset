@@ -6,7 +6,7 @@
 
 ## Commands
 
-Download location: https://zenodo.org/records/24372080
+Download location: https://zenodo.org/doi/10.5281/zenodo.24372079 (latest version; the evidence archives are identical in every version). Mirror: https://huggingface.co/datasets/securagenai/pqc-tls-benchmark-dataset.
 
 For the full workflow, place the thirteen [original archives](../eval/evidence_archives.json) and both [supplementary archives](../eval/supplementary_archives.json) in the same evidence directory and keep their original names. Then run:
 
