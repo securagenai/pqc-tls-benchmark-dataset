@@ -25,7 +25,7 @@ def replay(source, out, root=ROOT):
     if source.is_file() and source.name == extra:
         from tools.replay_pqaudit_030 import replay as replay_pqaudit
         return replay_pqaudit(source, cat[extra], out, root)
-    originals = [(name, record) for name, record in cat.items() if name != extra]
+    originals = [(name, record) for name, record in cat.items() if name != extra and record.get('replay_target') != 'replay-release']
     if len(originals) != 1:
         raise ValueError('Expected one original supplementary archive')
     name, record = originals[0]

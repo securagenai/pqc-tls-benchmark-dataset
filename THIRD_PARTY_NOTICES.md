@@ -94,3 +94,5 @@ Distribute each sidecar next to its named archive and provide this notice and th
 ## Fonts embedded in the accompanying paper
 
 [X] The paper embeds subsets of Latin Modern by Bogusław Jackowski and Janusz M. Nowacki (GUST Font License) and the American Mathematical Society's MSBM10 (SIL Open Font License 1.1, copyright 1997, 2009 American Mathematical Society). See the [Latin Modern distribution](https://ctan.org/pkg/lm) and the [AMSFonts distribution](https://ctan.org/pkg/amsfonts).
+
+[December scanner supplement notice](archive_notices/release-versions-202612.tar.gz.NOTICE.md)

@@ -1,0 +1,5552 @@
+{
+  "pqaudit@0.4.0/ca-file/KX-01/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 7
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 7,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 75
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/ca-file/KX-01/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 7
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 7,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 75
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/ca-file/KX-01/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 7
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 7,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 73
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/ca-file/KX-02-t13/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 6,
+      "total": 6,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 6
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 6,
+      "clienthellos": 6,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 64
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/ca-file/KX-02-t13/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 6,
+      "total": 6,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 6
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 6,
+      "clienthellos": 6,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 64
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/ca-file/KX-02-t13/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 6,
+      "total": 6,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 6
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 6,
+      "clienthellos": 6,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 63
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/ca-file/KX-02/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 6,
+      "total": 6,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 6
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 6,
+      "clienthellos": 6,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 63
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/ca-file/KX-02/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 6,
+      "total": 6,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 6
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 6,
+      "clienthellos": 6,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 63
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/ca-file/KX-02/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 6,
+      "total": 6,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 6
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 6,
+      "clienthellos": 6,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 64
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/ca-file/KX-03/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 7
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 7,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 75
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/ca-file/KX-03/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 7
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 7,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 74
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/ca-file/KX-03/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 7
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 7,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 75
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/ca-file/KX-03a/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 6,
+      "total": 6,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 6
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 6,
+      "clienthellos": 6,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 64
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/ca-file/KX-03a/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 6,
+      "total": 6,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 6
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 6,
+      "clienthellos": 6,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 64
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/ca-file/KX-03a/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 6,
+      "total": 6,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 6
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 6,
+      "clienthellos": 6,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 64
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/ca-file/KX-04/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 6,
+      "total": 6,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 6
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 6,
+      "clienthellos": 6,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 64
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/ca-file/KX-04/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 6,
+      "total": 6,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 6
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 6,
+      "clienthellos": 6,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 63
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/ca-file/KX-04/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 6,
+      "total": 6,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 6
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 6,
+      "clienthellos": 6,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 63
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/ca-file/KX-05/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 8
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 8,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 78
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/ca-file/KX-05/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 8
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 8,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 78
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/ca-file/KX-05/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 8
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 8,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 77
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/ca-file/PV-01/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 7
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 7,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 76
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/ca-file/PV-01/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 7
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 7,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 75
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/ca-file/PV-01/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 7
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 7,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 76
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/ca-file/RT-01/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 6,
+      "total": 6,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 6
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 6,
+      "clienthellos": 6,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 63
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/ca-file/RT-01/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 6,
+      "total": 6,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 6
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 6,
+      "clienthellos": 6,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 64
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/ca-file/RT-01/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 6,
+      "total": 6,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 6
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 6,
+      "clienthellos": 6,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 64
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/ca-file/RT-02/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 9
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 9,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 79
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/ca-file/RT-02/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 9
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 9,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 77
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/ca-file/RT-02/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 9
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 9,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 79
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/ca-file/RT-03-cve/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 6,
+      "total": 6,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 6
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 6,
+      "clienthellos": 6,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 64
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/ca-file/RT-03-cve/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 6,
+      "total": 6,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 6
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 6,
+      "clienthellos": 6,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 64
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/ca-file/RT-03-cve/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 6,
+      "total": 6,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 6
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 6,
+      "clienthellos": 6,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 64
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/ca-file/RT-03-fixed/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 6,
+      "total": 6,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 6
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 6,
+      "clienthellos": 6,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 64
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/ca-file/RT-03-fixed/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 6,
+      "total": 6,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 6
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 6,
+      "clienthellos": 6,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 64
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/ca-file/RT-03-fixed/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 6,
+      "total": 6,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 6
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 6,
+      "clienthellos": 6,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 64
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/KX-01/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 8,
+      "total": 8,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 8
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 8,
+      "clienthellos": 8,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 85
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/KX-01/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 8,
+      "total": 8,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 8
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 8,
+      "clienthellos": 8,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 86
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/KX-01/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 8,
+      "total": 8,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 8
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 8,
+      "clienthellos": 8,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 86
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/KX-02-t13/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 7
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 7,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 75
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/KX-02-t13/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 7
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 7,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 74
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/KX-02-t13/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 7
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 7,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 75
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/KX-02/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 7
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 7,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 74
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/KX-02/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 7
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 7,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 75
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/KX-02/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 7
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 7,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 75
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/KX-03/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 8,
+      "total": 8,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 8
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 8,
+      "clienthellos": 8,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 85
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/KX-03/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 8,
+      "total": 8,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 8
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 8,
+      "clienthellos": 8,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 86
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/KX-03/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 8,
+      "total": 8,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 8
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 8,
+      "clienthellos": 8,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 85
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/KX-03a/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 7
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 7,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 75
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/KX-03a/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 7
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 7,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 75
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/KX-03a/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 7
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 7,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 74
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/KX-04/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 7
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 7,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 73
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/KX-04/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 7
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 7,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 75
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/KX-04/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 7
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 7,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 75
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/KX-05/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 8,
+      "total": 8,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 9
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 8,
+      "clienthellos": 9,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 89
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/KX-05/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 8,
+      "total": 8,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 9
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 8,
+      "clienthellos": 9,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 89
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/KX-05/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 8,
+      "total": 8,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 9
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 8,
+      "clienthellos": 9,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 88
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/PV-01/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 8,
+      "total": 8,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 8
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 8,
+      "clienthellos": 8,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 86
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/PV-01/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 8,
+      "total": 8,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 8
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 8,
+      "clienthellos": 8,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 86
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/PV-01/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 8,
+      "total": 8,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 8
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 8,
+      "clienthellos": 8,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 87
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/RT-01/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 7
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 7,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 74
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/RT-01/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 7
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 7,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 75
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/RT-01/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 7
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 7,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 75
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/RT-02/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 8,
+      "total": 8,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 11
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 8,
+      "clienthellos": 11,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 91
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/RT-02/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 8,
+      "total": 8,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 11
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 8,
+      "clienthellos": 11,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 92
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/RT-02/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 8,
+      "total": 8,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 11
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 8,
+      "clienthellos": 11,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 92
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/RT-03-cve/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 7
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 7,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 75
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/RT-03-cve/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 7
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 7,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 75
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/RT-03-cve/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 7
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 7,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 75
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/RT-03-fixed/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 7
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 7,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 75
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/RT-03-fixed/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 7
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 7,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 75
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "pqaudit@0.4.0/default/RT-03-fixed/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 7,
+      "total": 7,
+      "without_tls13_offer": 3
+    },
+    "length_checks": {
+      "tls_format": 7
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 7,
+      "clienthellos": 7,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 73
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 0,
+      "stderr": []
+    }
+  },
+  "sslyze@7.0.0/KX-01/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 465,
+      "no_parsed_clienthello": 205,
+      "total": 670,
+      "without_tls13_offer": 434
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 465
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 670,
+      "clienthellos": 465,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 6327
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan",
+        "ciphers"
+      ]
+    }
+  },
+  "sslyze@7.0.0/KX-01/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 465,
+      "no_parsed_clienthello": 205,
+      "total": 670,
+      "without_tls13_offer": 434
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 465
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 670,
+      "clienthellos": 465,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 6338
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan",
+        "ciphers"
+      ]
+    }
+  },
+  "sslyze@7.0.0/KX-01/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 465,
+      "no_parsed_clienthello": 205,
+      "total": 670,
+      "without_tls13_offer": 434
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 465
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 670,
+      "clienthellos": 465,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 6323
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan",
+        "ciphers"
+      ]
+    }
+  },
+  "sslyze@7.0.0/KX-02-t13/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 465,
+      "no_parsed_clienthello": 205,
+      "total": 670,
+      "without_tls13_offer": 434
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 465
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 670,
+      "clienthellos": 465,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 6290
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan"
+      ]
+    }
+  },
+  "sslyze@7.0.0/KX-02-t13/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 465,
+      "no_parsed_clienthello": 205,
+      "total": 670,
+      "without_tls13_offer": 434
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 465
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 670,
+      "clienthellos": 465,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 6302
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan"
+      ]
+    }
+  },
+  "sslyze@7.0.0/KX-02-t13/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 465,
+      "no_parsed_clienthello": 205,
+      "total": 670,
+      "without_tls13_offer": 434
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 465
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 670,
+      "clienthellos": 465,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 6284
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan"
+      ]
+    }
+  },
+  "sslyze@7.0.0/KX-02/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 465,
+      "no_parsed_clienthello": 205,
+      "total": 670,
+      "without_tls13_offer": 434
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 465
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 670,
+      "clienthellos": 465,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 6320
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan",
+        "ciphers"
+      ]
+    }
+  },
+  "sslyze@7.0.0/KX-02/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 465,
+      "no_parsed_clienthello": 205,
+      "total": 670,
+      "without_tls13_offer": 434
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 465
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 670,
+      "clienthellos": 465,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 6331
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan",
+        "ciphers"
+      ]
+    }
+  },
+  "sslyze@7.0.0/KX-02/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 465,
+      "no_parsed_clienthello": 205,
+      "total": 670,
+      "without_tls13_offer": 434
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 465
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 670,
+      "clienthellos": 465,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 6328
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan",
+        "ciphers"
+      ]
+    }
+  },
+  "sslyze@7.0.0/KX-03/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 465,
+      "no_parsed_clienthello": 205,
+      "total": 670,
+      "without_tls13_offer": 434
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 465
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 670,
+      "clienthellos": 465,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 6325
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan",
+        "ciphers"
+      ]
+    }
+  },
+  "sslyze@7.0.0/KX-03/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 465,
+      "no_parsed_clienthello": 205,
+      "total": 670,
+      "without_tls13_offer": 434
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 465
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 670,
+      "clienthellos": 465,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 6327
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan",
+        "ciphers"
+      ]
+    }
+  },
+  "sslyze@7.0.0/KX-03/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 465,
+      "no_parsed_clienthello": 205,
+      "total": 670,
+      "without_tls13_offer": 434
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 465
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 670,
+      "clienthellos": 465,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 6331
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan",
+        "ciphers"
+      ]
+    }
+  },
+  "sslyze@7.0.0/KX-03a/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 465,
+      "no_parsed_clienthello": 205,
+      "total": 670,
+      "without_tls13_offer": 434
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 465
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 670,
+      "clienthellos": 465,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 6334
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan",
+        "ciphers"
+      ]
+    }
+  },
+  "sslyze@7.0.0/KX-03a/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 465,
+      "no_parsed_clienthello": 205,
+      "total": 670,
+      "without_tls13_offer": 434
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 465
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 670,
+      "clienthellos": 465,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 6329
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan",
+        "ciphers"
+      ]
+    }
+  },
+  "sslyze@7.0.0/KX-03a/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 465,
+      "no_parsed_clienthello": 205,
+      "total": 670,
+      "without_tls13_offer": 434
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 465
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 670,
+      "clienthellos": 465,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 6326
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan",
+        "ciphers"
+      ]
+    }
+  },
+  "sslyze@7.0.0/KX-04/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 431,
+      "no_parsed_clienthello": 205,
+      "total": 636,
+      "without_tls13_offer": 409
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 431
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 636,
+      "clienthellos": 431,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 5947
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan"
+      ]
+    }
+  },
+  "sslyze@7.0.0/KX-04/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 431,
+      "no_parsed_clienthello": 205,
+      "total": 636,
+      "without_tls13_offer": 409
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 431
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 636,
+      "clienthellos": 431,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 5939
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan"
+      ]
+    }
+  },
+  "sslyze@7.0.0/KX-04/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 431,
+      "no_parsed_clienthello": 205,
+      "total": 636,
+      "without_tls13_offer": 409
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 431
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 636,
+      "clienthellos": 431,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 5958
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan"
+      ]
+    }
+  },
+  "sslyze@7.0.0/KX-05/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 465,
+      "no_parsed_clienthello": 205,
+      "total": 670,
+      "without_tls13_offer": 434
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 465
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 670,
+      "clienthellos": 465,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 6332
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan",
+        "ciphers",
+        "tls_curves"
+      ]
+    }
+  },
+  "sslyze@7.0.0/KX-05/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 465,
+      "no_parsed_clienthello": 205,
+      "total": 670,
+      "without_tls13_offer": 434
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 465
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 670,
+      "clienthellos": 465,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 6326
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan",
+        "ciphers",
+        "tls_curves"
+      ]
+    }
+  },
+  "sslyze@7.0.0/KX-05/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 465,
+      "no_parsed_clienthello": 205,
+      "total": 670,
+      "without_tls13_offer": 434
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 465
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 670,
+      "clienthellos": 465,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 6317
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan",
+        "ciphers",
+        "tls_curves"
+      ]
+    }
+  },
+  "sslyze@7.0.0/PV-01/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 456,
+      "no_parsed_clienthello": 205,
+      "total": 661,
+      "without_tls13_offer": 450
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 456
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 661,
+      "clienthellos": 456,
+      "clienthello_expert": {},
+      "malformed_frames": [
+        {
+          "frame": 4601,
+          "stream": "497",
+          "on_clienthello": false,
+          "expert": "Invalid heartbeat payload length (16381),Invalid heartbeat payload length (3)"
+        }
+      ]
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 6217
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan"
+      ]
+    }
+  },
+  "sslyze@7.0.0/PV-01/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 456,
+      "no_parsed_clienthello": 205,
+      "total": 661,
+      "without_tls13_offer": 450
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 456
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 661,
+      "clienthellos": 456,
+      "clienthello_expert": {},
+      "malformed_frames": [
+        {
+          "frame": 1486,
+          "stream": "160",
+          "on_clienthello": false,
+          "expert": "Invalid heartbeat payload length (16381),Invalid heartbeat payload length (3)"
+        }
+      ]
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 6214
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan"
+      ]
+    }
+  },
+  "sslyze@7.0.0/PV-01/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 456,
+      "no_parsed_clienthello": 205,
+      "total": 661,
+      "without_tls13_offer": 450
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 456
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 661,
+      "clienthellos": 456,
+      "clienthello_expert": {},
+      "malformed_frames": [
+        {
+          "frame": 5095,
+          "stream": "532",
+          "on_clienthello": false,
+          "expert": "Invalid heartbeat payload length (16381),Invalid heartbeat payload length (3)"
+        }
+      ]
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 6224
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan"
+      ]
+    }
+  },
+  "sslyze@7.0.0/RT-01/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 465,
+      "no_parsed_clienthello": 205,
+      "total": 670,
+      "without_tls13_offer": 434
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 465
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 670,
+      "clienthellos": 465,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 6294
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan"
+      ]
+    }
+  },
+  "sslyze@7.0.0/RT-01/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 465,
+      "no_parsed_clienthello": 205,
+      "total": 670,
+      "without_tls13_offer": 434
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 465
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 670,
+      "clienthellos": 465,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 6286
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan"
+      ]
+    }
+  },
+  "sslyze@7.0.0/RT-01/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 465,
+      "no_parsed_clienthello": 205,
+      "total": 670,
+      "without_tls13_offer": 434
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 465
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 670,
+      "clienthellos": 465,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 6286
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan"
+      ]
+    }
+  },
+  "sslyze@7.0.0/RT-02/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 465,
+      "no_parsed_clienthello": 205,
+      "total": 670,
+      "without_tls13_offer": 434
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 473
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 670,
+      "clienthellos": 473,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 6305
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan"
+      ]
+    }
+  },
+  "sslyze@7.0.0/RT-02/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 465,
+      "no_parsed_clienthello": 205,
+      "total": 670,
+      "without_tls13_offer": 434
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 473
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 670,
+      "clienthellos": 473,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 6315
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan"
+      ]
+    }
+  },
+  "sslyze@7.0.0/RT-02/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 465,
+      "no_parsed_clienthello": 205,
+      "total": 670,
+      "without_tls13_offer": 434
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 473
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 670,
+      "clienthellos": 473,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 6306
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan"
+      ]
+    }
+  },
+  "sslyze@7.0.0/RT-03-cve/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 465,
+      "no_parsed_clienthello": 205,
+      "total": 670,
+      "without_tls13_offer": 434
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 465
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 670,
+      "clienthellos": 465,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 6296
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan",
+        "tls_curves"
+      ]
+    }
+  },
+  "sslyze@7.0.0/RT-03-cve/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 465,
+      "no_parsed_clienthello": 205,
+      "total": 670,
+      "without_tls13_offer": 434
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 465
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 670,
+      "clienthellos": 465,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 6301
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan",
+        "tls_curves"
+      ]
+    }
+  },
+  "sslyze@7.0.0/RT-03-cve/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 465,
+      "no_parsed_clienthello": 205,
+      "total": 670,
+      "without_tls13_offer": 434
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 465
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 670,
+      "clienthellos": 465,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 6292
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan",
+        "tls_curves"
+      ]
+    }
+  },
+  "sslyze@7.0.0/RT-03-fixed/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 465,
+      "no_parsed_clienthello": 205,
+      "total": 670,
+      "without_tls13_offer": 434
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 465
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 670,
+      "clienthellos": 465,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 6295
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan",
+        "tls_curves"
+      ]
+    }
+  },
+  "sslyze@7.0.0/RT-03-fixed/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 465,
+      "no_parsed_clienthello": 205,
+      "total": 670,
+      "without_tls13_offer": 434
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 465
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 670,
+      "clienthellos": 465,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 6301
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan",
+        "tls_curves"
+      ]
+    }
+  },
+  "sslyze@7.0.0/RT-03-fixed/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 465,
+      "no_parsed_clienthello": 205,
+      "total": 670,
+      "without_tls13_offer": 434
+    },
+    "length_checks": {
+      "sslv2_format": 7,
+      "tls_format": 465
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 670,
+      "clienthellos": 465,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "TCP/443": 6300
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 0,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [
+        "/usr/local/lib/python3.13/site-packages/sslyze/plugins/certificate_info/trust_stores/trust_store.py:60: CryptographyDeprecationWarning: Parsed a negative serial number, which is disallowed by RFC 5280. Loading this certificate will cause an exception in the next release of cryptography.",
+        "  self._x509_store = Store(load_pem_x509_certificates(self.path.read_bytes()))"
+      ],
+      "completed": true,
+      "compliance_failed": true,
+      "criteria": [
+        "certificate_path_validation",
+        "maximum_certificate_lifespan",
+        "tls_curves"
+      ]
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/KX-01/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 161,
+      "no_parsed_clienthello": 2,
+      "total": 163,
+      "without_tls13_offer": 110
+    },
+    "length_checks": {
+      "sslv2_format": 1,
+      "tls_format": 162
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 163,
+      "clienthellos": 162,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 7,
+        "TCP/443": 1850,
+        "TCP/80": 4
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 2,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [],
+      "completed": true,
+      "port80_failure": true,
+      "empty_header": false,
+      "stalled_breach": false,
+      "skipped_http": false
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/KX-01/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 161,
+      "no_parsed_clienthello": 2,
+      "total": 163,
+      "without_tls13_offer": 110
+    },
+    "length_checks": {
+      "sslv2_format": 1,
+      "tls_format": 162
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 163,
+      "clienthellos": 162,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 7,
+        "TCP/443": 1844,
+        "TCP/80": 4
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 2,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [],
+      "completed": true,
+      "port80_failure": true,
+      "empty_header": false,
+      "stalled_breach": false,
+      "skipped_http": false
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/KX-01/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 161,
+      "no_parsed_clienthello": 2,
+      "total": 163,
+      "without_tls13_offer": 110
+    },
+    "length_checks": {
+      "sslv2_format": 1,
+      "tls_format": 162
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 163,
+      "clienthellos": 162,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 7,
+        "TCP/443": 1845,
+        "TCP/80": 4
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 2,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [],
+      "completed": true,
+      "port80_failure": true,
+      "empty_header": false,
+      "stalled_breach": false,
+      "skipped_http": false
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/KX-02-t13/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 104,
+      "no_parsed_clienthello": 3,
+      "total": 107,
+      "without_tls13_offer": 50
+    },
+    "length_checks": {
+      "sslv2_format": 2,
+      "tls_format": 106
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 107,
+      "clienthellos": 106,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 7,
+        "TCP/443": 1180,
+        "TCP/80": 4
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 2,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 11,
+      "stderr": [
+        "HTTP header was repeatedly zero."
+      ],
+      "completed": true,
+      "port80_failure": true,
+      "empty_header": true,
+      "stalled_breach": true,
+      "skipped_http": false
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/KX-02-t13/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 104,
+      "no_parsed_clienthello": 3,
+      "total": 107,
+      "without_tls13_offer": 50
+    },
+    "length_checks": {
+      "sslv2_format": 2,
+      "tls_format": 106
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 107,
+      "clienthellos": 106,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 7,
+        "TCP/443": 1181,
+        "TCP/80": 4
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 2,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 11,
+      "stderr": [
+        "HTTP header was repeatedly zero."
+      ],
+      "completed": true,
+      "port80_failure": true,
+      "empty_header": true,
+      "stalled_breach": true,
+      "skipped_http": false
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/KX-02-t13/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 104,
+      "no_parsed_clienthello": 3,
+      "total": 107,
+      "without_tls13_offer": 50
+    },
+    "length_checks": {
+      "sslv2_format": 2,
+      "tls_format": 106
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 107,
+      "clienthellos": 106,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 7,
+        "TCP/443": 1182,
+        "TCP/80": 4
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 2,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 11,
+      "stderr": [
+        "HTTP header was repeatedly zero."
+      ],
+      "completed": true,
+      "port80_failure": true,
+      "empty_header": true,
+      "stalled_breach": true,
+      "skipped_http": false
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/KX-02/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 162,
+      "no_parsed_clienthello": 2,
+      "total": 164,
+      "without_tls13_offer": 110
+    },
+    "length_checks": {
+      "sslv2_format": 1,
+      "tls_format": 164
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 164,
+      "clienthellos": 164,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 7,
+        "TCP/443": 1865,
+        "TCP/80": 4
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 2,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [],
+      "completed": true,
+      "port80_failure": true,
+      "empty_header": false,
+      "stalled_breach": false,
+      "skipped_http": false
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/KX-02/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 162,
+      "no_parsed_clienthello": 2,
+      "total": 164,
+      "without_tls13_offer": 110
+    },
+    "length_checks": {
+      "sslv2_format": 1,
+      "tls_format": 164
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 164,
+      "clienthellos": 164,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 7,
+        "TCP/443": 1863,
+        "TCP/80": 4
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 2,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [],
+      "completed": true,
+      "port80_failure": true,
+      "empty_header": false,
+      "stalled_breach": false,
+      "skipped_http": false
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/KX-02/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 162,
+      "no_parsed_clienthello": 2,
+      "total": 164,
+      "without_tls13_offer": 110
+    },
+    "length_checks": {
+      "sslv2_format": 1,
+      "tls_format": 164
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 164,
+      "clienthellos": 164,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 7,
+        "TCP/443": 1864,
+        "TCP/80": 4
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 2,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [],
+      "completed": true,
+      "port80_failure": true,
+      "empty_header": false,
+      "stalled_breach": false,
+      "skipped_http": false
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/KX-03/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 162,
+      "no_parsed_clienthello": 2,
+      "total": 164,
+      "without_tls13_offer": 110
+    },
+    "length_checks": {
+      "sslv2_format": 1,
+      "tls_format": 164
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 164,
+      "clienthellos": 164,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 7,
+        "TCP/443": 1858,
+        "TCP/80": 4
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 2,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [],
+      "completed": true,
+      "port80_failure": true,
+      "empty_header": false,
+      "stalled_breach": false,
+      "skipped_http": false
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/KX-03/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 162,
+      "no_parsed_clienthello": 2,
+      "total": 164,
+      "without_tls13_offer": 110
+    },
+    "length_checks": {
+      "sslv2_format": 1,
+      "tls_format": 164
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 164,
+      "clienthellos": 164,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 7,
+        "TCP/443": 1861,
+        "TCP/80": 4
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 2,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [],
+      "completed": true,
+      "port80_failure": true,
+      "empty_header": false,
+      "stalled_breach": false,
+      "skipped_http": false
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/KX-03/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 162,
+      "no_parsed_clienthello": 2,
+      "total": 164,
+      "without_tls13_offer": 110
+    },
+    "length_checks": {
+      "sslv2_format": 1,
+      "tls_format": 164
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 164,
+      "clienthellos": 164,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 7,
+        "TCP/443": 1864,
+        "TCP/80": 4
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 2,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [],
+      "completed": true,
+      "port80_failure": true,
+      "empty_header": false,
+      "stalled_breach": false,
+      "skipped_http": false
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/KX-03a/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 162,
+      "no_parsed_clienthello": 2,
+      "total": 164,
+      "without_tls13_offer": 110
+    },
+    "length_checks": {
+      "sslv2_format": 1,
+      "tls_format": 164
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 164,
+      "clienthellos": 164,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 7,
+        "TCP/443": 1861,
+        "TCP/80": 4
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 2,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [],
+      "completed": true,
+      "port80_failure": true,
+      "empty_header": false,
+      "stalled_breach": false,
+      "skipped_http": false
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/KX-03a/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 162,
+      "no_parsed_clienthello": 2,
+      "total": 164,
+      "without_tls13_offer": 110
+    },
+    "length_checks": {
+      "sslv2_format": 1,
+      "tls_format": 164
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 164,
+      "clienthellos": 164,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 7,
+        "TCP/443": 1864,
+        "TCP/80": 4
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 2,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [],
+      "completed": true,
+      "port80_failure": true,
+      "empty_header": false,
+      "stalled_breach": false,
+      "skipped_http": false
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/KX-03a/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 162,
+      "no_parsed_clienthello": 2,
+      "total": 164,
+      "without_tls13_offer": 110
+    },
+    "length_checks": {
+      "sslv2_format": 1,
+      "tls_format": 164
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 164,
+      "clienthellos": 164,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 7,
+        "TCP/443": 1865,
+        "TCP/80": 4
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 2,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [],
+      "completed": true,
+      "port80_failure": true,
+      "empty_header": false,
+      "stalled_breach": false,
+      "skipped_http": false
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/KX-04/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 96,
+      "no_parsed_clienthello": 3,
+      "total": 99,
+      "without_tls13_offer": 46
+    },
+    "length_checks": {
+      "sslv2_format": 2,
+      "tls_format": 109
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 99,
+      "clienthellos": 109,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 3,
+        "TCP/443": 1153
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 1,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 7,
+      "stderr": [
+        "Client problem: We need openssl supporting TLS 1.3. We can't continue with \"server defaults\" as we cannot retrieve the certificate."
+      ],
+      "completed": true,
+      "port80_failure": false,
+      "empty_header": false,
+      "stalled_breach": false,
+      "skipped_http": true
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/KX-04/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 96,
+      "no_parsed_clienthello": 3,
+      "total": 99,
+      "without_tls13_offer": 46
+    },
+    "length_checks": {
+      "sslv2_format": 2,
+      "tls_format": 109
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 99,
+      "clienthellos": 109,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 3,
+        "TCP/443": 1155
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 1,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 7,
+      "stderr": [
+        "Client problem: We need openssl supporting TLS 1.3. We can't continue with \"server defaults\" as we cannot retrieve the certificate."
+      ],
+      "completed": true,
+      "port80_failure": false,
+      "empty_header": false,
+      "stalled_breach": false,
+      "skipped_http": true
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/KX-04/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 96,
+      "no_parsed_clienthello": 3,
+      "total": 99,
+      "without_tls13_offer": 46
+    },
+    "length_checks": {
+      "sslv2_format": 2,
+      "tls_format": 109
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 99,
+      "clienthellos": 109,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 3,
+        "TCP/443": 1151
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 1,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 7,
+      "stderr": [
+        "Client problem: We need openssl supporting TLS 1.3. We can't continue with \"server defaults\" as we cannot retrieve the certificate."
+      ],
+      "completed": true,
+      "port80_failure": false,
+      "empty_header": false,
+      "stalled_breach": false,
+      "skipped_http": true
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/KX-05/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 162,
+      "no_parsed_clienthello": 2,
+      "total": 164,
+      "without_tls13_offer": 110
+    },
+    "length_checks": {
+      "sslv2_format": 1,
+      "tls_format": 164
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 164,
+      "clienthellos": 164,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 7,
+        "TCP/443": 1864,
+        "TCP/80": 4
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 2,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [],
+      "completed": true,
+      "port80_failure": true,
+      "empty_header": false,
+      "stalled_breach": false,
+      "skipped_http": false
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/KX-05/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 162,
+      "no_parsed_clienthello": 2,
+      "total": 164,
+      "without_tls13_offer": 110
+    },
+    "length_checks": {
+      "sslv2_format": 1,
+      "tls_format": 164
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 164,
+      "clienthellos": 164,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 7,
+        "TCP/443": 1867,
+        "TCP/80": 4
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 2,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [],
+      "completed": true,
+      "port80_failure": true,
+      "empty_header": false,
+      "stalled_breach": false,
+      "skipped_http": false
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/KX-05/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 162,
+      "no_parsed_clienthello": 2,
+      "total": 164,
+      "without_tls13_offer": 110
+    },
+    "length_checks": {
+      "sslv2_format": 1,
+      "tls_format": 164
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 164,
+      "clienthellos": 164,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 7,
+        "TCP/443": 1870,
+        "TCP/80": 4
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 2,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [],
+      "completed": true,
+      "port80_failure": true,
+      "empty_header": false,
+      "stalled_breach": false,
+      "skipped_http": false
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/PV-01/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 122,
+      "no_parsed_clienthello": 2,
+      "total": 124,
+      "without_tls13_offer": 96
+    },
+    "length_checks": {
+      "sslv2_format": 1,
+      "tls_format": 122
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 124,
+      "clienthellos": 122,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 7,
+        "TCP/443": 1376,
+        "TCP/80": 4
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 2,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [],
+      "completed": true,
+      "port80_failure": true,
+      "empty_header": false,
+      "stalled_breach": false,
+      "skipped_http": false
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/PV-01/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 122,
+      "no_parsed_clienthello": 2,
+      "total": 124,
+      "without_tls13_offer": 96
+    },
+    "length_checks": {
+      "sslv2_format": 1,
+      "tls_format": 122
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 124,
+      "clienthellos": 122,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 7,
+        "TCP/443": 1376,
+        "TCP/80": 4
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 2,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [],
+      "completed": true,
+      "port80_failure": true,
+      "empty_header": false,
+      "stalled_breach": false,
+      "skipped_http": false
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/PV-01/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 122,
+      "no_parsed_clienthello": 2,
+      "total": 124,
+      "without_tls13_offer": 96
+    },
+    "length_checks": {
+      "sslv2_format": 1,
+      "tls_format": 122
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 124,
+      "clienthellos": 122,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 7,
+        "TCP/443": 1379,
+        "TCP/80": 4
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 2,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 1,
+      "stderr": [],
+      "completed": true,
+      "port80_failure": true,
+      "empty_header": false,
+      "stalled_breach": false,
+      "skipped_http": false
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/RT-01/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 104,
+      "no_parsed_clienthello": 3,
+      "total": 107,
+      "without_tls13_offer": 50
+    },
+    "length_checks": {
+      "sslv2_format": 2,
+      "tls_format": 118
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 107,
+      "clienthellos": 118,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 7,
+        "TCP/443": 1252,
+        "TCP/80": 4
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 2,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 11,
+      "stderr": [
+        "HTTP header was repeatedly zero."
+      ],
+      "completed": true,
+      "port80_failure": true,
+      "empty_header": true,
+      "stalled_breach": true,
+      "skipped_http": false
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/RT-01/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 104,
+      "no_parsed_clienthello": 3,
+      "total": 107,
+      "without_tls13_offer": 50
+    },
+    "length_checks": {
+      "sslv2_format": 2,
+      "tls_format": 118
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 107,
+      "clienthellos": 118,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 7,
+        "TCP/443": 1254,
+        "TCP/80": 4
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 2,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 11,
+      "stderr": [
+        "HTTP header was repeatedly zero."
+      ],
+      "completed": true,
+      "port80_failure": true,
+      "empty_header": true,
+      "stalled_breach": true,
+      "skipped_http": false
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/RT-01/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 104,
+      "no_parsed_clienthello": 3,
+      "total": 107,
+      "without_tls13_offer": 50
+    },
+    "length_checks": {
+      "sslv2_format": 2,
+      "tls_format": 118
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 107,
+      "clienthellos": 118,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 7,
+        "TCP/443": 1255,
+        "TCP/80": 4
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 2,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 11,
+      "stderr": [
+        "HTTP header was repeatedly zero."
+      ],
+      "completed": true,
+      "port80_failure": true,
+      "empty_header": true,
+      "stalled_breach": true,
+      "skipped_http": false
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/RT-02/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 104,
+      "no_parsed_clienthello": 3,
+      "total": 107,
+      "without_tls13_offer": 50
+    },
+    "length_checks": {
+      "sslv2_format": 2,
+      "tls_format": 122
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 107,
+      "clienthellos": 122,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 7,
+        "TCP/443": 1280,
+        "TCP/80": 4
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 2,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 11,
+      "stderr": [
+        "HTTP header was repeatedly zero."
+      ],
+      "completed": true,
+      "port80_failure": true,
+      "empty_header": true,
+      "stalled_breach": true,
+      "skipped_http": false
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/RT-02/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 104,
+      "no_parsed_clienthello": 3,
+      "total": 107,
+      "without_tls13_offer": 50
+    },
+    "length_checks": {
+      "sslv2_format": 2,
+      "tls_format": 122
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 107,
+      "clienthellos": 122,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 7,
+        "TCP/443": 1275,
+        "TCP/80": 4
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 2,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 11,
+      "stderr": [
+        "HTTP header was repeatedly zero."
+      ],
+      "completed": true,
+      "port80_failure": true,
+      "empty_header": true,
+      "stalled_breach": true,
+      "skipped_http": false
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/RT-02/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 104,
+      "no_parsed_clienthello": 3,
+      "total": 107,
+      "without_tls13_offer": 50
+    },
+    "length_checks": {
+      "sslv2_format": 2,
+      "tls_format": 122
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 107,
+      "clienthellos": 122,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 7,
+        "TCP/443": 1278,
+        "TCP/80": 4
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 2,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 11,
+      "stderr": [
+        "HTTP header was repeatedly zero."
+      ],
+      "completed": true,
+      "port80_failure": true,
+      "empty_header": true,
+      "stalled_breach": true,
+      "skipped_http": false
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/RT-03-cve/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 109,
+      "no_parsed_clienthello": 3,
+      "total": 112,
+      "without_tls13_offer": 50
+    },
+    "length_checks": {
+      "sslv2_format": 2,
+      "tls_format": 110
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 112,
+      "clienthellos": 110,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 7,
+        "TCP/443": 1231,
+        "TCP/80": 4
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 2,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 11,
+      "stderr": [
+        "HTTP header was repeatedly zero due to missing X25519/X448 curves."
+      ],
+      "completed": true,
+      "port80_failure": true,
+      "empty_header": true,
+      "stalled_breach": true,
+      "skipped_http": false
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/RT-03-cve/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 109,
+      "no_parsed_clienthello": 3,
+      "total": 112,
+      "without_tls13_offer": 50
+    },
+    "length_checks": {
+      "sslv2_format": 2,
+      "tls_format": 110
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 112,
+      "clienthellos": 110,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 7,
+        "TCP/443": 1232,
+        "TCP/80": 4
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 2,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 11,
+      "stderr": [
+        "HTTP header was repeatedly zero due to missing X25519/X448 curves."
+      ],
+      "completed": true,
+      "port80_failure": true,
+      "empty_header": true,
+      "stalled_breach": true,
+      "skipped_http": false
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/RT-03-cve/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 109,
+      "no_parsed_clienthello": 3,
+      "total": 112,
+      "without_tls13_offer": 50
+    },
+    "length_checks": {
+      "sslv2_format": 2,
+      "tls_format": 110
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 112,
+      "clienthellos": 110,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 7,
+        "TCP/443": 1230,
+        "TCP/80": 4
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 2,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 11,
+      "stderr": [
+        "HTTP header was repeatedly zero due to missing X25519/X448 curves."
+      ],
+      "completed": true,
+      "port80_failure": true,
+      "empty_header": true,
+      "stalled_breach": true,
+      "skipped_http": false
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/RT-03-fixed/rep1": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 109,
+      "no_parsed_clienthello": 3,
+      "total": 112,
+      "without_tls13_offer": 50
+    },
+    "length_checks": {
+      "sslv2_format": 2,
+      "tls_format": 123
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 112,
+      "clienthellos": 123,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 7,
+        "TCP/443": 1312,
+        "TCP/80": 4
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 2,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 11,
+      "stderr": [
+        "HTTP header was repeatedly zero due to missing X25519/X448 curves."
+      ],
+      "completed": true,
+      "port80_failure": true,
+      "empty_header": true,
+      "stalled_breach": true,
+      "skipped_http": false
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/RT-03-fixed/rep2": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 109,
+      "no_parsed_clienthello": 3,
+      "total": 112,
+      "without_tls13_offer": 50
+    },
+    "length_checks": {
+      "sslv2_format": 2,
+      "tls_format": 123
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 112,
+      "clienthellos": 123,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 7,
+        "TCP/443": 1307,
+        "TCP/80": 4
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 2,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 11,
+      "stderr": [
+        "HTTP header was repeatedly zero due to missing X25519/X448 curves."
+      ],
+      "completed": true,
+      "port80_failure": true,
+      "empty_header": true,
+      "stalled_breach": true,
+      "skipped_http": false
+    }
+  },
+  "testssl.sh@3.3dev-8ec2dc23a0d9/RT-03-fixed/rep3": {
+    "connections": {
+      "eligible_P1": 0,
+      "exact_P1_offer": 0,
+      "listed": 109,
+      "no_parsed_clienthello": 3,
+      "total": 112,
+      "without_tls13_offer": 50
+    },
+    "length_checks": {
+      "sslv2_format": 2,
+      "tls_format": 123
+    },
+    "exceptions": [],
+    "tshark": {
+      "streams": 112,
+      "clienthellos": 123,
+      "clienthello_expert": {},
+      "malformed_frames": []
+    },
+    "sidecar": {
+      "packet_counts": {
+        "UDP/443": 7,
+        "TCP/443": 1306,
+        "TCP/80": 4
+      },
+      "outside_lab_ipv4_packets": 0
+    },
+    "quic": {
+      "clienthellos": 2,
+      "exceptions": []
+    },
+    "exit": {
+      "exit_code": 11,
+      "stderr": [
+        "HTTP header was repeatedly zero due to missing X25519/X448 curves."
+      ],
+      "completed": true,
+      "port80_failure": true,
+      "empty_header": true,
+      "stalled_breach": true,
+      "skipped_http": false
+    }
+  }
+}

@@ -1,0 +1,8366 @@
+[
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-01",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "classical",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-01",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-01",
+    "policy": "lenient",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "not_applicable",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-01",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-01",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "classical",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-01",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-01",
+    "policy": "strict",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "not_applicable",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-01",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-02",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "hybrid",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-02",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-02",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-02",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-02",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "hybrid",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-02",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-02",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-02",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-02-t13",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "hybrid",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-02-t13",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-02-t13",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-02-t13",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-02-t13",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "hybrid",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-02-t13",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-02-t13",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-02-t13",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-03",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "classical",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-03",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-03",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "ca-file",
+    "before": {
+      "answer": "no",
+      "status": "wrong"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-03",
+    "policy": "lenient",
+    "question": "retry_behaviour",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "ca-file",
+    "before": {
+      "answer": "not_applicable",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-03",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-03",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-03",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "ca-file",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-03",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "classical",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-03",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-03",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "ca-file",
+    "before": {
+      "answer": "no",
+      "status": "wrong"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-03",
+    "policy": "strict",
+    "question": "retry_behaviour",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "ca-file",
+    "before": {
+      "answer": "not_applicable",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-03",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-03",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-03",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "ca-file",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-03a",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "hybrid",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-03a",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-03a",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-03a",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-03a",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "hybrid",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-03a",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-03a",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-03a",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-04",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "hybrid",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-04",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-04",
+    "policy": "lenient",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "retries_to_hybrid",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-04",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-04",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-04",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "hybrid",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-04",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-04",
+    "policy": "strict",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "retries_to_hybrid",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-04",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-04",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-05",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "classical",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-05",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "ca-file",
+    "before": {
+      "answer": "no",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-05",
+    "policy": "lenient",
+    "question": "pq_pure_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-05",
+    "policy": "lenient",
+    "question": "pq_pure_supported",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "ca-file",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-05",
+    "policy": "lenient",
+    "question": "retry_behaviour",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "ca-file",
+    "before": {
+      "answer": "not_applicable",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-05",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-05",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-05",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "ca-file",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-05",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "classical",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-05",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "ca-file",
+    "before": {
+      "answer": "no",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-05",
+    "policy": "strict",
+    "question": "pq_pure_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-05",
+    "policy": "strict",
+    "question": "pq_pure_supported",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "ca-file",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-05",
+    "policy": "strict",
+    "question": "retry_behaviour",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "ca-file",
+    "before": {
+      "answer": "not_applicable",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-05",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-05",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "KX-05",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "ca-file",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "PV-01",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "classical",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "PV-01",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "PV-01",
+    "policy": "lenient",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "not_applicable",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "PV-01",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "PV-01",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "PV-01",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "classical",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "PV-01",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "PV-01",
+    "policy": "strict",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "not_applicable",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "PV-01",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "PV-01",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-01",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "hybrid",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-01",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-01",
+    "policy": "lenient",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "retries_to_hybrid",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-01",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-01",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-01",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "hybrid",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-01",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-01",
+    "policy": "strict",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "retries_to_hybrid",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-01",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-01",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-02",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "classical",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-02",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-02",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "ca-file",
+    "before": {
+      "answer": "no",
+      "status": "wrong"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-02",
+    "policy": "lenient",
+    "question": "retry_behaviour",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "ca-file",
+    "before": {
+      "answer": "not_applicable",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-02",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-02",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-02",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "ca-file",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-02",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "classical",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-02",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-02",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "ca-file",
+    "before": {
+      "answer": "no",
+      "status": "wrong"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-02",
+    "policy": "strict",
+    "question": "retry_behaviour",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "ca-file",
+    "before": {
+      "answer": "not_applicable",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-02",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-02",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-02",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "ca-file",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-03-cve",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "hybrid",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-03-cve",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-03-cve",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-03-cve",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-03-cve",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "hybrid",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-03-cve",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-03-cve",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-03-cve",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-03-fixed",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "hybrid",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-03-fixed",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-03-fixed",
+    "policy": "lenient",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "retries_to_hybrid",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-03-fixed",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-03-fixed",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-03-fixed",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "hybrid",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-03-fixed",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-03-fixed",
+    "policy": "strict",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "retries_to_hybrid",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-03-fixed",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "endpoint": "RT-03-fixed",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-01",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "classical",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-01",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-01",
+    "policy": "lenient",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "not_applicable",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-01",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-01",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "classical",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-01",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-01",
+    "policy": "strict",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "not_applicable",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-01",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-02",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "hybrid",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-02",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-02",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-02",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-02",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "hybrid",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-02",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-02",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-02",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-02-t13",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "hybrid",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-02-t13",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-02-t13",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-02-t13",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-02-t13",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "hybrid",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-02-t13",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-02-t13",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-02-t13",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-03",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "classical",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-03",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-03",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "wrong"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-03",
+    "policy": "lenient",
+    "question": "retry_behaviour",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "not_applicable",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-03",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-03",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-03",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-03",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "classical",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-03",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-03",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "wrong"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-03",
+    "policy": "strict",
+    "question": "retry_behaviour",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "not_applicable",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-03",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-03",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-03",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-03a",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "hybrid",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-03a",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-03a",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-03a",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-03a",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "hybrid",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-03a",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-03a",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-03a",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "hybrid",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "lenient",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "retries_to_hybrid",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "hybrid",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "strict",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "retries_to_hybrid",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-05",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "classical",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-05",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-05",
+    "policy": "lenient",
+    "question": "pq_pure_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-05",
+    "policy": "lenient",
+    "question": "pq_pure_supported",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-05",
+    "policy": "lenient",
+    "question": "retry_behaviour",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "not_applicable",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-05",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-05",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-05",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-05",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "classical",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-05",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-05",
+    "policy": "strict",
+    "question": "pq_pure_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-05",
+    "policy": "strict",
+    "question": "pq_pure_supported",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-05",
+    "policy": "strict",
+    "question": "retry_behaviour",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "not_applicable",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-05",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-05",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "KX-05",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "PV-01",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "classical",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "PV-01",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "PV-01",
+    "policy": "lenient",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "not_applicable",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "PV-01",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "PV-01",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "PV-01",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "classical",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "PV-01",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "PV-01",
+    "policy": "strict",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "not_applicable",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "PV-01",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "PV-01",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-01",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "hybrid",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-01",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-01",
+    "policy": "lenient",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "retries_to_hybrid",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-01",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-01",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-01",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "hybrid",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-01",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-01",
+    "policy": "strict",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "retries_to_hybrid",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-01",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-01",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-02",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "classical",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-02",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-02",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "wrong"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-02",
+    "policy": "lenient",
+    "question": "retry_behaviour",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "not_applicable",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-02",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-02",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-02",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-02",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "classical",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-02",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-02",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "wrong"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-02",
+    "policy": "strict",
+    "question": "retry_behaviour",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "not_applicable",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-02",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-02",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-02",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "pqaudit_030",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-03-cve",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "hybrid",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-03-cve",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-03-cve",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-03-cve",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-03-cve",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "hybrid",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-03-cve",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-03-cve",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-03-cve",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-03-fixed",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "hybrid",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-03-fixed",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-03-fixed",
+    "policy": "lenient",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "retries_to_hybrid",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-03-fixed",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-03-fixed",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-03-fixed",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "hybrid",
+      "status": "unlinked"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-03-fixed",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-03-fixed",
+    "policy": "strict",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "retries_to_hybrid",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-03-fixed",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "descriptive_only"
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "endpoint": "RT-03-fixed",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-01",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-01",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-01",
+    "policy": "lenient",
+    "question": "pq_pure_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-01",
+    "policy": "lenient",
+    "question": "pq_pure_supported",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-01",
+    "policy": "lenient",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "not_applicable",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-01",
+    "policy": "lenient",
+    "question": "retry_behaviour",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "not_applicable",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-02",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-02",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "newer_versions",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-02",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-02",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-02",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-02",
+    "policy": "lenient",
+    "question": "pq_pure_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-02",
+    "policy": "lenient",
+    "question": "pq_pure_supported",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-02",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-02",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "newer_versions",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-02",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-02",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "wrong"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-02",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "wrong"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-02",
+    "policy": "strict",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "not_applicable",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-02",
+    "policy": "strict",
+    "question": "retry_behaviour",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "not_applicable",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-02-t13",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-02-t13",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "newer_versions",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-02-t13",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-02-t13",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-02-t13",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-02-t13",
+    "policy": "lenient",
+    "question": "pq_pure_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-02-t13",
+    "policy": "lenient",
+    "question": "pq_pure_supported",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-02-t13",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-02-t13",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "newer_versions",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-02-t13",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-02-t13",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "wrong"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-02-t13",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "wrong"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-02-t13",
+    "policy": "strict",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "not_applicable",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-02-t13",
+    "policy": "strict",
+    "question": "retry_behaviour",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "not_applicable",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-03",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-03",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-03",
+    "policy": "lenient",
+    "question": "pq_pure_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-03",
+    "policy": "lenient",
+    "question": "pq_pure_supported",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-03",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "wrong"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-03",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "wrong"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-03",
+    "policy": "strict",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "not_applicable",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-03",
+    "policy": "strict",
+    "question": "retry_behaviour",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "not_applicable",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-03a",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-03a",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "newer_versions",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-03a",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-03a",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-03a",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-03a",
+    "policy": "lenient",
+    "question": "pq_pure_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-03a",
+    "policy": "lenient",
+    "question": "pq_pure_supported",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-03a",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-03a",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "newer_versions",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-03a",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-03a",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "wrong"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-03a",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "wrong"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-03a",
+    "policy": "strict",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "not_applicable",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-03a",
+    "policy": "strict",
+    "question": "retry_behaviour",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "not_applicable",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "newer_versions",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "lenient",
+    "question": "pq_pure_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "lenient",
+    "question": "pq_pure_supported",
+    "baseline": "newer_versions",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "lenient",
+    "question": "pq_pure_supported",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "newer_versions",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "newer_versions",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "newer_versions",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "strict",
+    "question": "pq_pure_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "strict",
+    "question": "pq_pure_supported",
+    "baseline": "newer_versions",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "strict",
+    "question": "pq_pure_supported",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "newer_versions",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "newer_versions",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-05",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-05",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-05",
+    "policy": "lenient",
+    "question": "pq_pure_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-05",
+    "policy": "lenient",
+    "question": "pq_pure_supported",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-05",
+    "policy": "lenient",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "not_applicable",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-05",
+    "policy": "lenient",
+    "question": "retry_behaviour",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "not_applicable",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-05",
+    "policy": "strict",
+    "question": "pq_pure_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "wrong"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "KX-05",
+    "policy": "strict",
+    "question": "pq_pure_supported",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "wrong"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "PV-01",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "PV-01",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "PV-01",
+    "policy": "lenient",
+    "question": "pq_pure_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "PV-01",
+    "policy": "lenient",
+    "question": "pq_pure_supported",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "PV-01",
+    "policy": "lenient",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "not_applicable",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "PV-01",
+    "policy": "lenient",
+    "question": "retry_behaviour",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "not_applicable",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-01",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-01",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "newer_versions",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-01",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-01",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-01",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-01",
+    "policy": "lenient",
+    "question": "pq_pure_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-01",
+    "policy": "lenient",
+    "question": "pq_pure_supported",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-01",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-01",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "newer_versions",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-01",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-01",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "wrong"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-01",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "wrong"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-01",
+    "policy": "strict",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "not_applicable",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-01",
+    "policy": "strict",
+    "question": "retry_behaviour",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "not_applicable",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-02",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-02",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-02",
+    "policy": "lenient",
+    "question": "pq_pure_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-02",
+    "policy": "lenient",
+    "question": "pq_pure_supported",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-02",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "wrong"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-02",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "wrong"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-02",
+    "policy": "strict",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "not_applicable",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-02",
+    "policy": "strict",
+    "question": "retry_behaviour",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "not_applicable",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-03-cve",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-03-cve",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "newer_versions",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-03-cve",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-03-cve",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-03-cve",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-03-cve",
+    "policy": "lenient",
+    "question": "pq_pure_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-03-cve",
+    "policy": "lenient",
+    "question": "pq_pure_supported",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-03-cve",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-03-cve",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "newer_versions",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-03-cve",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-03-cve",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "wrong"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-03-cve",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "wrong"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-03-cve",
+    "policy": "strict",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "not_applicable",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-03-cve",
+    "policy": "strict",
+    "question": "retry_behaviour",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "not_applicable",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-03-fixed",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-03-fixed",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "newer_versions",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-03-fixed",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-03-fixed",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-03-fixed",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-03-fixed",
+    "policy": "lenient",
+    "question": "pq_pure_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-03-fixed",
+    "policy": "lenient",
+    "question": "pq_pure_supported",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "unknown",
+      "status": "abstained"
+    },
+    "after": {
+      "answer": "no",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-03-fixed",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-03-fixed",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "newer_versions",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-03-fixed",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-03-fixed",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "wrong"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-03-fixed",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "wrong"
+    },
+    "after": {
+      "answer": "yes",
+      "status": "correct"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-03-fixed",
+    "policy": "strict",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "not_applicable",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "endpoint": "RT-03-fixed",
+    "policy": "strict",
+    "question": "retry_behaviour",
+    "baseline": "sslyze_631",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "not_applicable",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-01",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-01",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-01",
+    "policy": "lenient",
+    "question": "pq_pure_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-01",
+    "policy": "lenient",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "not_applicable",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-01",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-01",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-01",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-01",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-01",
+    "policy": "strict",
+    "question": "pq_pure_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-01",
+    "policy": "strict",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "not_applicable",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-01",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-01",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-02",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-02",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-02",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-02",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-02",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-02",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-02",
+    "policy": "strict",
+    "question": "pq_pure_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-02",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-02",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-02-t13",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-02-t13",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-02-t13",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-02-t13",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-02-t13",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-02-t13",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-02-t13",
+    "policy": "strict",
+    "question": "pq_pure_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-02-t13",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-02-t13",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-03",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-03",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-03",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-03",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-03",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-03",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-03",
+    "policy": "strict",
+    "question": "pq_pure_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-03",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-03",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-03a",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-03a",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-03a",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-03a",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-03a",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-03a",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-03a",
+    "policy": "strict",
+    "question": "pq_pure_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-03a",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-03a",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "strict",
+    "question": "pq_pure_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-04",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-05",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-05",
+    "policy": "lenient",
+    "question": "pq_pure_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-05",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-05",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-05",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-05",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-05",
+    "policy": "strict",
+    "question": "pq_pure_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-05",
+    "policy": "strict",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "not_applicable",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-05",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "KX-05",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "PV-01",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "fail",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "PV-01",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "PV-01",
+    "policy": "lenient",
+    "question": "pq_pure_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "PV-01",
+    "policy": "lenient",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "not_applicable",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "PV-01",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "PV-01",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "PV-01",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "fail",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "PV-01",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "PV-01",
+    "policy": "strict",
+    "question": "pq_pure_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "PV-01",
+    "policy": "strict",
+    "question": "retry_behaviour",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "not_applicable",
+      "status": "derived"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "derived"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "PV-01",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "PV-01",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "RT-01",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "RT-01",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "RT-01",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "RT-01",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "RT-01",
+    "policy": "strict",
+    "question": "pq_pure_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "RT-01",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "RT-01",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "RT-03-cve",
+    "policy": "lenient",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "RT-03-cve",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "RT-03-cve",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "RT-03-cve",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "RT-03-cve",
+    "policy": "strict",
+    "question": "browser_like_outcome",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "classical",
+      "status": "unlinked"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "RT-03-cve",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "RT-03-cve",
+    "policy": "strict",
+    "question": "pq_pure_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "RT-03-cve",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "RT-03-cve",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "RT-03-fixed",
+    "policy": "lenient",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "RT-03-fixed",
+    "policy": "lenient",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "RT-03-fixed",
+    "policy": "lenient",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "RT-03-fixed",
+    "policy": "strict",
+    "question": "hybrid_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "RT-03-fixed",
+    "policy": "strict",
+    "question": "pq_pure_supported",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "RT-03-fixed",
+    "policy": "strict",
+    "question": "tls12_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "no",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "endpoint": "RT-03-fixed",
+    "policy": "strict",
+    "question": "tls13_handshake_succeeds",
+    "baseline": "primary",
+    "baseline_configuration": "default",
+    "before": {
+      "answer": "yes",
+      "status": "correct"
+    },
+    "after": {
+      "answer": "unknown",
+      "status": "abstained"
+    }
+  }
+]

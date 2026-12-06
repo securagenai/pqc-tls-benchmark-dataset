@@ -48,7 +48,7 @@ class CitationIdentityTests(unittest.TestCase):
         self.assertIn(f'repository-code: "{repository}"', citation)
         self.assertIn(f'doi: "{doi}"', citation)
         self.assertNotIn('reserved', citation)
-        self.assertIn('version: "v1.0.2"', citation)
+        self.assertIn('version: "1.1.0"', citation)
         for name in ('README.md', 'DATASET_CARD.md', 'NOTICE', 'docs/public_claims_trace.md'):
             text = (base / name).read_text()
             self.assertIn(repository, text)
@@ -66,5 +66,5 @@ class CitationIdentityTests(unittest.TestCase):
             text = (base / name).read_text()
             self.assertIn('https://zenodo.org/doi/10.5281/zenodo.24372079', text)
             self.assertIn('Download location: https://zenodo.org/doi/10.5281/zenodo.24372079 '
-                          '(latest version; the evidence archives are identical in every version). '
+                          '(latest version; use the archive digests recorded for each release). '
                           'Mirror: https://huggingface.co/datasets/securagenai/pqc-tls-benchmark-dataset.', text)

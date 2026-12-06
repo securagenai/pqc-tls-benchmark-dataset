@@ -22,6 +22,19 @@
       "members": 751,
       "mtime": 0,
       "owner": "0/0"
+    },
+    "release-versions-202612.tar.gz": {
+      "sha256": "2491dc614a6ad37e5bc283fb37e7b31c00f387d8e26b92c17805eff5c8ff2d96",
+      "size": 1171426,
+      "manifest": "docs/runs/release_versions_202612_SHA256SUMS",
+      "root": "release-versions-202612",
+      "install": false,
+      "members": 788,
+      "mtime": 0,
+      "owner": "0/0",
+      "replay_target": "replay-release",
+      "evidence": "decoded",
+      "manifest_sha256": "2cf389e7f7b73c8b826a7f49fa5176194403341f3ad3322e6158baf9d601f6d1"
     }
   },
   "private_original": {

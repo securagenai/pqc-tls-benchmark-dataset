@@ -12,7 +12,13 @@ def catalogue(root):
     archives={}
     for name in ('eval/evidence_archives.json','eval/supplementary_archives.json'):
         archives.update(json.loads((root/name).read_text())['archives'])
-    rows=data['lists'];seen=set()
+    rows=list(data['lists'])
+    for filename, record in archives.items():
+        if 'manifest_sha256' in record:
+            rows.append(dict(path=record['manifest'], list_sha256=record['manifest_sha256'],
+                             scope='archive', base='.', view='original', purpose='Checksums of decoded supplement members',
+                             archive=filename, archive_sha256=record['sha256'], archive_root=record['root']))
+    seen=set()
     for row in rows:
         for key in ('path','base','scope','purpose','view'):
             if not row.get(key):raise ValueError('Missing checksum context: '+key)

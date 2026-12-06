@@ -1,5 +1,50 @@
 # PQC TLS key-exchange regression dataset
 
+> **Latest version · 1.1.0**  
+> Release date: pending.  
+> This version adds December measurements for three TLS scanners and an offline replay from decoded evidence. The [concept DOI](https://zenodo.org/doi/10.5281/zenodo.24372079) always resolves to the latest version.
+
+## Versions and supplements
+
+| Acquisition or archive | Tools and versions | Date (UTC) | Offline replay |
+|---|---|---|---|
+| `Primary acquisition (s2b.tar.gz)` | sslscan 2.2.3, SSLyze 6.1.0, testssl.sh 3.2.5, pqaudit 0.2.0 | 2026-11-08 | `make replay` |
+| `s3_sslyze631.tar.gz` | SSLyze 6.3.1 | 2026-11-10 | `make replay` |
+| `s3_currency_scanners.tar.gz` | sslscan 2.2.3, testssl.sh 3.2.5, pqaudit 0.2.0 | 2026-11-10 | `make replay` |
+| `newer-versions-20261118-v3.tar.gz` | sslscan 2.2.4, SSLyze dev 5401672, testssl.sh 3.3dev 3edc351 | 2026-11-18 | `make replay-newer SOURCE="$SOURCE" OUT="$OUT"` |
+| `pqaudit-030-supplement.tar.gz` | pqaudit 0.3.0, default and lab-CA | 2026-11-21 | `make replay-newer SOURCE="$SOURCE/pqaudit-030-supplement.tar.gz" OUT="$OUT"` |
+| `release-versions-202612.tar.gz` | SSLyze 7.0.0, testssl.sh 3.3dev 8ec2dc23a0d9, pqaudit 0.4.0 default and lab-CA | 2026-12-06 | `make replay-release SOURCE="$SOURCE" OUT="$OUT"` |
+
+Set `SOURCE` to the local archive directory and `OUT` to a fresh directory for each replay. Run `make fetch-evidence SOURCE="$SOURCE"` before the primary and currency replays.
+
+### Results at a glance
+
+The four accuracy questions give 48 cells per configuration and acquisition. The table uses the primary exit rule and strict policy. Descriptive-only TLS 1.2 observations have their own column.
+
+| Tool | Version | Configuration | Acquisition (UTC) | Correct | Wrong | Abstained | Descriptive only |
+|---|---|---|---|---:|---:|---:|---:|
+| pqaudit | 0.2.0 | default | 2026-11-08 | 0 | 0 | 48 | 0 |
+| sslscan | 2.2.3 | default | 2026-11-08 | 48 | 0 | 0 | 0 |
+| SSLyze | 6.1.0 | default | 2026-11-08 | 35 | 9 | 4 | 0 |
+| testssl.sh | 3.2.5 | default | 2026-11-08 | 44 | 0 | 4 | 0 |
+| SSLyze | 6.3.1 | default | 2026-11-10 | 35 | 9 | 4 | 0 |
+| pqaudit | 0.2.0 | default | 2026-11-10 | 0 | 0 | 48 | 0 |
+| sslscan | 2.2.3 | default | 2026-11-10 | 48 | 0 | 0 | 0 |
+| testssl.sh | 3.2.5 | default | 2026-11-10 | 44 | 0 | 4 | 0 |
+| sslscan | 2.2.4 | default | 2026-11-18 | 48 | 0 | 0 | 0 |
+| SSLyze | dev 5401672 | default | 2026-11-18 | 44 | 0 | 4 | 0 |
+| testssl.sh | 3.3dev 3edc351 | default | 2026-11-18 | 0 | 0 | 48 | 0 |
+| pqaudit | 0.3.0 | lab-CA | 2026-11-21 | 18 | 2 | 16 | 12 |
+| pqaudit | 0.3.0 | default | 2026-11-21 | 18 | 2 | 16 | 12 |
+| pqaudit | 0.4.0 | lab-CA | 2026-12-06 | 23 | 0 | 13 | 12 |
+| pqaudit | 0.4.0 | default | 2026-12-06 | 23 | 0 | 13 | 12 |
+| SSLyze | 7.0.0 | default | 2026-12-06 | 48 | 0 | 0 | 0 |
+| testssl.sh | 3.3dev 8ec2dc23a0d9 | default | 2026-12-06 | 0 | 0 | 48 | 0 |
+
+The primary strict and lenient answers are in `eval/scores_B1/`. The earlier supplements are in `eval/newer_versions_20261118/` and `eval/pqaudit_030/`. All three December exit rules, both policies and per-repetition evidence are in `eval/release_versions_202612/supplementary_result.json`.
+
+[December supplement](docs/supplements/release-versions-202612.md) · [Results overview](docs/results_overview.md) · [Static results explorer](space/index.html)
+
 Evidence tags: [X] executed by the authors’ tooling; [V] verified from a primary source; [S] secondary or stated; [P] pending. Claim IDs link numbered claims to their evidence.
 
 Project code is licensed under Apache-2.0 and project data under CC BY 4.0, chosen by the authors. Third-party material retains its upstream terms. [S] [R01](docs/public_claims_trace.md#r01)
@@ -34,7 +79,7 @@ P3 is a retry probe: it elicits a HelloRetryRequest only where the server prefer
 
 Under the primary output mappings described below, sslscan 2.2.3 has no wrong scored answer across twelve lab endpoints and testssl.sh 3.2.5 has none across the eleven endpoints with retained scored output; unanswered and unscored questions are excluded. [X] [R25](docs/public_claims_trace.md#r25)
 
-In this lab, SSLyze 6.1.0 has nine strict-policy disagreements: ML-KEM groups omitted from its supported-curves list (counted as no under the strict policy, abstention under the lenient one), consistent with bundled OpenSSL 1.1.1w, which predates ML-KEM; version 6.3.1 gave identical answers. The request for ML-KEM discovery (issue #700) was open at our 15 November 2026 check; it was later closed with release 7.0.0 (29 November 2026), which adds a supported-groups check and was not evaluated. [S] [R26](docs/public_claims_trace.md#r26)
+In this lab, SSLyze 6.1.0 has nine strict-policy disagreements: ML-KEM groups omitted from its supported-curves list (counted as no under the strict policy, abstention under the lenient one), consistent with bundled OpenSSL 1.1.1w, which predates ML-KEM; version 6.3.1 gave identical answers. The request for ML-KEM discovery (issue #700) was open at our 15 November 2026 check; it was later closed with release 7.0.0 (29 November 2026), which adds a supported-groups check and was evaluated in the December supplement. [S] [R26](docs/public_claims_trace.md#r26)
 
 pqaudit 0.2.0 could not complete certificate validation against the lab’s private certificate authority and therefore produced no scorable answer on the four primary accuracy questions. [X] [R27](docs/public_claims_trace.md#r27)
 
@@ -72,7 +117,7 @@ The links into `runs/` in this paragraph are available after `make fetch-evidenc
 |---|---|---|
 | sslscan 2.2.3 | Upstream release 2.2.1 introduced PQ hybrid key-exchange group support. [V] [R50](docs/public_claims_trace.md#r50) | [Upstream](https://github.com/rbsec/sslscan/releases/tag/2.2.1) |
 | testssl.sh 3.2.5 | The pinned changelog documents six KEM checks; its output separates KEMs offered from elliptic curves. [V] [R51](docs/public_claims_trace.md#r51) | [Upstream](https://github.com/testssl/testssl.sh/blob/v3.2.5/CHANGELOG.md) |
-| SSLyze 6.1.0 / 6.3.1 | No ML-KEM support claim was found in the two pinned READMEs; the ML-KEM discovery request (issue #700) was open at our 15 November 2026 check and was later closed with release 7.0.0 (29 November 2026), which was not evaluated. [V] [R52](docs/public_claims_trace.md#r52) | [Upstream](https://github.com/nabla-c0d3/sslyze/issues/700) |
+| SSLyze 6.1.0 / 6.3.1 | No ML-KEM support claim was found in the two pinned READMEs; the ML-KEM discovery request (issue #700) was open at our 15 November 2026 check and was later closed with release 7.0.0 (29 November 2026), which was evaluated in the December supplement. [V] [R52](docs/public_claims_trace.md#r52) | [Upstream](https://github.com/nabla-c0d3/sslyze/issues/700) |
 | pqaudit 0.2.0 | The pinned README presents a PQC-specific readiness scanner, including hybrid/pure offers and HRR reporting. [V] [R53](docs/public_claims_trace.md#r53) | [Upstream](https://github.com/YasogaN/pqaudit/blob/v0.2.0/README.md) |
 
 ## Offline quick start
@@ -80,7 +125,7 @@ The links into `runs/` in this paragraph are available after `make fetch-evidenc
 The offline quick start was tested on Linux with CPython 3.12.3 and tshark 4.2.2; it requires Python 3.11 or later, make, sh, bash, awk and the coreutils commands cat, chmod, dirname, mkdir and sha256sum, plus writable temporary/destination space and local evidence archives. No third-party Python packages, Git history or Docker are required. [X] [R04](docs/public_claims_trace.md#r04)
 
 
-Download location: https://zenodo.org/doi/10.5281/zenodo.24372079 (latest version; the evidence archives are identical in every version). Mirror: https://huggingface.co/datasets/securagenai/pqc-tls-benchmark-dataset.
+Download location: https://zenodo.org/doi/10.5281/zenodo.24372079 (latest version; use the archive digests recorded for each release). Mirror: https://huggingface.co/datasets/securagenai/pqc-tls-benchmark-dataset.
 
 [X] Download the thirteen original archives listed in [the original catalogue](eval/evidence_archives.json) for fetch-evidence, replay and release-check. For replay-newer, also download the two files in [the supplementary catalogue](eval/supplementary_archives.json), `newer-versions-20261118-v3.tar.gz` and `pqaudit-030-supplement.tar.gz`. Keep all fifteen in the same directory for a zero-skip test run.
 
@@ -177,13 +222,13 @@ The public testssl.sh issue #3222 records the CCS-injection check on TLS 1.3-onl
 
 pqaudit 0.3.0 added a CA option and revised downgrade handling. Section 8 of the paper reports the lab results for that release. [S] [R75](docs/public_claims_trace.md#r75)
 
-Release version: v1.0.2 (documentation update: citation metadata and links; data, code, labels and scores are unchanged from v1.0.0, and the accompanying paper is Version 1.1). Public repository: https://github.com/securagenai/pqc-tls-benchmark-dataset. Dataset DOI: 10.5281/zenodo.24372079 (all versions). Paper: “A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange” (arXiv:2612.05462; accompanying paper, `docs/documentation.pdf`). [S] [R76](docs/public_claims_trace.md#r76)
+Release version: v1.1.0 (December scanner measurements and decoded-evidence replay). Public repository: https://github.com/securagenai/pqc-tls-benchmark-dataset. Dataset DOI: 10.5281/zenodo.24372079 (all versions). Paper: “A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange” (arXiv:2612.05462; accompanying paper, `docs/documentation.pdf`). [S] [R76](docs/public_claims_trace.md#r76)
 
 See [upstream changes](docs/upstream_changes.md) for the public record.
 
 ## Newer scanner versions
 
-Newer scanner versions were evaluated separately: sslscan 2.2.4 (ff6763d), testssl.sh 3.3dev at 3edc351 (17 November 2026), and the SSLyze development snapshot at 5401672, which declared version 6.3.1 and used nassl 7.0.0. SSLyze 7.0.0 was released on 29 November 2026, after our measurements, and was not evaluated. At the time of that comparison, pqaudit 0.2.0 was current. [X] [NV01](docs/public_claims_trace.md#nv01)
+Newer scanner versions were evaluated separately: sslscan 2.2.4 (ff6763d), testssl.sh 3.3dev at 3edc351 (17 November 2026), and the SSLyze development snapshot at 5401672, which declared version 6.3.1 and used nassl 7.0.0. SSLyze 7.0.0 was released on 29 November 2026, after the November measurements, and was evaluated in the December supplement. At the time of that comparison, pqaudit 0.2.0 was current. [X] [NV01](docs/public_claims_trace.md#nv01)
 
 Each tool used its primary build recipe and trust-store procedure with only source and dependency pins changed. Mappings for the same seven questions, statuses and rules were written using only the two calibration endpoints and frozen in a timestamped pre-specification before the first scored run. For sslscan, testssl.sh and SSLyze, we used the retained primary server images (nginx 1.30.4 with OpenSSL 3.5.7, and 3.5.5 for the pre-fix control), with three default invocations per endpoint for a total of 108 invocations with traffic capture. The separate pqaudit evaluation used the same server images for 36 default and 36 CA-file invocations. No answer varied across repetitions and no non-default group-check option was needed. Results apply only to these pins. [X] [NV02](docs/public_claims_trace.md#nv02)
 
@@ -203,4 +248,4 @@ Correct / wrong / abstained on four accuracy questions (48 cells per policy):
 
 ## Supplementary pqaudit 0.3.0 results
 
-pqaudit 0.3.0 was released on 20 November 2026 with a documented `--ca-file` option and revised downgrade handling. We ran it in default invocation and, as a separately labelled secondary configuration frozen with the mappings before the scored runs, with `--ca-file` supplying the lab CA, the equivalent of the system-store addition used for the other tools; the `--insecure` option was not used. In default invocation, version 0.3.0 reports the negotiated group and records the certificate validation failure; with the lab CA the failure finding disappears. Both configurations give 18 correct, 2 wrong and 16 abstained answers on the four accuracy questions under both policies and all three exit rules, with 12 descriptive-only observations; no answer varied across repetitions. The two wrong answers concern hybrid support on KX-03 and RT-02: both servers support X25519MLKEM768 but selected a classical group for pqaudit's offer, and the scanner reported a classical-only finding, which the frozen mapping reads as a negative capability claim. This is the gap between server capability and client outcome, seen from a scanner. pqaudit 0.4.0, released on 22 November 2026, added a separate probe offering only post-quantum groups and a finding for servers that support such a group but negotiate a classical one; we have not evaluated 0.4.0. The lab produced no TLS 1.3 ServerHello or HelloRetryRequest on the TLS 1.2-only downgrade probe, so the revised handling of those cases rests on the pinned source, not on observation. [X] [NV09](docs/public_claims_trace.md#nv09)
+pqaudit 0.3.0 was released on 20 November 2026 with a documented `--ca-file` option and revised downgrade handling. We ran it in default invocation and, as a separately labelled secondary configuration frozen with the mappings before the scored runs, with `--ca-file` supplying the lab CA, the equivalent of the system-store addition used for the other tools; the `--insecure` option was not used. In default invocation, version 0.3.0 reports the negotiated group and records the certificate validation failure; with the lab CA the failure finding disappears. Both configurations give 18 correct, 2 wrong and 16 abstained answers on the four accuracy questions under both policies and all three exit rules, with 12 descriptive-only observations; no answer varied across repetitions. The two wrong answers concern hybrid support on KX-03 and RT-02: both servers support X25519MLKEM768 but selected a classical group for pqaudit's offer, and the scanner reported a classical-only finding, which the frozen mapping reads as a negative capability claim. This is the gap between server capability and client outcome, seen from a scanner. pqaudit 0.4.0, released on 22 November 2026, added a separate probe offering only post-quantum groups and a finding for servers that support such a group but negotiate a classical one; the December supplement evaluates 0.4.0. The lab produced no TLS 1.3 ServerHello or HelloRetryRequest on the TLS 1.2-only downgrade probe, so the revised handling of those cases rests on the pinned source, not on observation. [X] [NV09](docs/public_claims_trace.md#nv09)

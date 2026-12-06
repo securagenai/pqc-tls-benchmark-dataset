@@ -321,7 +321,7 @@
   },
   {
     "id": "K14",
-    "sentence": "Use CITATION.cff with release version v1.0.2 and relevant archive hashes. Public repository: https://github.com/securagenai/pqc-tls-benchmark-dataset. Dataset DOI: 10.5281/zenodo.24372079 (all versions).",
+    "sentence": "Use CITATION.cff with release version v1.1.0 and relevant archive hashes. Public repository: https://github.com/securagenai/pqc-tls-benchmark-dataset. Dataset DOI: 10.5281/zenodo.24372079 (all versions).",
     "evidence": [
       "CITATION.cff"
     ],
@@ -401,7 +401,7 @@
   },
   {
     "id": "R26",
-    "sentence": "In this lab, SSLyze 6.1.0 has nine strict-policy disagreements: ML-KEM groups omitted from its supported-curves list (counted as no under the strict policy, abstention under the lenient one), consistent with bundled OpenSSL 1.1.1w, which predates ML-KEM; version 6.3.1 gave identical answers. The request for ML-KEM discovery (issue #700) was open at our 15 November 2026 check; it was later closed with release 7.0.0 (29 November 2026), which adds a supported-groups check and was not evaluated.",
+    "sentence": "In this lab, SSLyze 6.1.0 has nine strict-policy disagreements: ML-KEM groups omitted from its supported-curves list (counted as no under the strict policy, abstention under the lenient one), consistent with bundled OpenSSL 1.1.1w, which predates ML-KEM; version 6.3.1 gave identical answers. The request for ML-KEM discovery (issue #700) was open at our 15 November 2026 check; it was later closed with release 7.0.0 (29 November 2026), which adds a supported-groups check and was evaluated in the December supplement.",
     "evidence": [
       "eval/scores_B1/scores_v31_B1.json",
       "eval/ground_truth_s2.json",
@@ -848,7 +848,7 @@
   },
   {
     "id": "R52",
-    "sentence": "| SSLyze 6.1.0 / 6.3.1 | No ML-KEM support claim was found in the two pinned READMEs; the ML-KEM discovery request (issue #700) was open at our 15 November 2026 check and was later closed with release 7.0.0 (29 November 2026), which was not evaluated.",
+    "sentence": "| SSLyze 6.1.0 / 6.3.1 | No ML-KEM support claim was found in the two pinned READMEs; the ML-KEM discovery request (issue #700) was open at our 15 November 2026 check and was later closed with release 7.0.0 (29 November 2026), which was evaluated in the December supplement.",
     "evidence": [
       "https://github.com/rbsec/sslscan/releases/tag/2.2.1",
       "https://github.com/testssl/testssl.sh/blob/v3.2.5/CHANGELOG.md",
@@ -893,7 +893,7 @@
   },
   {
     "id": "K44",
-    "sentence": "| SSLyze 6.1.0 / 6.3.1 | No ML-KEM support claim was found in the two pinned READMEs; the ML-KEM discovery request (issue #700) was open at our 15 November 2026 check and was later closed with release 7.0.0 (29 November 2026), which was not evaluated.",
+    "sentence": "| SSLyze 6.1.0 / 6.3.1 | No ML-KEM support claim was found in the two pinned READMEs; the ML-KEM discovery request (issue #700) was open at our 15 November 2026 check and was later closed with release 7.0.0 (29 November 2026), which was evaluated in the December supplement.",
     "evidence": [
       "https://github.com/rbsec/sslscan/releases/tag/2.2.1",
       "https://github.com/testssl/testssl.sh/blob/v3.2.5/CHANGELOG.md",
@@ -1470,7 +1470,7 @@
   {
     "id": "R76",
     "file": "README.md",
-    "sentence": "Release version: v1.0.2 (documentation update: citation metadata and links; data, code, labels and scores are unchanged from v1.0.0, and the accompanying paper is Version 1.1). Public repository: https://github.com/securagenai/pqc-tls-benchmark-dataset. Dataset DOI: 10.5281/zenodo.24372079 (all versions). Paper: \u201cA Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange\u201d (arXiv:2612.05462; accompanying paper, `docs/documentation.pdf`).",
+    "sentence": "Release version: v1.1.0 (December scanner measurements and decoded-evidence replay). Public repository: https://github.com/securagenai/pqc-tls-benchmark-dataset. Dataset DOI: 10.5281/zenodo.24372079 (all versions). Paper: \u201cA Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange\u201d (arXiv:2612.05462; accompanying paper, `docs/documentation.pdf`).",
     "evidence": [
       "README.md",
       "CITATION.cff"
@@ -1539,7 +1539,7 @@
   {
     "id": "NV01",
     "file": "README.md",
-    "sentence": "Newer scanner versions were evaluated separately: sslscan 2.2.4 (ff6763d), testssl.sh 3.3dev at 3edc351 (17 November 2026), and the SSLyze development snapshot at 5401672, which declared version 6.3.1 and used nassl 7.0.0. SSLyze 7.0.0 was released on 29 November 2026, after our measurements, and was not evaluated. At the time of that comparison, pqaudit 0.2.0 was current.",
+    "sentence": "Newer scanner versions were evaluated separately: sslscan 2.2.4 (ff6763d), testssl.sh 3.3dev at 3edc351 (17 November 2026), and the SSLyze development snapshot at 5401672, which declared version 6.3.1 and used nassl 7.0.0. SSLyze 7.0.0 was released on 29 November 2026, after the November measurements, and was evaluated in the December supplement. At the time of that comparison, pqaudit 0.2.0 was current.",
     "evidence": [
       "eval/newer_versions_freeze.json",
       "eval/supplementary_archives.json",
@@ -1629,7 +1629,7 @@
   {
     "id": "NC01",
     "file": "DATASET_CARD.md",
-    "sentence": "Newer scanner versions were evaluated separately: sslscan 2.2.4 (ff6763d), testssl.sh 3.3dev at 3edc351 (17 November 2026), and the SSLyze development snapshot at 5401672, which declared version 6.3.1 and used nassl 7.0.0. SSLyze 7.0.0 was released on 29 November 2026, after our measurements, and was not evaluated. At the time of that comparison, pqaudit 0.2.0 was current.",
+    "sentence": "Newer scanner versions were evaluated separately: sslscan 2.2.4 (ff6763d), testssl.sh 3.3dev at 3edc351 (17 November 2026), and the SSLyze development snapshot at 5401672, which declared version 6.3.1 and used nassl 7.0.0. SSLyze 7.0.0 was released on 29 November 2026, after the November measurements, and was evaluated in the December supplement. At the time of that comparison, pqaudit 0.2.0 was current.",
     "evidence": [
       "eval/newer_versions_freeze.json",
       "eval/supplementary_archives.json",
@@ -1719,7 +1719,7 @@
   {
     "id": "NV09",
     "file": "README.md",
-    "sentence": "pqaudit 0.3.0 was released on 20 November 2026 with a documented `--ca-file` option and revised downgrade handling. We ran it in default invocation and, as a separately labelled secondary configuration frozen with the mappings before the scored runs, with `--ca-file` supplying the lab CA, the equivalent of the system-store addition used for the other tools; the `--insecure` option was not used. In default invocation, version 0.3.0 reports the negotiated group and records the certificate validation failure; with the lab CA the failure finding disappears. Both configurations give 18 correct, 2 wrong and 16 abstained answers on the four accuracy questions under both policies and all three exit rules, with 12 descriptive-only observations; no answer varied across repetitions. The two wrong answers concern hybrid support on KX-03 and RT-02: both servers support X25519MLKEM768 but selected a classical group for pqaudit's offer, and the scanner reported a classical-only finding, which the frozen mapping reads as a negative capability claim. This is the gap between server capability and client outcome, seen from a scanner. pqaudit 0.4.0, released on 22 November 2026, added a separate probe offering only post-quantum groups and a finding for servers that support such a group but negotiate a classical one; we have not evaluated 0.4.0. The lab produced no TLS 1.3 ServerHello or HelloRetryRequest on the TLS 1.2-only downgrade probe, so the revised handling of those cases rests on the pinned source, not on observation.",
+    "sentence": "pqaudit 0.3.0 was released on 20 November 2026 with a documented `--ca-file` option and revised downgrade handling. We ran it in default invocation and, as a separately labelled secondary configuration frozen with the mappings before the scored runs, with `--ca-file` supplying the lab CA, the equivalent of the system-store addition used for the other tools; the `--insecure` option was not used. In default invocation, version 0.3.0 reports the negotiated group and records the certificate validation failure; with the lab CA the failure finding disappears. Both configurations give 18 correct, 2 wrong and 16 abstained answers on the four accuracy questions under both policies and all three exit rules, with 12 descriptive-only observations; no answer varied across repetitions. The two wrong answers concern hybrid support on KX-03 and RT-02: both servers support X25519MLKEM768 but selected a classical group for pqaudit's offer, and the scanner reported a classical-only finding, which the frozen mapping reads as a negative capability claim. This is the gap between server capability and client outcome, seen from a scanner. pqaudit 0.4.0, released on 22 November 2026, added a separate probe offering only post-quantum groups and a finding for servers that support such a group but negotiate a classical one; the December supplement evaluates 0.4.0. The lab produced no TLS 1.3 ServerHello or HelloRetryRequest on the TLS 1.2-only downgrade probe, so the revised handling of those cases rests on the pinned source, not on observation.",
     "evidence": [
       "eval/pqaudit_030/results.json",
       "docs/pqaudit_030_specification.md",
@@ -1736,7 +1736,7 @@
   {
     "id": "NC09",
     "file": "DATASET_CARD.md",
-    "sentence": "pqaudit 0.3.0 was released on 20 November 2026 with a documented `--ca-file` option and revised downgrade handling. We ran it in default invocation and, as a separately labelled secondary configuration frozen with the mappings before the scored runs, with `--ca-file` supplying the lab CA, the equivalent of the system-store addition used for the other tools; the `--insecure` option was not used. In default invocation, version 0.3.0 reports the negotiated group and records the certificate validation failure; with the lab CA the failure finding disappears. Both configurations give 18 correct, 2 wrong and 16 abstained answers on the four accuracy questions under both policies and all three exit rules, with 12 descriptive-only observations; no answer varied across repetitions. The two wrong answers concern hybrid support on KX-03 and RT-02: both servers support X25519MLKEM768 but selected a classical group for pqaudit's offer, and the scanner reported a classical-only finding, which the frozen mapping reads as a negative capability claim. This is the gap between server capability and client outcome, seen from a scanner. pqaudit 0.4.0, released on 22 November 2026, added a separate probe offering only post-quantum groups and a finding for servers that support such a group but negotiate a classical one; we have not evaluated 0.4.0. The lab produced no TLS 1.3 ServerHello or HelloRetryRequest on the TLS 1.2-only downgrade probe, so the revised handling of those cases rests on the pinned source, not on observation.",
+    "sentence": "pqaudit 0.3.0 was released on 20 November 2026 with a documented `--ca-file` option and revised downgrade handling. We ran it in default invocation and, as a separately labelled secondary configuration frozen with the mappings before the scored runs, with `--ca-file` supplying the lab CA, the equivalent of the system-store addition used for the other tools; the `--insecure` option was not used. In default invocation, version 0.3.0 reports the negotiated group and records the certificate validation failure; with the lab CA the failure finding disappears. Both configurations give 18 correct, 2 wrong and 16 abstained answers on the four accuracy questions under both policies and all three exit rules, with 12 descriptive-only observations; no answer varied across repetitions. The two wrong answers concern hybrid support on KX-03 and RT-02: both servers support X25519MLKEM768 but selected a classical group for pqaudit's offer, and the scanner reported a classical-only finding, which the frozen mapping reads as a negative capability claim. This is the gap between server capability and client outcome, seen from a scanner. pqaudit 0.4.0, released on 22 November 2026, added a separate probe offering only post-quantum groups and a finding for servers that support such a group but negotiate a classical one; the December supplement evaluates 0.4.0. The lab produced no TLS 1.3 ServerHello or HelloRetryRequest on the TLS 1.2-only downgrade probe, so the revised handling of those cases rests on the pinned source, not on observation.",
     "evidence": [
       "eval/pqaudit_030/results.json",
       "docs/pqaudit_030_specification.md",

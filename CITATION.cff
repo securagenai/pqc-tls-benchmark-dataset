@@ -2,8 +2,10 @@ cff-version: 1.2.0
 message: "Cite dataset v1.0.2 and the hashes of the evidence archives used. The release contains 15 evidence archives (13 original and 2 supplementary). The DOI identifies all versions."
 title: "PQC TLS key-exchange regression dataset"
 type: dataset
-version: "v1.0.2"
+version: "1.1.0"
+# date-released is filled in on the release date.
 authors:
+  &paper_authors
   - family-names: "Feretzakis"
     given-names: "Georgios"
     affiliation: "securagen.ai, Athens, Greece"
@@ -18,3 +20,11 @@ license:
 repository-code: "https://github.com/securagenai/pqc-tls-benchmark-dataset"
 doi: "10.5281/zenodo.24372079"
 abstract: "Controlled nginx/OpenSSL 3.5 negotiation cases and pinned third-party scanner evaluation. Project code: Apache-2.0; project data: CC-BY-4.0; third-party terms remain separate."
+
+preferred-citation:
+  type: article
+  title: "A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange"
+  authors: *paper_authors
+  journal: "arXiv"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.05462"

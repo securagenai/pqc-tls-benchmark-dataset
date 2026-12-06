@@ -1,0 +1,609 @@
+[
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "rule": "discard_nonzero",
+    "policy": "lenient",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "abstained": 13,
+      "correct": 23,
+      "descriptive_only": 12
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "rule": "discard_nonzero",
+    "policy": "lenient",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 12,
+      "correct": 3,
+      "derived": 9,
+      "unlinked": 12
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "rule": "discard_nonzero",
+    "policy": "strict",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "abstained": 13,
+      "correct": 23,
+      "descriptive_only": 12
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "rule": "discard_nonzero",
+    "policy": "strict",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 12,
+      "correct": 3,
+      "derived": 9,
+      "unlinked": 12
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "rule": "primary",
+    "policy": "lenient",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "abstained": 13,
+      "correct": 23,
+      "descriptive_only": 12
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "rule": "primary",
+    "policy": "lenient",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 12,
+      "correct": 3,
+      "derived": 9,
+      "unlinked": 12
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "rule": "primary",
+    "policy": "strict",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "abstained": 13,
+      "correct": 23,
+      "descriptive_only": 12
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "rule": "primary",
+    "policy": "strict",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 12,
+      "correct": 3,
+      "derived": 9,
+      "unlinked": 12
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "rule": "retain_completed",
+    "policy": "lenient",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "abstained": 13,
+      "correct": 23,
+      "descriptive_only": 12
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "rule": "retain_completed",
+    "policy": "lenient",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 12,
+      "correct": 3,
+      "derived": 9,
+      "unlinked": 12
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "rule": "retain_completed",
+    "policy": "strict",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "abstained": 13,
+      "correct": 23,
+      "descriptive_only": 12
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "ca-file",
+    "rule": "retain_completed",
+    "policy": "strict",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 12,
+      "correct": 3,
+      "derived": 9,
+      "unlinked": 12
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "rule": "discard_nonzero",
+    "policy": "lenient",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "abstained": 13,
+      "correct": 23,
+      "descriptive_only": 12
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "rule": "discard_nonzero",
+    "policy": "lenient",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 12,
+      "correct": 3,
+      "derived": 9,
+      "unlinked": 12
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "rule": "discard_nonzero",
+    "policy": "strict",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "abstained": 13,
+      "correct": 23,
+      "descriptive_only": 12
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "rule": "discard_nonzero",
+    "policy": "strict",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 12,
+      "correct": 3,
+      "derived": 9,
+      "unlinked": 12
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "rule": "primary",
+    "policy": "lenient",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "abstained": 13,
+      "correct": 23,
+      "descriptive_only": 12
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "rule": "primary",
+    "policy": "lenient",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 12,
+      "correct": 3,
+      "derived": 9,
+      "unlinked": 12
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "rule": "primary",
+    "policy": "strict",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "abstained": 13,
+      "correct": 23,
+      "descriptive_only": 12
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "rule": "primary",
+    "policy": "strict",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 12,
+      "correct": 3,
+      "derived": 9,
+      "unlinked": 12
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "rule": "retain_completed",
+    "policy": "lenient",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "abstained": 13,
+      "correct": 23,
+      "descriptive_only": 12
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "rule": "retain_completed",
+    "policy": "lenient",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 12,
+      "correct": 3,
+      "derived": 9,
+      "unlinked": 12
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "rule": "retain_completed",
+    "policy": "strict",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "abstained": 13,
+      "correct": 23,
+      "descriptive_only": 12
+    }
+  },
+  {
+    "scanner": "pqaudit",
+    "configuration": "default",
+    "rule": "retain_completed",
+    "policy": "strict",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 12,
+      "correct": 3,
+      "derived": 9,
+      "unlinked": 12
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "rule": "discard_nonzero",
+    "policy": "lenient",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "abstained": 48
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "rule": "discard_nonzero",
+    "policy": "lenient",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 24,
+      "derived": 12
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "rule": "discard_nonzero",
+    "policy": "strict",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "abstained": 48
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "rule": "discard_nonzero",
+    "policy": "strict",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 24,
+      "derived": 12
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "rule": "primary",
+    "policy": "lenient",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "correct": 48
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "rule": "primary",
+    "policy": "lenient",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 19,
+      "derived": 13,
+      "unlinked": 4
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "rule": "primary",
+    "policy": "strict",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "correct": 48
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "rule": "primary",
+    "policy": "strict",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 19,
+      "derived": 13,
+      "unlinked": 4
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "rule": "retain_completed",
+    "policy": "lenient",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "correct": 48
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "rule": "retain_completed",
+    "policy": "lenient",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 19,
+      "derived": 13,
+      "unlinked": 4
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "rule": "retain_completed",
+    "policy": "strict",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "correct": 48
+    }
+  },
+  {
+    "scanner": "sslyze",
+    "configuration": "default",
+    "rule": "retain_completed",
+    "policy": "strict",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 19,
+      "derived": 13,
+      "unlinked": 4
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "rule": "discard_nonzero",
+    "policy": "lenient",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "abstained": 48
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "rule": "discard_nonzero",
+    "policy": "lenient",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 24,
+      "derived": 12
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "rule": "discard_nonzero",
+    "policy": "strict",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "abstained": 48
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "rule": "discard_nonzero",
+    "policy": "strict",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 24,
+      "derived": 12
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "rule": "primary",
+    "policy": "lenient",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "abstained": 48
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "rule": "primary",
+    "policy": "lenient",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 24,
+      "derived": 12
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "rule": "primary",
+    "policy": "strict",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "abstained": 48
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "rule": "primary",
+    "policy": "strict",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 24,
+      "derived": 12
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "rule": "retain_completed",
+    "policy": "lenient",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "abstained": 10,
+      "correct": 38
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "rule": "retain_completed",
+    "policy": "lenient",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 15,
+      "derived": 13,
+      "unlinked": 8
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "rule": "retain_completed",
+    "policy": "strict",
+    "scope": "accuracy",
+    "cells": 48,
+    "counts": {
+      "correct": 48
+    }
+  },
+  {
+    "scanner": "testssl.sh",
+    "configuration": "default",
+    "rule": "retain_completed",
+    "policy": "strict",
+    "scope": "coverage",
+    "cells": 36,
+    "counts": {
+      "abstained": 15,
+      "derived": 13,
+      "unlinked": 8
+    }
+  }
+]

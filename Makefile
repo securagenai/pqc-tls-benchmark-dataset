@@ -45,3 +45,7 @@ check-deps:
 .PHONY: replay-newer
 replay-newer:
 	python3 -m tools.replay_newer $(if $(SOURCE),--source "$(SOURCE)",) $(if $(OUT),--out "$(OUT)",)
+
+.PHONY: replay-release
+replay-release:
+	python3 -B -m tools.replay_release --source "$(or $(SOURCE),runs)" --out "$(or $(OUT),runs/replay-release)"
