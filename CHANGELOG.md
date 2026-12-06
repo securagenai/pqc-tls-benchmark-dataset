@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+Improved the readability of the results explorer summary table.
+
 ## 1.1.0
 
 Added measurements for SSLyze 7.0.0, testssl.sh 3.3dev at 8ec2dc23a0d9 and pqaudit 0.4.0 in default and lab-CA configurations.

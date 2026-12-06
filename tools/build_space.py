@@ -1,6 +1,7 @@
 """Build the static explorer from published result rows."""
 from collections import defaultdict
 import json
+import re
 from pathlib import Path
 
 from tools.results_overview import ROOT, PRIMARY, NEWER, DECEMBER, read, RETAIN_COLUMN, TABLE_NOTE, TESTSSL_NOTE
@@ -72,6 +73,11 @@ def payload():
 
 
 def generate(out):
+    changelog = (ROOT / 'CHANGELOG.md').read_text()
+    release = re.search(r'^## (\d+\.\d+\.\d+)$', changelog, re.MULTILINE)
+    if release is None:
+        raise ValueError('Expected a released version heading in CHANGELOG.md')
+    version = 'v' + release.group(1)
     data = payload()
     encoded = json.dumps(data,ensure_ascii=True,separators=(',',':')).replace('<',r'\u003c')
     template = (ROOT / 'tools/space_template.html').read_text()
@@ -79,7 +85,9 @@ def generate(out):
         raise ValueError('Expected one explorer data slot')
     out.mkdir(parents=True,exist_ok=True)
     page = template.replace('__RESULT_DATA__', encoded)
-    for slot, value in (('__RETAIN_COLUMN__', RETAIN_COLUMN), ('__TABLE_NOTE__', TABLE_NOTE), ('__TESTSSL_SCOPE__', TESTSSL_NOTE)):
+    page = page.replace('__RELEASE_VERSION__', version)
+    summary_note = TABLE_NOTE.replace(TESTSSL_NOTE, TESTSSL_NOTE + ' Select “Retain completed sections” to see these answers.', 1)
+    for slot, value in (('__RETAIN_COLUMN__', RETAIN_COLUMN), ('__TABLE_NOTE__', summary_note), ('__TESTSSL_SCOPE__', TESTSSL_NOTE)):
         if page.count(slot) != 1:
             raise ValueError(f'Expected one {slot} slot')
         page = page.replace(slot, value)
@@ -96,7 +104,7 @@ tags:
 
 # {TITLE}
 
-Latest version: v1.1.0. Explore {len(data['studies'])-1} measured acquisitions. The opening view shows the latest measured version of each scanner.
+Latest version: {version}. Explore {len(data['studies'])-1} measured acquisitions. The opening view shows the latest measured version of each scanner.
 
 [Dataset](https://huggingface.co/datasets/{DATASET}) · [Concept DOI](https://doi.org/10.5281/zenodo.24372079) · [Paper](https://arxiv.org/abs/2612.05462)
 """

@@ -4,6 +4,7 @@ from pathlib import Path
 import re
 import tempfile
 import unittest
+from unittest.mock import patch
 
 from tools.build_space import generate
 
@@ -12,6 +13,23 @@ ACCURACY={'hybrid_supported','pq_pure_supported','tls12_handshake_succeeds','tls
 
 
 class SpaceTest(unittest.TestCase):
+    def test_header_tracks_the_latest_released_version(self):
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            (root / 'tools').mkdir()
+            (root / 'tools/space_template.html').write_bytes((ROOT / 'tools/space_template.html').read_bytes())
+            (root / 'CHANGELOG.md').write_text('# Changelog\n\n## Unreleased\n\n## 2.3.4\n\n## 2.3.3\n')
+            with patch('tools.build_space.ROOT', root), patch('tools.build_space.payload', return_value={'studies': {}}):
+                generate(root / 'space')
+            page = (root / 'space/index.html').read_text()
+            header = page.split('<header>', 1)[1].split('</header>', 1)[0]
+            text = re.sub(r'<[^>]+>', '', header)
+            self.assertIn('Latest version: v2.3.4 (release notes) · Cite: 10.5281/zenodo.24372079 (all versions)', text)
+            self.assertIn('href="https://github.com/securagenai/pqc-tls-benchmark-dataset/releases/tag/v2.3.4">release notes</a>', header)
+            self.assertIn('href="https://doi.org/10.5281/zenodo.24372079">10.5281/zenodo.24372079</a>', header)
+            self.assertIn('Download the dataset (Hugging Face)', text)
+            self.assertIn('Latest version: v2.3.4.', (root / 'space/README.md').read_text())
+
     def test_regeneration_and_every_displayed_total(self):
         with tempfile.TemporaryDirectory() as td:
             out=Path(td)
@@ -48,7 +66,11 @@ class SpaceTest(unittest.TestCase):
         self.assertEqual(data['strict_retained'], strict_retained)
         from tools.results_overview import RETAIN_COLUMN, TABLE_NOTE, TESTSSL_NOTE
         self.assertIn(RETAIN_COLUMN, page)
-        self.assertIn(TABLE_NOTE, page)
+        summary = page.split('aria-labelledby="h-sum">', 1)[1].split('</section>', 1)[0]
+        guidance = 'Select “Retain completed sections” to see these answers.'
+        self.assertIn(TESTSSL_NOTE + ' ' + guidance + TABLE_NOTE.removeprefix(TESTSSL_NOTE), summary)
+        self.assertEqual(re.findall(r'<i class="([^"]+)"></i>', summary),
+                         ['b-ok', 'b-bad', 'b-abs', 'b-uns'])
         self.assertIn(TESTSSL_NOTE, page.split('<h2 id="h-scope">')[1].split('</section>')[0])
         self.assertEqual(set(expected),set(data['cells']))
         addresses=[(e,q) for e in data['endpoints'] for q in data['questions']]
