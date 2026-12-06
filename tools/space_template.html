@@ -108,7 +108,8 @@ select{font:inherit;border:1px solid var(--line);border-radius:8px;padding:8px;b
 <section class="card" aria-labelledby="h-sum">
   <h2 id="h-sum">Accuracy questions <span class="pill">48 endpoint-question cells per scanner</span></h2>
   <p class="hint" style="margin:0 0 10px">Four accuracy questions: hybrid support, pure ML-KEM support, completed TLS 1.2 handshake and completed TLS 1.3 handshake. Entries are correct / wrong / abstained; descriptive-only cells are shown separately.</p>
-  <div class="summary-scroll"><table id="sum"><thead><tr><th>Scanner (version)</th><th>Correct / wrong / abstained</th><th>Other</th><th style="width:40%">Distribution</th></tr></thead><tbody></tbody></table></div>
+  <div class="summary-scroll"><table id="sum"><thead><tr><th>Scanner (version)</th><th>Correct / wrong / abstained</th><th>Other</th><th>__RETAIN_COLUMN__<small>Strict policy</small></th><th style="width:25%">Distribution</th></tr></thead><tbody></tbody></table></div>
+  <p class="hint">__TABLE_NOTE__</p>
 </section>
 
 <section class="card" aria-labelledby="h-mx">
@@ -140,7 +141,7 @@ select{font:inherit;border:1px solid var(--line);border-radius:8px;padding:8px;b
 <section class="card note" aria-labelledby="h-scope">
   <h2 id="h-scope">Scope</h2>
   <p>The results apply to the measured versions, configurations and twelve nginx/OpenSSL lab endpoints. They do not measure production systems, other server stacks, certificate quantum resistance or later tool releases.</p>
-  <p>The latest view combines the November sslscan 2.2.4 measurement with December measurements of SSLyze 7.0.0, testssl.sh 3.3dev and pqaudit 0.4.0. The pqaudit default and lab-CA configurations are shown separately. In the primary acquisition, pqaudit 0.2.0 could not validate the lab certificate. An abstention can reflect the configuration or exit rule.</p>
+  <p>The latest view combines the November sslscan 2.2.4 measurement with December measurements of SSLyze 7.0.0, testssl.sh 3.3dev and pqaudit 0.4.0. The pqaudit default and lab-CA configurations are shown separately. In the primary acquisition, pqaudit 0.2.0 could not validate the lab certificate. __TESTSSL_SCOPE__</p>
   <p>For each acquisition, the policy and exit controls show the available analyses. Ground truth comes from the lab handshake evidence. The <a href="https://huggingface.co/datasets/securagenai/pqc-tls-benchmark-dataset">dataset card</a> and paper describe the protocol and its limitations.</p>
 </section>
 
@@ -192,7 +193,7 @@ function renderSummary(){
     const tot=48, pct=x=>(100*x/tot).toFixed(2)+"%";
     const other=[n.desc?n.desc+" descriptive only":"",n.other?n.other+" other unscored":""].filter(Boolean).join(", ")||"—";
     const tr=document.createElement('tr');
-    tr.innerHTML=`<td><strong>${label}</strong></td><td class="num">${n.correct} / ${n.wrong} / ${n.abstained}</td><td>${other}</td>
+    tr.innerHTML=`<td><strong>${label}</strong></td><td class="num">${n.correct} / ${n.wrong} / ${n.abstained}</td><td>${other}</td><td class="retained">${DATA.strict_retained[sc] ?? "—"}</td>
       <td><div class="bar" role="img" aria-label="${n.correct} correct, ${n.wrong} wrong, ${n.abstained} abstained">
       <span class="b-ok" style="width:${pct(n.correct)}"></span><span class="b-bad" style="width:${pct(n.wrong)}"></span>
       <span class="b-uns" style="width:${pct(n.desc+n.other)}"></span><span class="b-abs" style="width:${pct(n.abstained)}"></span></div></td>`;

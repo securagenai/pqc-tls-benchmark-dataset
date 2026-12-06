@@ -43,6 +43,13 @@ class SpaceTest(unittest.TestCase):
                 grid[slot]=[r['answer'],r['status']]
                 if r['question'] in ACCURACY:
                     totals.setdefault(key,Counter())[r['status']]+=1
+        strict_retained = {key.split('|')[1]: counts['correct'] for key, counts in totals.items()
+                           if key.startswith('retain_completed|') and key.endswith('|strict')}
+        self.assertEqual(data['strict_retained'], strict_retained)
+        from tools.results_overview import RETAIN_COLUMN, TABLE_NOTE, TESTSSL_NOTE
+        self.assertIn(RETAIN_COLUMN, page)
+        self.assertIn(TABLE_NOTE, page)
+        self.assertIn(TESTSSL_NOTE, page.split('<h2 id="h-scope">')[1].split('</section>')[0])
         self.assertEqual(set(expected),set(data['cells']))
         addresses=[(e,q) for e in data['endpoints'] for q in data['questions']]
         for key,cells in data['cells'].items():

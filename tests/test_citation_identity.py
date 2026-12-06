@@ -48,7 +48,10 @@ class CitationIdentityTests(unittest.TestCase):
         self.assertIn(f'repository-code: "{repository}"', citation)
         self.assertIn(f'doi: "{doi}"', citation)
         self.assertNotIn('reserved', citation)
-        self.assertIn('version: "1.1.0"', citation)
+        self.assertIn('version: "v1.1.0"', citation)
+        release_date = re.search(r'^date-released: "([0-9]{4}-[0-9]{2}-[0-9]{2})"$', citation, re.M).group(1)
+        self.assertIn(f'Release date: {release_date} (UTC)', (base / 'README.md').read_text())
+        self.assertIn('16 evidence archives', citation)
         for name in ('README.md', 'DATASET_CARD.md', 'NOTICE', 'docs/public_claims_trace.md'):
             text = (base / name).read_text()
             self.assertIn(repository, text)

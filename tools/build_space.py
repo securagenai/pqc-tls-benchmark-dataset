@@ -3,7 +3,7 @@ from collections import defaultdict
 import json
 from pathlib import Path
 
-from tools.results_overview import ROOT, PRIMARY, NEWER, DECEMBER, read
+from tools.results_overview import ROOT, PRIMARY, NEWER, DECEMBER, read, RETAIN_COLUMN, TABLE_NOTE, TESTSSL_NOTE
 
 DATASET = 'securagenai/pqc-tls-benchmark-dataset'
 TITLE = 'PQC TLS Scanner Results Explorer'
@@ -58,9 +58,17 @@ def payload():
                     cells['|'.join((rule,ident,policy))] = [grid[address] for address in order]
         views[study] = dict(label=label, configs=ids, rules=rules)
         latest.update(configs)
+    strict_retained = {}
+    for ident in labels:
+        key = '|'.join(('retain_completed', ident, 'strict'))
+        if key in cells:
+            strict_retained[ident] = sum(
+                answer[1] == 'correct' for (_, question), answer in zip(order, cells[key])
+                if question in QUESTIONS[:4]
+            )
     views['latest']['configs'] = [ident for tool in sorted(latest) for ident in sorted(latest[tool])]
     return dict(endpoints=endpoints, questions=QUESTIONS, truth=[truth[e][q] for e,q in order],
-                studies=views, labels=labels, cells=cells)
+                studies=views, labels=labels, cells=cells, strict_retained=strict_retained)
 
 
 def generate(out):
@@ -70,7 +78,12 @@ def generate(out):
     if template.count('__RESULT_DATA__') != 1:
         raise ValueError('Expected one explorer data slot')
     out.mkdir(parents=True,exist_ok=True)
-    (out/'index.html').write_text(template.replace('__RESULT_DATA__',encoded))
+    page = template.replace('__RESULT_DATA__', encoded)
+    for slot, value in (('__RETAIN_COLUMN__', RETAIN_COLUMN), ('__TABLE_NOTE__', TABLE_NOTE), ('__TESTSSL_SCOPE__', TESTSSL_NOTE)):
+        if page.count(slot) != 1:
+            raise ValueError(f'Expected one {slot} slot')
+        page = page.replace(slot, value)
+    (out/'index.html').write_text(page)
     readme = f"""---
 title: {TITLE}
 sdk: static
