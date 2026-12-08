@@ -29,7 +29,7 @@ class ContentTests(unittest.TestCase):
     def test_candidate_citation_has_people_and_release_placeholders(self):
         template=self.public_root()/'CITATION.cff'
         text=template.read_text()
-        for field in ('given-names: "Georgios"','given-names: "Alexandros"','affiliation: "securagen.ai, Athens, Greece"','version: "v1.1.0"','  - Apache-2.0','  - CC-BY-4.0','repository-code: "https://github.com/securagenai/pqc-tls-benchmark-dataset"'):
+        for field in ('given-names: "Georgios"','given-names: "Alexandros"','affiliation: "securagen.ai, Athens, Greece"','version: "v1.2.0"','  - Apache-2.0','  - CC-BY-4.0','repository-code: "https://github.com/securagenai/pqc-tls-benchmark-dataset"'):
             self.assertIn(field,text)
         self.assertNotIn('  - name:',text)
     def test_third_party_licences_are_exact_and_exceptions_explicit(self):

@@ -32,6 +32,16 @@ class ReusableLab(unittest.TestCase):
                 self.assertTrue(mount["read_only"])
                 self.assertNotIn("ca.key", mount["source"])
 
+    def test_local_release_image(self):
+        from build_fixed import package_tag
+        tag = package_tag()
+        self.assertEqual(tag, "ghcr.io/securagenai/pqc-tls-lab:1.2.0")
+        services = lab.compose_model(lab.endpoints(), Path("/state"), tag)["services"]
+        for name, spec in services.items():
+            if name != "loopback":
+                self.assertEqual(spec["image"], tag)
+                self.assertEqual(spec["pull_policy"], "never")
+
     def test_matrix_offers_equal_released_arguments(self):
         profiles = {}
         for name in ("profiles", "profiles_batch2"):

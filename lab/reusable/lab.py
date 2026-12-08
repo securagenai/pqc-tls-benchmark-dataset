@@ -69,7 +69,7 @@ def prepare_pki(state, hosts):
         staging.rename(target)
 
 
-def compose_model(rows, state):
+def compose_model(rows, state, image=TAG):
     services = {}
     for row in rows:
         host = row["host"]
@@ -82,7 +82,7 @@ def compose_model(rows, state):
                    for name, path in mounts]
         volumes.append(dict(type="bind", source=str(ROOT / row["config"]),
                             target="/etc/nginx/nginx.conf", read_only=True))
-        spec = dict(image=TAG, pull_policy="never", volumes=volumes, read_only=True,
+        spec = dict(image=image, pull_policy="never", volumes=volumes, read_only=True,
                     tmpfs=["/tmp"], cap_drop=["ALL"], security_opt=["no-new-privileges:true"],
                     sysctls={"net.ipv4.ip_unprivileged_port_start": "443"},
                     networks={"lab": {"aliases": [host]}})
@@ -103,7 +103,7 @@ def main():
     state = state_dir()
     state.mkdir(parents=True, mode=0o700, exist_ok=True)
     rows = endpoints()
-    model = compose_model(rows, state)
+    model = compose_model(rows, state, os.environ.get("LAB_IMAGE") or TAG)
     command = ["docker", "compose", "--project-name", PROJECT, "-f", "-"]
 
     if args.localhost or args.action == "down":

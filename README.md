@@ -1,10 +1,8 @@
 # PQC TLS key-exchange regression dataset
 
-> **Latest version · 1.1.0**
+> **Latest version · 1.2.0**
 >
-> Release date: 2026-12-06 (UTC).
->
-> This version adds December measurements for three TLS scanners and an offline replay from decoded evidence. The [concept DOI](https://zenodo.org/doi/10.5281/zenodo.24372079) always resolves to the latest version.
+> This version adds the reusable fixed-build lab, an offline self-check and [build recipes for the December scanner versions](scanners/december-builds.md). The [concept DOI](https://zenodo.org/doi/10.5281/zenodo.24372079) always resolves to the latest version.
 
 ## Versions and supplements
 
@@ -126,6 +124,8 @@ The links into `runs/` in this paragraph are available after `make fetch-evidenc
 
 ## Use the lab with your own tool
 
+The versioned lab image is `ghcr.io/securagenai/pqc-tls-lab:1.2.0` for `linux/amd64` only. Other platforms can build from source locally or run the amd64 image under emulation. [Definition]
+
 Start the eleven fixed-build primary endpoints and the two calibration endpoints with `make lab-up`. Attach your tool container to `pqcbench-v2-net` and use the printed hostnames and CA path. Fix your answer mapping on CAL-01 and CAL-02 before measuring the primary endpoints. Stop the lab with `make lab-down`. [X] [Fixed-build lab](lab/reusable/README.md).
 
 The pre-fix control RT-03-cve, which runs OpenSSL 3.5.5 with CVE-2026-2673, is not part of the reusable lab; it remains reproducible through the documented v1 reproduction path.
@@ -233,6 +233,8 @@ The supplementary evaluation reports results for the pinned SSLyze development b
 The public testssl.sh issue #3222 records the CCS-injection check on TLS 1.3-only servers. The supplementary evaluation reports 3.3dev separately. [S] [R74](docs/public_claims_trace.md#r74)
 
 pqaudit 0.3.0 added a CA option and revised downgrade handling. Section 8 of the paper reports the lab results for that release. [S] [R75](docs/public_claims_trace.md#r75)
+
+The following reference identifies the release containing the December measurements.
 
 Release version: v1.1.0 (December scanner measurements and decoded-evidence replay). Public repository: https://github.com/securagenai/pqc-tls-benchmark-dataset. Dataset DOI: 10.5281/zenodo.24372079 (all versions). Paper: “A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange” (arXiv:2612.05462; accompanying paper, `docs/documentation.pdf`). [S] [R76](docs/public_claims_trace.md#r76)
 

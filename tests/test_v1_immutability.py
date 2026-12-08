@@ -1,7 +1,6 @@
 import hashlib
 import json
 import os
-import subprocess
 from pathlib import Path
 import unittest
 
@@ -11,13 +10,8 @@ DIGEST = "ed55e01fd16f996862f89848a3d5e1d4e144fbba5e56ccc2a0241ccc43fd84dd"
 
 class V1Immutability(unittest.TestCase):
     def test_published_inputs(self):
-        reference = os.environ.get("V1_REFERENCE_SEAL")
-        if reference:
-            raw = Path(reference).read_bytes()
-        else:
-            tag = subprocess.run(["git", "show", "v1.1.0:PUBLIC_SHA256SUMS"], cwd=ROOT, capture_output=True)
-            self.assertEqual(tag.returncode, 0, "Provide tag v1.1.0 or set V1_REFERENCE_SEAL to its package seal")
-            raw = tag.stdout
+        reference = Path(os.environ.get("V1_REFERENCE_SEAL", ROOT / "tests/fixtures/v1.1.0-package-seal.txt"))
+        raw = reference.read_bytes()
         self.assertEqual(hashlib.sha256(raw).hexdigest(), DIGEST)
         entries = {path: digest for digest, path in (line.split("  ", 1) for line in raw.decode().splitlines())}
         self.assertEqual(len(entries), 819)

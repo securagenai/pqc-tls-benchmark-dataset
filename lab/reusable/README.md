@@ -8,4 +8,4 @@ Run your tool in a container on `pqcbench-v2-net` and use the printed DNS names 
 
 The default topology comprises the eleven OpenSSL 3.5.7 scored endpoints and CAL-01 and CAL-02. [X] Run `fixed-matrix-1`, fixed-build startup and network inspection.
 
-Build the fixed server locally with `make lab-image`. The image tag combines the OpenSSL and nginx versions, for example `ghcr.io/securagenai/pqc-tls-lab:3.5.7-nginx1.30.4`. Mount locally generated certificates at runtime. The manual image workflow builds the linux/amd64 image from the same recipe.
+Build the fixed server locally with `make lab-image`. The versioned image is `ghcr.io/securagenai/pqc-tls-lab:1.2.0`, for `linux/amd64` only. Other platforms can build locally or run the amd64 image under emulation. To use a locally loaded release image, run `make lab-up LAB_IMAGE=ghcr.io/securagenai/pqc-tls-lab:1.2.0`. The lab mounts fresh local certificates at runtime. [Definition]
