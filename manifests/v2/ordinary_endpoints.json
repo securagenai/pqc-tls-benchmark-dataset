@@ -1,0 +1,485 @@
+{
+  "description": "Construction hypotheses for additional group configurations and the unscored demonstration. See docs/v2_design.md.",
+  "endpoints": [
+    {
+      "id": "KX-13",
+      "host": "kx13.lab.test",
+      "openssl": "3.5.7",
+      "config": "lab/v2/configs/kx13/nginx.conf",
+      "construction": {
+        "ssl_protocols": "TLSv1.2 TLSv1.3",
+        "ssl_ecdh_curve": "SecP256r1MLKEM768:X25519:prime256v1"
+      },
+      "expected": {
+        "P0": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 29,
+          "hrr": false
+        },
+        "P1": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 29,
+          "hrr": false
+        },
+        "P2": {
+          "outcome": "failed"
+        },
+        "P3": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 29,
+          "hrr": false
+        },
+        "P4": {
+          "outcome": "failed"
+        },
+        "P5": {
+          "outcome": "ok",
+          "version": "TLSv1.2",
+          "group": 29,
+          "hrr": false
+        },
+        "P6": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 4587,
+          "hrr": false
+        },
+        "P7": {
+          "outcome": "failed"
+        },
+        "P8": {
+          "outcome": "failed"
+        }
+      },
+      "labels_by_construction": {
+        "configured_groups": "SecP256r1MLKEM768:X25519:prime256v1"
+      }
+    },
+    {
+      "id": "KX-14",
+      "host": "kx14.lab.test",
+      "openssl": "3.5.7",
+      "config": "lab/v2/configs/kx14/nginx.conf",
+      "construction": {
+        "ssl_protocols": "TLSv1.2 TLSv1.3",
+        "ssl_ecdh_curve": "SecP384r1MLKEM1024:X25519:prime256v1"
+      },
+      "expected": {
+        "P0": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 29,
+          "hrr": false
+        },
+        "P1": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 29,
+          "hrr": false
+        },
+        "P2": {
+          "outcome": "failed"
+        },
+        "P3": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 29,
+          "hrr": false
+        },
+        "P4": {
+          "outcome": "failed"
+        },
+        "P5": {
+          "outcome": "ok",
+          "version": "TLSv1.2",
+          "group": 29,
+          "hrr": false
+        },
+        "P6": {
+          "outcome": "failed"
+        },
+        "P7": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 4589,
+          "hrr": false
+        },
+        "P8": {
+          "outcome": "failed"
+        }
+      },
+      "labels_by_construction": {
+        "configured_groups": "SecP384r1MLKEM1024:X25519:prime256v1"
+      }
+    },
+    {
+      "id": "KX-15",
+      "host": "kx15.lab.test",
+      "openssl": "3.5.7",
+      "config": "lab/v2/configs/kx15/nginx.conf",
+      "construction": {
+        "ssl_protocols": "TLSv1.2 TLSv1.3",
+        "ssl_ecdh_curve": "MLKEM1024:X25519:prime256v1"
+      },
+      "expected": {
+        "P0": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 29,
+          "hrr": false
+        },
+        "P1": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 29,
+          "hrr": false
+        },
+        "P2": {
+          "outcome": "failed"
+        },
+        "P3": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 29,
+          "hrr": false
+        },
+        "P4": {
+          "outcome": "failed"
+        },
+        "P5": {
+          "outcome": "ok",
+          "version": "TLSv1.2",
+          "group": 29,
+          "hrr": false
+        },
+        "P6": {
+          "outcome": "failed"
+        },
+        "P7": {
+          "outcome": "failed"
+        },
+        "P8": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 514,
+          "hrr": false
+        }
+      },
+      "labels_by_construction": {
+        "configured_groups": "MLKEM1024:X25519:prime256v1"
+      }
+    },
+    {
+      "id": "KX-16",
+      "host": "kx16.lab.test",
+      "openssl": "3.5.7",
+      "config": "lab/v2/configs/kx16/nginx.conf",
+      "construction": {
+        "ssl_protocols": "TLSv1.2 TLSv1.3",
+        "ssl_ecdh_curve": "SecP384r1MLKEM1024"
+      },
+      "expected": {
+        "P0": {
+          "outcome": "failed"
+        },
+        "P1": {
+          "outcome": "failed"
+        },
+        "P2": {
+          "outcome": "failed"
+        },
+        "P3": {
+          "outcome": "failed"
+        },
+        "P4": {
+          "outcome": "failed"
+        },
+        "P5": {
+          "outcome": "failed"
+        },
+        "P6": {
+          "outcome": "failed"
+        },
+        "P7": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 4589,
+          "hrr": false
+        },
+        "P8": {
+          "outcome": "failed"
+        }
+      },
+      "labels_by_construction": {
+        "configured_groups": "SecP384r1MLKEM1024"
+      }
+    },
+    {
+      "id": "KX-17",
+      "host": "kx17.lab.test",
+      "openssl": "3.5.7",
+      "config": "lab/v2/configs/kx17/nginx.conf",
+      "construction": {
+        "ssl_protocols": "TLSv1.3",
+        "ssl_ecdh_curve": "MLKEM1024"
+      },
+      "expected": {
+        "P0": {
+          "outcome": "failed"
+        },
+        "P1": {
+          "outcome": "failed"
+        },
+        "P2": {
+          "outcome": "failed"
+        },
+        "P3": {
+          "outcome": "failed"
+        },
+        "P4": {
+          "outcome": "failed"
+        },
+        "P5": {
+          "outcome": "failed"
+        },
+        "P6": {
+          "outcome": "failed"
+        },
+        "P7": {
+          "outcome": "failed"
+        },
+        "P8": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 514,
+          "hrr": false
+        }
+      },
+      "labels_by_construction": {
+        "configured_groups": "MLKEM1024"
+      }
+    },
+    {
+      "id": "CAL-03",
+      "host": "cal03.lab.test",
+      "openssl": "3.5.7",
+      "config": "lab/v2/configs/cal03/nginx.conf",
+      "construction": {
+        "ssl_protocols": "TLSv1.2 TLSv1.3",
+        "ssl_ecdh_curve": "X25519MLKEM768:SecP256r1MLKEM768:SecP384r1MLKEM1024:MLKEM768:MLKEM1024:X25519:prime256v1"
+      },
+      "expected": {
+        "P0": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 29,
+          "hrr": false
+        },
+        "P1": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 4588,
+          "hrr": false
+        },
+        "P2": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 4588,
+          "hrr": false
+        },
+        "P3": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 29,
+          "hrr": false
+        },
+        "P4": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 513,
+          "hrr": false
+        },
+        "P5": {
+          "outcome": "ok",
+          "version": "TLSv1.2",
+          "group": 29,
+          "hrr": false
+        },
+        "P6": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 4587,
+          "hrr": false
+        },
+        "P7": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 4589,
+          "hrr": false
+        },
+        "P8": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 514,
+          "hrr": false
+        }
+      },
+      "labels_by_construction": {
+        "configured_groups": "X25519MLKEM768:SecP256r1MLKEM768:SecP384r1MLKEM1024:MLKEM768:MLKEM1024:X25519:prime256v1"
+      }
+    },
+    {
+      "id": "CAL-04",
+      "host": "cal04.lab.test",
+      "openssl": "3.5.7",
+      "config": "lab/v2/configs/cal04/nginx.conf",
+      "construction": {
+        "ssl_protocols": "TLSv1.2",
+        "ssl_ecdh_curve": "prime256v1"
+      },
+      "expected": {
+        "P0": {
+          "outcome": "failed"
+        },
+        "P1": {
+          "outcome": "failed"
+        },
+        "P2": {
+          "outcome": "failed"
+        },
+        "P3": {
+          "outcome": "failed"
+        },
+        "P4": {
+          "outcome": "failed"
+        },
+        "P5": {
+          "outcome": "ok",
+          "version": "TLSv1.2",
+          "group": 23,
+          "hrr": false
+        },
+        "P6": {
+          "outcome": "failed"
+        },
+        "P7": {
+          "outcome": "failed"
+        },
+        "P8": {
+          "outcome": "failed"
+        }
+      },
+      "labels_by_construction": {
+        "configured_groups": "prime256v1"
+      }
+    },
+    {
+      "id": "DEMO-edge",
+      "host": "demo-edge.lab.test",
+      "openssl": "3.5.7",
+      "config": "lab/v2/configs/demo-edge/nginx.conf",
+      "construction": {
+        "ssl_protocols": "TLSv1.3",
+        "ssl_ecdh_curve": "X25519MLKEM768"
+      },
+      "expected": {
+        "P0": {
+          "outcome": "failed"
+        },
+        "P1": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 4588,
+          "hrr": false
+        },
+        "P2": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 4588,
+          "hrr": false
+        },
+        "P3": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 4588,
+          "hrr": true
+        },
+        "P4": {
+          "outcome": "failed"
+        },
+        "P5": {
+          "outcome": "failed"
+        },
+        "P6": {
+          "outcome": "failed"
+        },
+        "P7": {
+          "outcome": "failed"
+        },
+        "P8": {
+          "outcome": "failed"
+        }
+      },
+      "labels_by_construction": {
+        "configured_groups": "X25519MLKEM768"
+      }
+    },
+    {
+      "id": "DEMO-origin",
+      "host": "demo-origin.lab.test",
+      "openssl": "3.5.7",
+      "config": "lab/v2/configs/demo-origin/nginx.conf",
+      "construction": {
+        "ssl_protocols": "TLSv1.2 TLSv1.3",
+        "ssl_ecdh_curve": "X25519:prime256v1"
+      },
+      "expected": {
+        "P0": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 29,
+          "hrr": false
+        },
+        "P1": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 29,
+          "hrr": false
+        },
+        "P2": {
+          "outcome": "failed"
+        },
+        "P3": {
+          "outcome": "ok",
+          "version": "TLSv1.3",
+          "group": 29,
+          "hrr": false
+        },
+        "P4": {
+          "outcome": "failed"
+        },
+        "P5": {
+          "outcome": "ok",
+          "version": "TLSv1.2",
+          "group": 29,
+          "hrr": false
+        },
+        "P6": {
+          "outcome": "failed"
+        },
+        "P7": {
+          "outcome": "failed"
+        },
+        "P8": {
+          "outcome": "failed"
+        }
+      },
+      "labels_by_construction": {
+        "configured_groups": "X25519:prime256v1"
+      }
+    }
+  ]
+}
