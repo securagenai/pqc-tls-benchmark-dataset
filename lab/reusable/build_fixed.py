@@ -9,7 +9,7 @@ import tempfile
 import urllib.request
 
 ROOT = Path(__file__).resolve().parents[2]
-TAG = "pqcbench-v2/nginx-openssl:3.5.7-nginx1.30.4"
+TAG = "pqcbench-lab/nginx-openssl:3.5.7-nginx1.30.4"
 
 
 def release_version():

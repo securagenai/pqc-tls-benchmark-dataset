@@ -13,8 +13,8 @@ import urllib.request
 from build_fixed import ROOT
 
 HERE = Path(__file__).resolve().parent
-GO_IMAGE = "pqcbench-v2/go-client:1.26"
-CAPTURE_IMAGE = "pqcbench-v2/capture:4.4.19"
+GO_IMAGE = "pqcbench-lab/go-client:1.26"
+CAPTURE_IMAGE = "pqcbench-lab/capture:4.4.19"
 
 
 def fetch(package, dest):

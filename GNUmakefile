@@ -8,7 +8,7 @@ lab-build-observers:
 	python3 -B lab/reusable/build_observers.py
 
 lab-build-loopback:
-	docker build --no-cache --pull=false --network=none --tag pqcbench-v2/loopback:1 lab/reusable/loopback
+	docker build --no-cache --pull=false --network=none --tag pqcbench-lab/loopback:1 lab/reusable/loopback
 
 lab-up: $(if $(LAB_IMAGE),,lab-build-fixed) $(if $(filter 1,$(LAB_LOCALHOST)),lab-build-loopback,)
 	python3 -B lab/reusable/lab.py up $(if $(filter 1,$(LAB_LOCALHOST)),--localhost,)

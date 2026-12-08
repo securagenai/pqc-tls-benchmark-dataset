@@ -87,7 +87,7 @@ def compose_model(rows, state, image=TAG):
                     sysctls={"net.ipv4.ip_unprivileged_port_start": "443"},
                     networks={"lab": {"aliases": [host]}})
         services[service] = spec
-    services["loopback"] = dict(image="pqcbench-v2/loopback:1", pull_policy="never", profiles=["localhost"],
+    services["loopback"] = dict(image="pqcbench-lab/loopback:1", pull_policy="never", profiles=["localhost"],
                                 networks=["lab"], read_only=True, cap_drop=["ALL"],
                                 security_opt=["no-new-privileges:true"],
                                 environment={"LAB_HOSTS": " ".join(row["host"] for row in rows)})

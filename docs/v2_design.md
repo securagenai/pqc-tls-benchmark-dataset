@@ -96,16 +96,18 @@
 | DEMO-edge | 1.3 | X25519MLKEM768 | TLS termination at a hybrid-only edge. Contrast with the origin independently observed from inside the lab. |
 | DEMO-origin | 1.2, 1.3 | X25519, prime256v1 | Classical-only TLS on the internal edge-to-origin hop. External evidence about the origin is unknown. |
 
-[Definition] The size comparison uses the complete first TLS ClientHello, including its four-byte handshake header and excluding record and transport headers. The proposed limit is 1,024 bytes. Equality passes. The second ClientHello on the same connection is outside this comparison. TCP segment boundaries and arrival intervals are outside the definition. [X] Offline reassembly of the 330 digest-checked captures from run `fixed-matrix-1` with `tools.tlsparse` gave 202–245 bytes for P0/P3/P5 and 1,378–1,467 for P1/P2/P4. The P6–P8 sizes remain hypotheses before acquisition.
+[Definition] Fix the emulated IPv4 path MTU at 1,500 bytes. The IP header is 20 bytes and the TCP data-segment header is 32 bytes including options. The resulting limit is **1,448 bytes** (1,500 − 20 − 32), counting the five-byte TLS record header. Equality passes. The comparison applies only to the initial ClientHello. It is independent of observed segment boundaries, arrival intervals and the size of a socket read. A second ClientHello after an HRR is outside the comparison. The emulated over-limit outcome is a server-side TCP reset with no server TLS bytes. Real equipment may also hang until timeout or close with FIN. Those outcomes are outside this emulation.
 
-[P] In the prediction table below, a number means completion with that group. R4588 predicts completion with group 4588 after an HRR. F means ordinary TLS failure. L means rejection on the first-hello size condition. H means an HRR, a conformant second hello and an abort before successful completion. U means rejection of an unsupported initial share. P5 alone uses TLS 1.2. These are construction hypotheses. No emulation, demonstration or calibration endpoint in this table has a verified v2 label at design time.
+[X] In offline run `v2-size-baseline-1`, all 330 authenticated captures in `fixed-matrix-1` had a single TLS record containing the complete first ClientHello and 20-byte IPv4 and 32-byte TCP headers on the first client data segment. Initial record lengths were 241–250 bytes for P0, 1,463–1,472 for P1, 1,415–1,432 for P2, 241–244 for P3, 1,383–1,386 for P4 and 207–228 for P5. Consequently P2 and P4 fit this model even though they carry ML-KEM key shares. These are historical client measurements.
+
+[P] In the prediction table below, a number means completion with that group. R4588 predicts completion with group 4588 after an HRR. F means ordinary TLS failure. L means rejection on the first-hello size condition. T marks a size-boundary prediction for P6: an over-limit record predicts L, while a within-limit record predicts ordinary TLS failure because the base lacks group 4587. Mixed failure witnesses remain unresolved. H means an HRR, a conformant second hello and an abort before successful completion. U means rejection of an unsupported initial share. P5 alone uses TLS 1.2. These are construction hypotheses. No emulation, demonstration or calibration endpoint in this table has a verified v2 label at design time.
 
 | Endpoint | P0 | P1 | P2 | P3 | P4 | P5 | P6 | P7 | P8 |
 |---|---|---|---|---|---|---|---|---|---|
-| FX-01 | 29 | L | L | 29 | L | 29 | L | L | L |
+| FX-01 | 29 | L | 4588 | 29 | F | 29 | T | L | L |
 | FX-02 | 29 | 4588 | 4588 | H | F | F | F | F | F |
 | FX-03 | 29 | U | U | 29 | U | 29 | U | U | U |
-| CAL-05 | 29 | L | L | R4588 | L | F | L | L | L |
+| CAL-05 | 29 | L | 4588 | R4588 | F | F | T | L | L |
 | CAL-06 | F | 4588 | 4588 | H | F | F | F | F | F |
 | CAL-07 | 29 | U | U | 29 | U | 29 | 4587 | U | U |
 | DEMO-edge | F | 4588 | 4588 | R4588 | F | F | F | F | F |
@@ -113,7 +115,15 @@
 
 [Definition] The diagnostic question is “Which registered fault class is confirmed by the matched lab observations?” Its domain is `none`, `large_clienthello`, `hrr_failure` and `unknown_keyshare`. Require repeated observations with conformant offers, both packet decoders and the matched control. For `large_clienthello`, require the size condition and front-attributed closure when the identical profile completes against the direct base, with a shorter successful control. For `hrr_failure`, require the P3 on-wire HRR and second ClientHello, followed by server abort, and completion of the corresponding base's retry. For `unknown_keyshare`, require rejection of P1 containing both an unsupported share and a mutually supported share, successful completion of the same P1 on the matched base, and successful P0 on the fault endpoint. Unsupported-only offers cannot distinguish this case from ordinary lack of overlap. Other scored endpoints have the construction hypothesis `none`. An unconfirmed, conflicting or missing diagnostic witness leaves the cell unresolved. It never supplies evidence for `none`. Score this question separately and preserve the existing nine accuracy definitions.
 
-[P] The published failure criterion requires a fatal TLS alert. A silent close cannot satisfy it. A silent close on FX-01 or CAL-05 therefore remains outside confirmed accuracy ground truth under the published protocol. A TCP close alone has multiple possible causes. Successful repetitions on a control alone cannot establish the rejecting side or the reason for closure.
+[Definition] Only FX-01 and CAL-05 admit a reset-specific failure witness in v2. Require all five checks in each execution.
+
+1. Reassemble a complete initial ClientHello at the front. Require agreement on its complete record length, no parse error or TCP gap, and a server ACK covering the last byte.
+2. Require the first connection-terminating segment to be a server-side RST. The server must have sent zero TLS bytes. A prior FIN, timeout or TLS alert invalidates this witness.
+3. Match exactly one decoded decision-log entry by client address and port, record length, fixed threshold and UTC time for this connection. Require the measured length to exceed the limit. Authenticate the decoded decision log and capture digest.
+4. Require the below-limit P0 control to complete on the same endpoint in the same execution.
+5. Require all three repetitions, both decoders and each declared client implementation to agree on the failure class. Require the same result in the second independent execution.
+
+[Definition] A missing or ambiguous control, ACK, log or transport witness is `insufficient_evidence`. A malformed offer is `nonconformant_offer`, conflicting decoders give `parser_disagreement`, conflicting client evidence gives `contradiction`, and inconsistent repetitions or implementations give `nondeterministic`. None of those statuses supplies a label. Ordinary failed handshakes continue to require a fatal TLS alert.
 
 [P] With all three fault endpoints, 19 scored endpoints × 9 questions give 171 accuracy cells per configuration and policy. Three coverage questions add 57 cells and the diagnostic adds 19 separately scored cells. The five proposed calibration additions and the existing CAL-01/CAL-02 and both demo hops contribute zero scored cells. With FX-01 deferred, the corresponding scored totals are 162, 54 and 18.
 
