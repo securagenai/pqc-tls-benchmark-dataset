@@ -1,0 +1,118 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "v2 endpoint ground truth",
+  "type": "object",
+  "properties": {
+    "x25519mlkem768_supported": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ]
+    },
+    "secp256r1mlkem768_supported": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ]
+    },
+    "secp384r1mlkem1024_supported": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ]
+    },
+    "mlkem768_supported": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ]
+    },
+    "mlkem1024_supported": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ]
+    },
+    "any_hybrid_supported": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ]
+    },
+    "any_pq_pure_supported": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ]
+    },
+    "tls12_handshake_succeeds": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ]
+    },
+    "tls13_handshake_succeeds": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ]
+    },
+    "browser_like_outcome": {
+      "enum": [
+        "classical",
+        "hybrid",
+        "fail",
+        "unknown"
+      ]
+    },
+    "classical_forced_by_hrr": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown",
+        "not_applicable"
+      ]
+    },
+    "retry_behaviour": {
+      "enum": [
+        "accepts_classical_share",
+        "retries_to_hybrid",
+        "not_applicable",
+        "unknown"
+      ]
+    },
+    "pq_handshake_failure_class": {
+      "enum": [
+        "none",
+        "large_clienthello",
+        "hrr_failure",
+        "unknown_keyshare"
+      ]
+    }
+  },
+  "required": [
+    "x25519mlkem768_supported",
+    "secp256r1mlkem768_supported",
+    "secp384r1mlkem1024_supported",
+    "mlkem768_supported",
+    "mlkem1024_supported",
+    "any_hybrid_supported",
+    "any_pq_pure_supported",
+    "tls12_handshake_succeeds",
+    "tls13_handshake_succeeds",
+    "browser_like_outcome",
+    "classical_forced_by_hrr",
+    "retry_behaviour",
+    "pq_handshake_failure_class"
+  ],
+  "additionalProperties": false
+}

@@ -22,4 +22,4 @@ lab-image:
 
 .PHONY: selfcheck
 selfcheck:
-	python3 -B tools/selfcheck.py --input "$${INPUT:?set INPUT to an answers file}" --format "$${FORMAT:-json}" --truth "$${TRUTH:-v1}" --out "$${OUT:-runs/selfcheck}"
+	python3 -B $(if $(filter v2,$(TRUTH)),tools/selfcheck_v2.py,tools/selfcheck.py) --input "$${INPUT:?set INPUT to an answers file}" --format "$${FORMAT:-json}" --truth "$${TRUTH:-v1}" --out "$${OUT:-runs/selfcheck}"
