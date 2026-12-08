@@ -10,7 +10,8 @@ RUN echo "${OPENSSL_FIXED_SHA256}  openssl.tar.gz" | sha256sum -c - && tar xzf o
 RUN cd openssl-${OPENSSL_FIXED} \
  && ./Configure --prefix=/opt/openssl --libdir=lib --openssldir=/opt/openssl/ssl -Wl,-rpath,/opt/openssl/lib shared \
  && make -j4 && make install_sw install_ssldirs \
- && install -Dm644 LICENSE.txt /opt/licenses/openssl/LICENSE.txt
+ && install -Dm644 LICENSE.txt /opt/licenses/openssl/LICENSE.txt \
+ && install -m644 ACKNOWLEDGEMENTS.md /opt/licenses/openssl/
 RUN cd nginx-${NGINX_VERSION} && ./configure --prefix=/opt/nginx --with-http_ssl_module \
       --with-cc-opt="-I/opt/openssl/include" --with-ld-opt="-L/opt/openssl/lib -Wl,-rpath,/opt/openssl/lib" \
       --error-log-path=stderr --pid-path=/tmp/nginx.pid --http-client-body-temp-path=/tmp/client-body \

@@ -15,3 +15,7 @@ lab-up: lab-build-fixed $(if $(filter 1,$(LAB_LOCALHOST)),lab-build-loopback,)
 
 lab-down:
 	python3 -B lab/reusable/lab.py down
+
+.PHONY: lab-image
+lab-image:
+	python3 -B lab/reusable/build_fixed.py --package $(if $(LAB_SOURCES),--source "$(LAB_SOURCES)",)

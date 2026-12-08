@@ -7,3 +7,5 @@ Run your tool in a container on `pqcbench-v2-net` and use the printed DNS names 
 `make lab-down` stops the project and removes its network. Certificates persist under `~/.local/state/pqcbench-v2` by default. To choose another private location, set `PQC_LAB_STATE` to an absolute directory outside the checkout and use that setting for startup and measurement.
 
 The default topology comprises the eleven OpenSSL 3.5.7 scored endpoints and CAL-01 and CAL-02. [X] Run `fixed-matrix-1`, fixed-build startup and network inspection.
+
+Build the fixed server locally with `make lab-image`. The image tag combines the OpenSSL and nginx versions, for example `ghcr.io/securagenai/pqc-tls-lab:3.5.7-nginx1.30.4`. Mount locally generated certificates at runtime. The manual image workflow builds the linux/amd64 image from the same recipe.
