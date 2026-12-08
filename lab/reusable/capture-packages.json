@@ -1,0 +1,464 @@
+[
+  {
+    "package": "adduser",
+    "version": "3.152",
+    "filename": "pool/main/a/adduser/adduser_3.152_all.deb",
+    "sha256": "e50984d2e1ef6300e3fd51303839842189a077b10cb5cadff1923df10c61c493",
+    "archive": "debian"
+  },
+  {
+    "package": "libatomic1",
+    "version": "14.2.0-19",
+    "filename": "pool/main/g/gcc-14/libatomic1_14.2.0-19_amd64.deb",
+    "sha256": "212b399aae2f7299203d261a57e49372e09565a9a5ea971905f94a3960366c05",
+    "archive": "debian"
+  },
+  {
+    "package": "libbcg729-0",
+    "version": "1.1.1-3+deb13u1",
+    "filename": "pool/main/b/bcg729/libbcg729-0_1.1.1-3+deb13u1_amd64.deb",
+    "sha256": "5b0175dd97a54acae860a6b228683bad092ae5dd02eaf64fb4664b7b9b7e3f01",
+    "archive": "debian"
+  },
+  {
+    "package": "libbrotli1",
+    "version": "1.1.0-2+deb13u1",
+    "filename": "pool/updates/main/b/brotli/libbrotli1_1.1.0-2+deb13u1_amd64.deb",
+    "sha256": "db46824c60fee46aff3cc0be3e5f736bc606cae669b1fb17516a41e8073251a9",
+    "archive": "debian-security"
+  },
+  {
+    "package": "libcap2-bin",
+    "version": "1:2.75-10+deb13u1+b3",
+    "filename": "pool/main/libc/libcap2/libcap2-bin_2.75-10+deb13u1+b3_amd64.deb",
+    "sha256": "6404b8ee315ce3eb8e273981650e419ff0e91aed5213d4975a6895f98944ea80",
+    "archive": "debian"
+  },
+  {
+    "package": "libcares2",
+    "version": "1.34.5-1+deb13u1",
+    "filename": "pool/main/c/c-ares/libcares2_1.34.5-1+deb13u1_amd64.deb",
+    "sha256": "5034a2c34ea4730797df1a5f6a0ec142d7d09ce6923c06e167f08ad2e69a4218",
+    "archive": "debian"
+  },
+  {
+    "package": "libcom-err2",
+    "version": "1.47.2-3+b12",
+    "filename": "pool/main/e/e2fsprogs/libcom-err2_1.47.2-3+b12_amd64.deb",
+    "sha256": "bd43e020b8fed399db3eebf098111f10fba4c436fff99ccad72cc7e27c9764ec",
+    "archive": "debian"
+  },
+  {
+    "package": "libdbus-1-3",
+    "version": "1.16.2-2",
+    "filename": "pool/main/d/dbus/libdbus-1-3_1.16.2-2_amd64.deb",
+    "sha256": "bbcb711daff7e104b5f80f9b05475b6142674bfe65518a36a56e96a91068a3f5",
+    "archive": "debian"
+  },
+  {
+    "package": "libdeflate0",
+    "version": "1.23-2",
+    "filename": "pool/main/libd/libdeflate/libdeflate0_1.23-2_amd64.deb",
+    "sha256": "5fe37fb79d53f5c91da6ba3ac4c1a8453e1f2b1ff0e0ea45189c5338bbfdbf82",
+    "archive": "debian"
+  },
+  {
+    "package": "libexpat1",
+    "version": "2.9.0-1~deb13u1",
+    "filename": "pool/updates/main/e/expat/libexpat1_2.9.0-1~deb13u1_amd64.deb",
+    "sha256": "feff874772cae904ae4d24e917b35664952bec4b4ae9100a4edda5a7fa746832",
+    "archive": "debian-security"
+  },
+  {
+    "package": "libffi8",
+    "version": "3.4.8-2",
+    "filename": "pool/main/libf/libffi/libffi8_3.4.8-2_amd64.deb",
+    "sha256": "0ebdc340de33333639c3c63874cd4b15ac2e83dfa1ef3053b7eefaf4919f4f68",
+    "archive": "debian"
+  },
+  {
+    "package": "libgcrypt20",
+    "version": "1.11.0-7+deb13u1",
+    "filename": "pool/main/libg/libgcrypt20/libgcrypt20_1.11.0-7+deb13u1_amd64.deb",
+    "sha256": "f0eb41f8cb40896e0822e9ab65611e8383c12b721c76c54764f744abb4a8c247",
+    "archive": "debian"
+  },
+  {
+    "package": "libglib2.0-0t64",
+    "version": "2.84.4-3~deb13u5",
+    "filename": "pool/main/g/glib2.0/libglib2.0-0t64_2.84.4-3~deb13u5_amd64.deb",
+    "sha256": "e2baf92c57d1db1753e5781a61450d9a01e7833c7bd2dfe87776a6811c11ecc2",
+    "archive": "debian"
+  },
+  {
+    "package": "libgnutls30t64",
+    "version": "3.8.9-3+deb13u4",
+    "filename": "pool/main/g/gnutls28/libgnutls30t64_3.8.9-3+deb13u4_amd64.deb",
+    "sha256": "18a8bdfd91c7e3bcb01719d55a2b56849c7160b34f1f52b1c4fdfdd41bf1352b",
+    "archive": "debian"
+  },
+  {
+    "package": "libgpg-error0",
+    "version": "1.51-4",
+    "filename": "pool/main/libg/libgpg-error/libgpg-error0_1.51-4_amd64.deb",
+    "sha256": "22b95570fd41c113ef6f5651563b4d748292844baab1278a46eb940c1dec2322",
+    "archive": "debian"
+  },
+  {
+    "package": "libgssapi-krb5-2",
+    "version": "1.21.3-5+deb13u1",
+    "filename": "pool/main/k/krb5/libgssapi-krb5-2_1.21.3-5+deb13u1_amd64.deb",
+    "sha256": "30847c1fde4240567d7ed3aeab4f655dd591203758b857e85e824045aae70299",
+    "archive": "debian"
+  },
+  {
+    "package": "libidn2-0",
+    "version": "2.3.8-2",
+    "filename": "pool/main/libi/libidn2/libidn2-0_2.3.8-2_amd64.deb",
+    "sha256": "90b039bcdc4578f8e1c4935adf8dbb525e36a164deefdbbb8c45bac347d48278",
+    "archive": "debian"
+  },
+  {
+    "package": "libjbig0",
+    "version": "2.1-6.1+b2",
+    "filename": "pool/main/j/jbigkit/libjbig0_2.1-6.1+b2_amd64.deb",
+    "sha256": "95cbc44561651e1b3385454df08e8f2efe84498f6963a85259be2cc2fe798709",
+    "archive": "debian"
+  },
+  {
+    "package": "libjpeg62-turbo",
+    "version": "1:2.1.5-4",
+    "filename": "pool/main/libj/libjpeg-turbo/libjpeg62-turbo_2.1.5-4_amd64.deb",
+    "sha256": "5504299ad0e3c0a9ca9f962a68a650a040db52f9f416a109e74df48d55601d3f",
+    "archive": "debian"
+  },
+  {
+    "package": "libk5crypto3",
+    "version": "1.21.3-5+deb13u1",
+    "filename": "pool/main/k/krb5/libk5crypto3_1.21.3-5+deb13u1_amd64.deb",
+    "sha256": "7da07ee674b47f1f0be7cc89317c25310086a1f1761217d0f72e6ae2c5a69b84",
+    "archive": "debian"
+  },
+  {
+    "package": "libkeyutils1",
+    "version": "1.6.3-6",
+    "filename": "pool/main/k/keyutils/libkeyutils1_1.6.3-6_amd64.deb",
+    "sha256": "0b11ad17be0300b63ad4eeb4c6450fed24d34b7b740f23e5363dcb29ee6d5eba",
+    "archive": "debian"
+  },
+  {
+    "package": "libkrb5-3",
+    "version": "1.21.3-5+deb13u1",
+    "filename": "pool/main/k/krb5/libkrb5-3_1.21.3-5+deb13u1_amd64.deb",
+    "sha256": "47d71d6a7f2e59b9bae5f89602397594805113b95889ad18fa703cd53abafc97",
+    "archive": "debian"
+  },
+  {
+    "package": "libkrb5support0",
+    "version": "1.21.3-5+deb13u1",
+    "filename": "pool/main/k/krb5/libkrb5support0_1.21.3-5+deb13u1_amd64.deb",
+    "sha256": "3a0acd8b37955c0e102c756b52c97df2a31f67b96453c35dab70df218d309117",
+    "archive": "debian"
+  },
+  {
+    "package": "liblerc4",
+    "version": "4.0.0+ds-5",
+    "filename": "pool/main/l/lerc/liblerc4_4.0.0+ds-5_amd64.deb",
+    "sha256": "2e0c13c0ddbde12968c2c713c2e0474a5b78e90d5216031256a725e8c76aa31c",
+    "archive": "debian"
+  },
+  {
+    "package": "liblua5.4-0",
+    "version": "5.4.7-1+b2",
+    "filename": "pool/main/l/lua5.4/liblua5.4-0_5.4.7-1+b2_amd64.deb",
+    "sha256": "3456e23667f21a5bea4f2182ec878621bf4c47fbc9819fdaad8835d6d1ee6247",
+    "archive": "debian"
+  },
+  {
+    "package": "libmaxminddb0",
+    "version": "1.12.2-1",
+    "filename": "pool/main/libm/libmaxminddb/libmaxminddb0_1.12.2-1_amd64.deb",
+    "sha256": "025e1acec95ff56c44c0cb21c4c5fc42eeae323c263900729931ea5a1b95bc21",
+    "archive": "debian"
+  },
+  {
+    "package": "libncursesw6",
+    "version": "6.5+20250216-2",
+    "filename": "pool/main/n/ncurses/libncursesw6_6.5+20250216-2_amd64.deb",
+    "sha256": "47baa2e11579583654583a066b69bd5a5d2f22423081f707ed6c0c3ba6d538b7",
+    "archive": "debian"
+  },
+  {
+    "package": "libnghttp2-14",
+    "version": "1.64.0-1.1+deb13u1",
+    "filename": "pool/main/n/nghttp2/libnghttp2-14_1.64.0-1.1+deb13u1_amd64.deb",
+    "sha256": "896cb217537c09251fb909b8541349010ac279d802d871e98c06a62a2c67ce2c",
+    "archive": "debian"
+  },
+  {
+    "package": "libnghttp3-9",
+    "version": "1.8.0-1",
+    "filename": "pool/main/n/nghttp3/libnghttp3-9_1.8.0-1_amd64.deb",
+    "sha256": "388e4c33b72829cbf0d098afdc8539fa5ba7458eddb077f5538fdb4d5538716b",
+    "archive": "debian"
+  },
+  {
+    "package": "libnl-3-200",
+    "version": "3.7.0-2",
+    "filename": "pool/main/libn/libnl3/libnl-3-200_3.7.0-2_amd64.deb",
+    "sha256": "ce5c153953016be42def7b105f37d55eae07a9608d1dfe6bcb03cc017fc384cb",
+    "archive": "debian"
+  },
+  {
+    "package": "libnl-genl-3-200",
+    "version": "3.7.0-2",
+    "filename": "pool/main/libn/libnl3/libnl-genl-3-200_3.7.0-2_amd64.deb",
+    "sha256": "8f2f81ef4c6f8636f0b0cb2ff40b3c54a497d121f49c485620ae43c94782cd94",
+    "archive": "debian"
+  },
+  {
+    "package": "libnl-route-3-200",
+    "version": "3.7.0-2",
+    "filename": "pool/main/libn/libnl3/libnl-route-3-200_3.7.0-2_amd64.deb",
+    "sha256": "1c8c95542688996cff8e954583642b10a3bd78b69954f565fda62144c2bc3897",
+    "archive": "debian"
+  },
+  {
+    "package": "libopencore-amrnb0",
+    "version": "0.1.6-1+b2",
+    "filename": "pool/main/o/opencore-amr/libopencore-amrnb0_0.1.6-1+b2_amd64.deb",
+    "sha256": "25ec8a9f76a9b4377e676c3223d59eed5a0a3a943438c8cab066238328b24315",
+    "archive": "debian"
+  },
+  {
+    "package": "libopus0",
+    "version": "1.5.2-2",
+    "filename": "pool/main/o/opus/libopus0_1.5.2-2_amd64.deb",
+    "sha256": "794056db33d71b2ac4bd8b5a4eb23b627bcb8a49d123c33b6e841a996253a067",
+    "archive": "debian"
+  },
+  {
+    "package": "libp11-kit0",
+    "version": "0.25.5-3",
+    "filename": "pool/main/p/p11-kit/libp11-kit0_0.25.5-3_amd64.deb",
+    "sha256": "784bf2063e166c8bc851a32623b74ebd85c499043a9d57c5bbd64fa63447f45a",
+    "archive": "debian"
+  },
+  {
+    "package": "libpcap0.8t64",
+    "version": "1.10.5-2",
+    "filename": "pool/main/libp/libpcap/libpcap0.8t64_1.10.5-2_amd64.deb",
+    "sha256": "6a756d536a5b0cd3ef92f19ff9f22ed80c66baadbc0fe55d599f4aa0c27d3f86",
+    "archive": "debian"
+  },
+  {
+    "package": "libpython3-stdlib",
+    "version": "3.13.5-1",
+    "filename": "pool/main/p/python3-defaults/libpython3-stdlib_3.13.5-1_amd64.deb",
+    "sha256": "7e142ed64a81ccdd39714f213467bd365736ef341adb2be11be981f638b9175f",
+    "archive": "debian"
+  },
+  {
+    "package": "libpython3.13-minimal",
+    "version": "3.13.5-2+deb13u5",
+    "filename": "pool/main/p/python3.13/libpython3.13-minimal_3.13.5-2+deb13u5_amd64.deb",
+    "sha256": "a4aa6a9a8c77f87bfe545e1d14ec42c001d189ace90e3aa75deec882b39dee49",
+    "archive": "debian"
+  },
+  {
+    "package": "libpython3.13-stdlib",
+    "version": "3.13.5-2+deb13u5",
+    "filename": "pool/main/p/python3.13/libpython3.13-stdlib_3.13.5-2+deb13u5_amd64.deb",
+    "sha256": "db161322a3481d2c0c3b9a3b9a03c3ab0e2b1718f54b88755fb4a3f939165b84",
+    "archive": "debian"
+  },
+  {
+    "package": "libreadline8t64",
+    "version": "8.2-6",
+    "filename": "pool/main/r/readline/libreadline8t64_8.2-6_amd64.deb",
+    "sha256": "eeadf2b5e755c9f183883feea2d9b5b28560284275d5f54d3e55d0923b1d0967",
+    "archive": "debian"
+  },
+  {
+    "package": "libsbc1",
+    "version": "2.1-1",
+    "filename": "pool/main/s/sbc/libsbc1_2.1-1_amd64.deb",
+    "sha256": "367a4355c925bbb4d197985a2dae5eff293baace58a16a3e8efaf50208f12a6b",
+    "archive": "debian"
+  },
+  {
+    "package": "libsharpyuv0",
+    "version": "1.5.0-0.1",
+    "filename": "pool/main/libw/libwebp/libsharpyuv0_1.5.0-0.1_amd64.deb",
+    "sha256": "51934833d909588f7761fd84362114e90d8d2d38af57edf5df5c4a705e037547",
+    "archive": "debian"
+  },
+  {
+    "package": "libsmi2t64",
+    "version": "0.4.8+dfsg2-17+b1",
+    "filename": "pool/main/libs/libsmi/libsmi2t64_0.4.8+dfsg2-17+b1_amd64.deb",
+    "sha256": "c5bef97b6d4c74879993f217a46395500004f186f92e007135496bf4ca2c1085",
+    "archive": "debian"
+  },
+  {
+    "package": "libsnappy1v5",
+    "version": "1.2.2-1",
+    "filename": "pool/main/s/snappy/libsnappy1v5_1.2.2-1_amd64.deb",
+    "sha256": "53ec5f1050d64375a63cd1c30ee4a6d21ef0cfd485f9999aa0b70dd424ca3465",
+    "archive": "debian"
+  },
+  {
+    "package": "libspandsp2t64",
+    "version": "0.0.6+dfsg-2.2",
+    "filename": "pool/main/s/spandsp/libspandsp2t64_0.0.6+dfsg-2.2_amd64.deb",
+    "sha256": "f36c92d0ecf2035502def728e64d6a2817544748091eccbc1714dc8604525b84",
+    "archive": "debian"
+  },
+  {
+    "package": "libspeexdsp1",
+    "version": "1.2.1-3",
+    "filename": "pool/main/s/speexdsp/libspeexdsp1_1.2.1-3_amd64.deb",
+    "sha256": "4f0f6fc83b2f9fbb85b5a1c1470033979bbcd4c72d2177fea98a55f014c4391e",
+    "archive": "debian"
+  },
+  {
+    "package": "libssh-4",
+    "version": "0.11.5-0+deb13u1",
+    "filename": "pool/main/libs/libssh/libssh-4_0.11.5-0+deb13u1_amd64.deb",
+    "sha256": "bc8cbc13617d1b21fa6f686f9f269a4f849f00624d5bb179785a058981701233",
+    "archive": "debian"
+  },
+  {
+    "package": "libtasn1-6",
+    "version": "4.20.0-2+deb13u1",
+    "filename": "pool/main/libt/libtasn1-6/libtasn1-6_4.20.0-2+deb13u1_amd64.deb",
+    "sha256": "23fec6e06583ce2bad9b2c04c9b485e90440e259b1abf8677cd80d3ce60831ad",
+    "archive": "debian"
+  },
+  {
+    "package": "libtiff6",
+    "version": "4.7.0-3+deb13u3",
+    "filename": "pool/main/t/tiff/libtiff6_4.7.0-3+deb13u3_amd64.deb",
+    "sha256": "6bb2038f36817ae1ee6d33df03917b21835dcc2e0f3e3e80a71390e83c171173",
+    "archive": "debian"
+  },
+  {
+    "package": "libunistring5",
+    "version": "1.3-2",
+    "filename": "pool/main/libu/libunistring/libunistring5_1.3-2_amd64.deb",
+    "sha256": "6dd3490bef06ea1096f32d10766b7e016cf579bfae8451d1b7df15ce05b8aa46",
+    "archive": "debian"
+  },
+  {
+    "package": "libwebp7",
+    "version": "1.5.0-0.1",
+    "filename": "pool/main/libw/libwebp/libwebp7_1.5.0-0.1_amd64.deb",
+    "sha256": "c749744b04abdd1426b0c7718e516362c03a557c5151662092d6d4f2cef6e7c1",
+    "archive": "debian"
+  },
+  {
+    "package": "libwireshark-data",
+    "version": "4.4.19-0+deb13u1",
+    "filename": "pool/updates/main/w/wireshark/libwireshark-data_4.4.19-0+deb13u1_all.deb",
+    "sha256": "217534b05ac05933fb1f41b2e2683e77f1f1c1759bfbb4086c9a7d0bf9ec01f5",
+    "archive": "debian-security"
+  },
+  {
+    "package": "libwireshark18",
+    "version": "4.4.19-0+deb13u1",
+    "filename": "pool/updates/main/w/wireshark/libwireshark18_4.4.19-0+deb13u1_amd64.deb",
+    "sha256": "ea488b7026394a9a08a37d60da84933cc93f7040f5c5e0cba3e303434e539d0d",
+    "archive": "debian-security"
+  },
+  {
+    "package": "libwiretap15",
+    "version": "4.4.19-0+deb13u1",
+    "filename": "pool/updates/main/w/wireshark/libwiretap15_4.4.19-0+deb13u1_amd64.deb",
+    "sha256": "680ef5d8d9ebe41a0abdf26e0b8fb580d902b23aecc7df31508280e4ab1f776d",
+    "archive": "debian-security"
+  },
+  {
+    "package": "libwsutil16",
+    "version": "4.4.19-0+deb13u1",
+    "filename": "pool/updates/main/w/wireshark/libwsutil16_4.4.19-0+deb13u1_amd64.deb",
+    "sha256": "2d55b65228158d30bdbb5ab81dbdeb2c77a1abb36d17943e6fe32e2ef7a6f111",
+    "archive": "debian-security"
+  },
+  {
+    "package": "libxml2",
+    "version": "2.12.7+dfsg+really2.9.14-2.1+deb13u3",
+    "filename": "pool/main/libx/libxml2/libxml2_2.12.7+dfsg+really2.9.14-2.1+deb13u3_amd64.deb",
+    "sha256": "e0c6b63ce4602a036a526f60fe5e6c1586710688058d98fc1001b9b3147b7efd",
+    "archive": "debian"
+  },
+  {
+    "package": "media-types",
+    "version": "13.0.0",
+    "filename": "pool/main/m/media-types/media-types_13.0.0_all.deb",
+    "sha256": "0788e4b0b72db1bcf74a19cb24c3511e7770ad0b341f0f30e361701c3072f53e",
+    "archive": "debian"
+  },
+  {
+    "package": "netbase",
+    "version": "6.5",
+    "filename": "pool/main/n/netbase/netbase_6.5_all.deb",
+    "sha256": "76bafa92947ebd37b0a6f9ec6570412041f56edebc1c66d323731216d318471e",
+    "archive": "debian"
+  },
+  {
+    "package": "python3",
+    "version": "3.13.5-1",
+    "filename": "pool/main/p/python3-defaults/python3_3.13.5-1_amd64.deb",
+    "sha256": "c1388174dc7140e6c19a6dd39f8a0dcb38a835cd66c65644e0dded43d5223cb0",
+    "archive": "debian"
+  },
+  {
+    "package": "python3-minimal",
+    "version": "3.13.5-1",
+    "filename": "pool/main/p/python3-defaults/python3-minimal_3.13.5-1_amd64.deb",
+    "sha256": "a5d2371bebf3689f676e3f3bae800371bcc4392a8a51269e23d528249b399615",
+    "archive": "debian"
+  },
+  {
+    "package": "python3.13",
+    "version": "3.13.5-2+deb13u5",
+    "filename": "pool/main/p/python3.13/python3.13_3.13.5-2+deb13u5_amd64.deb",
+    "sha256": "460c1fd72845516ac3ce9d1686916f3ab2e4c86f8a9746e14d26243a47e2b98d",
+    "archive": "debian"
+  },
+  {
+    "package": "python3.13-minimal",
+    "version": "3.13.5-2+deb13u5",
+    "filename": "pool/main/p/python3.13/python3.13-minimal_3.13.5-2+deb13u5_amd64.deb",
+    "sha256": "c1fda9e7b1bf15b2fa75a238d8a8710e142fe14c722fc650c5fc614f078c9073",
+    "archive": "debian"
+  },
+  {
+    "package": "readline-common",
+    "version": "8.2-6",
+    "filename": "pool/main/r/readline/readline-common_8.2-6_all.deb",
+    "sha256": "f77e8aa0bf0de618f11cb0b21658a4ed60f177d63b3cf26d7fc3706b6d0eaaa9",
+    "archive": "debian"
+  },
+  {
+    "package": "tcpdump",
+    "version": "4.99.5-2",
+    "filename": "pool/main/t/tcpdump/tcpdump_4.99.5-2_amd64.deb",
+    "sha256": "c35a180eb0ee118976c4648473de0beb36788dc2ec6986ab880722f5a9868ba6",
+    "archive": "debian"
+  },
+  {
+    "package": "tshark",
+    "version": "4.4.19-0+deb13u1",
+    "filename": "pool/updates/main/w/wireshark/tshark_4.4.19-0+deb13u1_amd64.deb",
+    "sha256": "3060f377217d7f1ec3bd45e29a8df5705da4a1a4f6c0016b21edd242f5bbcfcd",
+    "archive": "debian-security"
+  },
+  {
+    "package": "wireshark-common",
+    "version": "4.4.19-0+deb13u1",
+    "filename": "pool/updates/main/w/wireshark/wireshark-common_4.4.19-0+deb13u1_amd64.deb",
+    "sha256": "c684007f371b363404d1833adba7e45afccc534491c93b780ba12c7115c5806b",
+    "archive": "debian-security"
+  }
+]

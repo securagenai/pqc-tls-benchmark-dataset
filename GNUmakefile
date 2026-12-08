@@ -1,0 +1,17 @@
+include Makefile
+
+.PHONY: lab-build-fixed lab-build-observers lab-build-loopback lab-up lab-down
+lab-build-fixed:
+	python3 -B lab/reusable/build_fixed.py $(if $(LAB_SOURCES),--source "$(LAB_SOURCES)",)
+
+lab-build-observers:
+	python3 -B lab/reusable/build_observers.py
+
+lab-build-loopback:
+	docker build --no-cache --pull=false --network=none --tag pqcbench-v2/loopback:1 lab/reusable/loopback
+
+lab-up: lab-build-fixed $(if $(filter 1,$(LAB_LOCALHOST)),lab-build-loopback,)
+	python3 -B lab/reusable/lab.py up $(if $(filter 1,$(LAB_LOCALHOST)),--localhost,)
+
+lab-down:
+	python3 -B lab/reusable/lab.py down

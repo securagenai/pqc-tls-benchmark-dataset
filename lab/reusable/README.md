@@ -1,0 +1,9 @@
+# Fixed-build TLS lab
+
+From the repository root, run `make lab-up` with Docker Compose, Python 3.11 or later, and the OpenSSL command-line client installed. To use local source tarballs, set `LAB_SOURCES` to the directory containing the OpenSSL and nginx archives named in `lab/versions.env`. The build verifies their SHA-256 digests before compiling. The endpoint map and the path to the public lab CA certificate appear at startup.
+
+Run your tool in a container on `pqcbench-v2-net` and use the printed DNS names on port 443. Mount the public CA certificate if your tool needs it. Keep the CA signing key on the host. On Docker Desktop for macOS or Windows, run containerized clients the same way. For a host-native client, run `make lab-up LAB_LOCALHOST=1` in a terminal and keep it open. Use the printed loopback port and the endpoint’s lab hostname for SNI and certificate validation. The localhost profile uses Docker's standard-input/output connection to a helper on the internal network. Press Ctrl+C to close the loopback listeners. In a separate terminal, use `make lab-down` to stop the project. [X] Run `fixed-matrix-1`, localhost profile and listener inspection.
+
+`make lab-down` stops the project and removes its network. Certificates persist under `~/.local/state/pqcbench-v2` by default. To choose another private location, set `PQC_LAB_STATE` to an absolute directory outside the checkout and use that setting for startup and measurement.
+
+The default topology comprises the eleven OpenSSL 3.5.7 scored endpoints and CAL-01 and CAL-02. [X] Run `fixed-matrix-1`, fixed-build startup and network inspection.
