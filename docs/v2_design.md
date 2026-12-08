@@ -1,12 +1,14 @@
 # Proposed v2 endpoint and question design
 
-[P] This proposal precedes group-availability checks, calibration and label acquisition. Construction predictions below are hypotheses. The label protocol requires confirmed live observations before a value enters ground truth. [Verification protocol](verification_protocol.md).
+[P] These construction predictions precede calibration and label acquisition. Construction predictions below are hypotheses. The label protocol requires confirmed live observations before a value enters ground truth. [Verification protocol](verification_protocol.md).
 
-[Definition] The v2 scored set comprises the eleven fixed-build v1 endpoints and five proposed additions. Calibration endpoints are separate. RT-03-cve was a v1-only control and was not rerun. The historical comparison in D3 covers the eleven common endpoints. The offline v1 self-check retains all twelve.
+[Definition] The proposed v2 scored set comprises eleven fixed-build v1 endpoints, five group-configuration endpoints and three fault emulations. Calibration endpoints are separate. RT-03-cve was a v1-only control and was not rerun. The historical comparison in D3 covers the eleven common endpoints. The offline v1 self-check retains all twelve.
 
 ## Endpoints and contrasts
 
-[P] Use nginx 1.30.4 with OpenSSL 3.5.7. Before configuring endpoints, check that this exact build accepts each group and stop on rejection. Reserve KX-13 through KX-17 to avoid reusing earlier taxonomy proposal identifiers. Place services in a new compose file on the dedicated internal network. Use the existing hostname convention and allocate addresses on that project's subnet at startup.
+[X] In run `v2-group-syntax-1`, network-disabled `nginx -t` checks on nginx 1.30.4 with OpenSSL 3.5.7 accepted SecP256r1MLKEM768, SecP384r1MLKEM1024 and MLKEM1024 individually.
+
+[P] Reserve KX-13 through KX-17 to avoid reusing earlier taxonomy proposal identifiers. Place services in a new compose file on the dedicated internal network. Use the existing hostname convention and allocate addresses on that project's subnet at startup.
 
 | ID and proposed hostname | TLS | Ordered groups in one preference tuple | Purpose and contrast |
 |---|---|---|---|
@@ -18,7 +20,7 @@
 | CAL-03 · cal03.lab.test | 1.2, 1.3 | X25519MLKEM768, SecP256r1MLKEM768, SecP384r1MLKEM1024, MLKEM768, MLKEM1024, X25519, prime256v1 | Unscored positive inventory for all five named groups. |
 | CAL-04 · cal04.lab.test | 1.2 | prime256v1 | Unscored negative inventory and TLS 1.3 failure. Together with CAL-03, separates absence from lack of an executable observation. |
 
-[P] The design omits a scored all-hybrid endpoint and a new retry profile. These would answer separate preference questions. Use CAL-01 through CAL-04 for calibration. Record unsupported output states explicitly and stop before freeze if any mapping still lacks support.
+[P] The design omits a scored all-hybrid endpoint and a new retry profile. These would answer separate preference questions. Use CAL-01 through CAL-04 for group calibration and CAL-05 through CAL-07 for fault calibration. Record unsupported output states explicitly and stop before freeze if any mapping still lacks support.
 
 ## Profiles and predictions
 
@@ -38,7 +40,25 @@
 | CAL-03 | 29 | 4588 | 4588 | 29 | 513 | 29 | 4587 | 4589 | 514 |
 | CAL-04 | F | F | F | F | F | 23 | F | F | F |
 
-[P] For the retained fixed-build endpoints, carry the accepted P0–P5 construction expectations forward. Before acquisition in Part B, register a prediction for every new profile on every retained endpoint, including those using the OpenSSL default group list. Confirm the effective fixed-build defaults from the pinned source before writing those predictions. Two independent executions of the full scored matrix would each contain 144 endpoint/profile cells before repetitions and client multiplicity. Any disagreement with a registered prediction stops acquisition for review.
+[P] The retained primary endpoints keep their v1 P0–P5 construction expectations. None of their configured lists includes 4587, 4589 or 514. CAL-02 includes 514. R23 and R4588 denote successful completion after a retry to the named group. The notation F denotes a conformant offer and expected TLS failure. The following are construction predictions for v2. [V] The pinned OpenSSL 3.5.7 source defines the fixed-build default group list in `ssl/t1_lib.c`, macro `TLS_DEFAULT_GROUP_LIST`. [OpenSSL 3.5.7](https://github.com/openssl/openssl/blob/openssl-3.5.7/ssl/t1_lib.c).
+
+| Endpoint | Configured group list | TLS | P0 | P1 | P2 | P3 | P4 | P5 | P6 | P7 | P8 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| KX-01 | `X25519:prime256v1` | 1.2, 1.3 | 29 | 29 | F | 29 | F | 29 | F | F | F |
+| KX-02 | `X25519MLKEM768:X25519:prime256v1` | 1.2, 1.3 | 29 | 4588 | 4588 | 29 | F | 29 | F | F | F |
+| PV-01 | `X25519:prime256v1` | 1.2 | F | F | F | F | F | 29 | F | F | F |
+| RT-01 | `X25519MLKEM768/X25519:prime256v1` | 1.3 | 29 | 4588 | 4588 | R4588 | F | F | F | F | F |
+| RT-03-fixed | `DEFAULT` | 1.3 | 29 | 4588 | 4588 | R4588 | F | F | F | F | F |
+| KX-03 | `X25519/X25519MLKEM768:prime256v1` | 1.2, 1.3 | 29 | 29 | 4588 | 29 | F | 29 | F | F | F |
+| KX-04 | `X25519MLKEM768` | 1.2, 1.3 | F | 4588 | 4588 | R4588 | F | F | F | F | F |
+| KX-05 | `MLKEM768:X25519:prime256v1` | 1.2, 1.3 | 29 | 29 | F | 29 | 513 | 29 | F | F | F |
+| KX-02-t13 | `X25519MLKEM768:X25519:prime256v1` | 1.3 | 29 | 4588 | 4588 | 29 | F | F | F | F | F |
+| RT-02 | `prime256v1/X25519MLKEM768:X25519` | 1.3 | R23 | R23 | 4588 | 29 | F | F | F | F | F |
+| KX-03a | `X25519:X25519MLKEM768:prime256v1` | 1.2, 1.3 | 29 | 4588 | 4588 | 29 | F | 29 | F | F | F |
+| CAL-01 | `DEFAULT` | 1.2, 1.3 | 29 | 4588 | 4588 | R4588 | F | 29 | F | F | F |
+| CAL-02 | `secp384r1/MLKEM1024:X25519MLKEM768:X25519:prime256v1` | 1.2, 1.3 | 29 | 4588 | 4588 | 29 | F | 29 | F | F | 514 |
+
+[P] Two independent executions of the full proposed scored matrix would each contain 171 endpoint/profile cells before repetitions and client multiplicity. Any disagreement with a registered prediction stops acquisition for review.
 
 ## Questions and semantic crosswalk
 
@@ -59,4 +79,46 @@
 | classical_forced_by_hrr | classical_forced_by_hrr | Confirmed P1 classical negotiation with retry gives yes. P1 failure gives not applicable. |
 | retry_behaviour | retry_behaviour | Preserve the v1 P2 capability gate and P3 result categories. P3 tests the 4588 offer only. |
 
-[P] Nine accuracy questions × sixteen scored endpoints give **144 accuracy cells per tool configuration and policy**. The three coverage questions contribute 48 further cells. Add versioned semantic schemas under `schemas/semantic-v2/` in Part B, with yes/no/unknown for accuracy and the existing per-question categorical domains for coverage. Preserve all v1 schemas and historical identifiers.
+[P] The eleven fixed-build endpoints and five group additions contribute 144 accuracy cells and 48 coverage cells per tool configuration and policy. The fault emulations add separate contrasts and are included in the proposed totals below. Add versioned semantic schemas under `schemas/semantic-v2/` in Part B, with yes/no/unknown for accuracy and the existing per-question categorical domains for coverage. Preserve all v1 schemas and historical identifiers.
+
+## Additional v2 comparisons
+
+[P] Three scored fault emulations extend the proposed primary set. Each isolates a wire-observable failure class in an owned lab service. The contrasts concern handshake behaviour only and imply no attribution to a product. The TLS configurations and initial predictions below precede live acquisition. The eleven historical fixed-build endpoints remain the entire scope of the historical consistency comparison.
+
+| ID | TLS | Base groups | Purpose and contrast |
+|---|---|---|---|
+| FX-01 | 1.2, 1.3 | KX-02 | First-ClientHello size limit in front of the otherwise identical hybrid-capable server. Compare with KX-02. |
+| FX-02 | 1.3 | RT-01 | Abort with a fatal TLS alert on a conformant second ClientHello after an HRR. Compare with the completing RT-01 exchange. |
+| FX-03 | 1.2, 1.3 | KX-01 | Reject an offered key share outside the configured group set, even when another offered share is acceptable. Compare with KX-01. |
+| CAL-05 | 1.3 | RT-01 | Calibration counterpart for the first-hello limit. P3 can exercise a larger second ClientHello after its short initial offer. |
+| CAL-06 | 1.2, 1.3 | KX-04 | Calibration counterpart for post-HRR failure on a hybrid-only base. |
+| CAL-07 | 1.2, 1.3 | KX-13 | Calibration counterpart for rejection of an unknown share on a server that accepts the P6 hybrid. |
+| DEMO-edge | 1.3 | X25519MLKEM768 | TLS termination at a hybrid-only edge. Contrast with the origin independently observed from inside the lab. |
+| DEMO-origin | 1.2, 1.3 | X25519, prime256v1 | Classical-only TLS on the internal edge-to-origin hop. External evidence about the origin is unknown. |
+
+[Definition] The size comparison uses the complete first TLS ClientHello, including its four-byte handshake header and excluding record and transport headers. The proposed limit is 1,024 bytes. Equality passes. The second ClientHello on the same connection is outside this comparison. TCP segment boundaries and arrival intervals are outside the definition. [X] Offline reassembly of the 330 digest-checked captures from run `fixed-matrix-1` with `tools.tlsparse` gave 202–245 bytes for P0/P3/P5 and 1,378–1,467 for P1/P2/P4. The P6–P8 sizes remain hypotheses before acquisition.
+
+[P] In the prediction table below, a number means completion with that group. R4588 predicts completion with group 4588 after an HRR. F means ordinary TLS failure. L means rejection on the first-hello size condition. H means an HRR, a conformant second hello and an abort before successful completion. U means rejection of an unsupported initial share. P5 alone uses TLS 1.2. These are construction hypotheses. No emulation, demonstration or calibration endpoint in this table has a verified v2 label at design time.
+
+| Endpoint | P0 | P1 | P2 | P3 | P4 | P5 | P6 | P7 | P8 |
+|---|---|---|---|---|---|---|---|---|---|
+| FX-01 | 29 | L | L | 29 | L | 29 | L | L | L |
+| FX-02 | 29 | 4588 | 4588 | H | F | F | F | F | F |
+| FX-03 | 29 | U | U | 29 | U | 29 | U | U | U |
+| CAL-05 | 29 | L | L | R4588 | L | F | L | L | L |
+| CAL-06 | F | 4588 | 4588 | H | F | F | F | F | F |
+| CAL-07 | 29 | U | U | 29 | U | 29 | 4587 | U | U |
+| DEMO-edge | F | 4588 | 4588 | R4588 | F | F | F | F | F |
+| DEMO-origin | 29 | 29 | F | 29 | F | 29 | F | F | F |
+
+[Definition] The diagnostic question is “Which registered fault class is confirmed by the matched lab observations?” Its domain is `none`, `large_clienthello`, `hrr_failure` and `unknown_keyshare`. Require repeated observations with conformant offers, both packet decoders and the matched control. For `large_clienthello`, require the size condition and front-attributed closure when the identical profile completes against the direct base, with a shorter successful control. For `hrr_failure`, require the P3 on-wire HRR and second ClientHello, followed by server abort, and completion of the corresponding base's retry. For `unknown_keyshare`, require rejection of P1 containing both an unsupported share and a mutually supported share, successful completion of the same P1 on the matched base, and successful P0 on the fault endpoint. Unsupported-only offers cannot distinguish this case from ordinary lack of overlap. Other scored endpoints have the construction hypothesis `none`. An unconfirmed, conflicting or missing diagnostic witness leaves the cell unresolved. It never supplies evidence for `none`. Score this question separately and preserve the existing nine accuracy definitions.
+
+[P] The published failure criterion requires a fatal TLS alert. A silent close cannot satisfy it. A silent close on FX-01 or CAL-05 therefore remains outside confirmed accuracy ground truth under the published protocol. A TCP close alone has multiple possible causes. Successful repetitions on a control alone cannot establish the rejecting side or the reason for closure.
+
+[P] With all three fault endpoints, 19 scored endpoints × 9 questions give 171 accuracy cells per configuration and policy. Three coverage questions add 57 cells and the diagnostic adds 19 separately scored cells. The five proposed calibration additions and the existing CAL-01/CAL-02 and both demo hops contribute zero scored cells. With FX-01 deferred, the corresponding scored totals are 162, 54 and 18.
+
+[P] Add Nmap as the fifth tool with the documented TLS cipher-enumeration script on port 443. Pin its source and dependencies, record its TLS library and reachability options, and register all calibration exposure independently of scored acquisition. Include the December pqaudit CBOM export on calibration endpoints. Archive the version-specific mapping before scored acquisition.
+
+[P] Derive CycloneDX 1.6 and 1.7 reference files deterministically from the v2 truth. Include the endpoint identity and distinguish an explicitly observed negative profile result from an unlisted inventory item. The negative observation needs a documented v2 representation and a regression vector. An unlisted item alone remains an inventory omission under the existing policies. Require a strict and lenient round-trip acceptance test for every expressible cell. Mark behaviour or diagnostic questions without a supported representation as unexpressible.
+
+[P] Both hops of the demonstration receive separate client-matrix records, including independent internal observations of the origin. No scanner exposure is planned on either hop. Public staging, DNS, ACME and external verification are a separate future design, with deployment subject to separate authorization.
