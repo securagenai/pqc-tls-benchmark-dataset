@@ -13,8 +13,8 @@ import matrix
 class ReusableLab(unittest.TestCase):
     def test_compose_separation(self):
         rows = lab.endpoints()
-        self.assertEqual(len(rows), 13)
-        self.assertEqual(len({r["host"] for r in rows}), 13)
+        self.assertEqual(len(rows), 20)
+        self.assertEqual(len({r["host"] for r in rows}), 20)
         default = lab.compose_model(rows, Path("/state"))
         self.assertTrue(default["networks"]["lab"]["internal"])
         self.assertEqual(default["networks"]["lab"]["name"], "pqcbench-lab-net")
@@ -40,7 +40,7 @@ class ReusableLab(unittest.TestCase):
     def test_local_release_image(self):
         from build_fixed import package_tag
         tag = package_tag()
-        self.assertEqual(tag, "ghcr.io/securagenai/pqc-tls-lab:1.2.0")
+        self.assertEqual(tag, "ghcr.io/securagenai/pqc-tls-lab:2.0.0")
         services = lab.compose_model(lab.endpoints(), Path("/state"), tag)["services"]
         for name, spec in services.items():
             if name != "loopback":

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.0
+
+Added a 16-endpoint lab design, four calibration endpoints and an optional two-hop demonstration. Two independent executions verify the nine client profiles. The release includes the twelve-question ground truth, reference CycloneDX 1.6 and 1.7 CBOMs, offline replay and self-check support for v2. Scanner measurements under the v2 design will follow in a later minor release.
+
 ## 1.2.0
 
 Added a reusable fixed-build lab for eleven primary endpoints and two calibration endpoints.

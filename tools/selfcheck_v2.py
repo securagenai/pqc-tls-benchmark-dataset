@@ -13,13 +13,13 @@ sys.path.insert(0, str(ROOT))
 from tools import selfcheck as v1
 from tools.validate_semantics import validate
 from tools.v2_cbom import read_inventories
-from tools.v2_semantics import ACCURACY, COVERAGE, DIAGNOSTIC
+from tools.v2_semantics import ACCURACY, COVERAGE
 
 SCHEMA = json.loads((ROOT / "schemas/semantic-v2/truth_questions.schema.json").read_text())
 GROUND_SCHEMA = json.loads((ROOT / "schemas/semantic-v2/ground_truth.schema.json").read_text())
 GROUND_SCHEMA["properties"]["endpoints"]["additionalProperties"] = SCHEMA
-QUESTIONS = (*ACCURACY, *COVERAGE, DIAGNOSTIC)
-TRUTH = ROOT / "eval/v2/ground_truth.json"
+QUESTIONS = (*ACCURACY, *COVERAGE)
+TRUTH = ROOT / "measurements/v2/ground_truth.json"
 
 
 def supplied_cells(rows, endpoints):
@@ -70,7 +70,6 @@ def report(path, fmt, truth_path):
     ran = {ep for ep, q in supplied}
     cells = []
     counts = {p: dict(correct=0, wrong=0, abstained=0, descriptive_only=0) for p in v1.POLICIES}
-    diagnostic = {p: dict(correct=0, wrong=0, abstained=0) for p in v1.POLICIES}
     for ep in sorted(truth):
         for q in QUESTIONS:
             value, kind = supplied.get((ep, q), ("unknown", "missing"))
@@ -82,8 +81,8 @@ def report(path, fmt, truth_path):
             for policy in v1.POLICIES:
                 val, status = v1.comparison(q, value, kind, truth[ep][q], policy)
                 row[policy] = dict(answer=val, status=status)
-                if ep in ran and (q in ACCURACY or q == DIAGNOSTIC):
-                    totals = counts[policy] if q in ACCURACY else diagnostic[policy]
+                if ep in ran and q in ACCURACY:
+                    totals = counts[policy]
                     totals[status] = totals.get(status, 0) + 1
             cells.append(row)
     coverage = dict(endpoints_run=len(ran), endpoints_total=len(truth), accuracy_cells=len(ran)*len(ACCURACY),
@@ -93,17 +92,11 @@ def report(path, fmt, truth_path):
     return dict(notice=v1.NOTICE, ground_truth_version="v2", dataset_version=version, concept_doi=v1.DOI,
                 ground_truth_sha256=hashlib.sha256(truth_bytes).hexdigest(),
                 input_sha256={k: hashlib.sha256(b).hexdigest() for k, b in inputs.items()}, tool=tool,
-                coverage=coverage, counts=counts, diagnostic_counts=diagnostic, cells=cells, **info)
+                coverage=coverage, counts=counts, cells=cells, **info)
 
 
 def markdown(result):
-    base = v1.markdown(result).replace("Ground truth v1 · Dataset", "Ground truth v2 · Dataset", 1)
-    summary = ["", "### Failure-class diagnostic", "", "| Policy | Correct | Wrong | Abstained | Not expressible |",
-               "|---|---:|---:|---:|---:|"]
-    for policy, counts in result["diagnostic_counts"].items():
-        summary.append("| " + " | ".join([policy, *(str(counts.get(k, 0)) for k in
-            ["correct", "wrong", "abstained", "not expressible"])]) + " |")
-    return base + "\n".join(summary) + "\n"
+    return v1.markdown(result).replace("Ground truth v1 · Dataset", "Ground truth v2 · Dataset", 1)
 
 
 def main():

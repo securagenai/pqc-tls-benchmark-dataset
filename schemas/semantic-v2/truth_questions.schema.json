@@ -89,14 +89,6 @@
         "not_applicable",
         "unknown"
       ]
-    },
-    "pq_handshake_failure_class": {
-      "enum": [
-        "none",
-        "large_clienthello",
-        "hrr_failure",
-        "unknown_keyshare"
-      ]
     }
   },
   "required": [
@@ -111,8 +103,7 @@
     "tls13_handshake_succeeds",
     "browser_like_outcome",
     "classical_forced_by_hrr",
-    "retry_behaviour",
-    "pq_handshake_failure_class"
+    "retry_behaviour"
   ],
   "additionalProperties": false
 }

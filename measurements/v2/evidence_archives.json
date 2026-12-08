@@ -1,0 +1,15 @@
+{
+  "archives": {
+    "v2-handshakes.tar.gz": {
+      "bytes": 4368921,
+      "endpoints_per_execution": 22,
+      "execution_labels_sha256": [
+        "77461c85d851f9d25940785ee5d19c817d08ad0585a27fee1d92a3bdea459f6d",
+        "77461c85d851f9d25940785ee5d19c817d08ad0585a27fee1d92a3bdea459f6d"
+      ],
+      "executions": 2,
+      "handshakes_per_execution": 990,
+      "sha256": "c44231831c4f3a2d7e8129ff4180e6f4cd243dd512521500e678ccca2f5f0845"
+    }
+  }
+}

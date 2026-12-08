@@ -1,15 +1,16 @@
 # PQC TLS key-exchange regression dataset
 
-> **Latest version · 1.2.0**
+> **Latest version · 2.0.0**
 >
-> Release date: 2026-12-08 (UTC).
+> The [v2 design](docs/v2_design.md) adds five group configurations to eleven fixed-build endpoints. Two executions confirmed all 198 endpoint/profile cells across the 16 scored endpoints, four calibration endpoints and both demonstration hops. [X] [V201](docs/public_claims_trace.md#v201)
 >
-> This version adds the reusable fixed-build lab, an offline self-check and [build recipes for the December scanner versions](scanners/december-builds.md). The [concept DOI](https://zenodo.org/doi/10.5281/zenodo.24372079) always resolves to the latest version.
+> Run `make replay-v2 SOURCE="$SOURCE" OUT="$OUT"` to reproduce the [ground truth](measurements/v2/ground_truth.json) and [reference CBOMs](measurements/v2/cbom). The scanner results below are v1 measurements. The [concept DOI](https://zenodo.org/doi/10.5281/zenodo.24372079) covers all versions.
 
 ## Versions and supplements
 
 | Acquisition or archive | Tools and versions | Date (UTC) | Offline replay |
 |---|---|---|---|
+| `v2-handshakes.tar.gz` | OpenSSL and Go TLS clients | 2026-12-08 | `make replay-v2 SOURCE="$SOURCE" OUT="$OUT"` |
 | `Primary acquisition (s2b.tar.gz)` | sslscan 2.2.3, SSLyze 6.1.0, testssl.sh 3.2.5, pqaudit 0.2.0 | 2026-11-08 | `make replay` |
 | `s3_sslyze631.tar.gz` | SSLyze 6.3.1 | 2026-11-10 | `make replay` |
 | `s3_currency_scanners.tar.gz` | sslscan 2.2.3, testssl.sh 3.2.5, pqaudit 0.2.0 | 2026-11-10 | `make replay` |
@@ -126,13 +127,15 @@ The links into `runs/` in this paragraph are available after `make fetch-evidenc
 
 ## Use the lab with your own tool
 
-The versioned lab image is `ghcr.io/securagenai/pqc-tls-lab:1.2.0` for `linux/amd64` only. Other platforms can build from source locally or run the amd64 image under emulation. [Definition]
+The versioned lab image is `ghcr.io/securagenai/pqc-tls-lab:2.0.0` for `linux/amd64` only. Other platforms can build from source locally or run the amd64 image under emulation. [Definition]
 
-Start the eleven fixed-build primary endpoints and the two calibration endpoints with `make lab-up`. Attach your tool container to `pqcbench-lab-net` and use the printed hostnames and CA path. Fix your answer mapping on CAL-01 and CAL-02 before measuring the primary endpoints. Stop the lab with `make lab-down`. [X] [Fixed-build lab](lab/reusable/README.md).
+Start the sixteen fixed-build scored endpoints and four calibration endpoints with `make lab-up`. Attach your tool container to `pqcbench-lab-net` and use the printed hostnames and CA path. Fix your answer mapping on CAL-01 and CAL-02 before measuring the primary endpoints. Stop the lab with `make lab-down`. [X] [Fixed-build lab](lab/reusable/README.md).
 
 The pre-fix control RT-03-cve, which runs OpenSSL 3.5.5 with CVE-2026-2673, is not part of the reusable lab; it remains reproducible through the documented v1 reproduction path.
 
-Save the observed answers and run `make selfcheck INPUT=answers.json OUT=report`. The offline report gives strict and lenient counts and endpoint coverage against all twelve v1 endpoints. [X] [Self-check formats and limits](docs/selfcheck.md).
+Add the two-hop services with `make lab-up LAB_DEMO=1`. Run `make selfcheck TRUTH=v2 INPUT=answers.json OUT=report` for the sixteen-endpoint ground truth. [V2 self-check guide](docs/v2_selfcheck.md).
+
+For the historical design, save the observed answers and run `make selfcheck INPUT=answers.json OUT=report`. The offline report gives strict and lenient counts and endpoint coverage against all twelve v1 endpoints. [X] [Self-check formats and limits](docs/selfcheck.md).
 
 ## Offline quick start
 

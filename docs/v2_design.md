@@ -4,6 +4,8 @@
 
 [Definition] The v2 scored endpoint set comprises eleven fixed-build v1 endpoints and five group-configuration endpoints. Calibration endpoints are separate. RT-03-cve was a v1-only control and was not rerun. The offline v1 self-check retains all twelve.
 
+[X] The two executions on 8 December confirmed every registered ordinary profile prediction. Both label files have SHA-256 `77461c85d851f9d25940785ee5d19c817d08ad0585a27fee1d92a3bdea459f6d`. See [the replay and evidence description](supplements/v2-handshakes.md).
+
 ## Endpoints and contrasts
 
 [X] In run `v2-group-syntax-1`, network-disabled `nginx -t` checks on nginx 1.30.4 with OpenSSL 3.5.7 accepted SecP256r1MLKEM768, SecP384r1MLKEM1024 and MLKEM1024 individually.
@@ -64,7 +66,7 @@
 
 [Definition] A group-specific yes requires a completed, confirmed TLS 1.3 handshake with the named group under its sole-group profile. A confirmed failure gives no. Missing, conflicting or unconfirmed evidence gives unknown. For an OR over profiles, a confirmed yes is sufficient, and no requires all contributing profiles to give a confirmed no. Family questions are bounded to the groups in this design.
 
-| v1 question | Proposed v2 question | Evidence and definition |
+| v1 question | v2 question | Evidence and definition |
 |---|---|---|
 | hybrid_supported | x25519mlkem768_supported | P2, group 4588. |
 | pq_pure_supported | mlkem768_supported | P4, group 513. |
@@ -77,7 +79,7 @@
 | tls13_handshake_succeeds | tls13_handshake_succeeds | OR of confirmed TLS 1.3 success under P0–P4 and P6–P8. The wider set of witnesses can change the answer. |
 | browser_like_outcome | browser_like_outcome | Confirmed P1 result classified as classical, hybrid or fail. |
 | classical_forced_by_hrr | classical_forced_by_hrr | Confirmed P1 classical negotiation with retry gives yes. P1 failure gives not applicable. |
-| retry_behaviour | retry_behaviour | Preserve the v1 P2 capability gate and P3 result categories. P3 tests the 4588 offer only. |
+| retry_behaviour | retry_behaviour | A negative P2 capability or failed P3 yields not applicable. A completed P3 retry to 4588 gives retries_to_hybrid. Direct classical P3 completion gives accepts_classical_share. Other unresolved cases give unknown. |
 
 [Definition] Sixteen scored endpoints give 144 accuracy cells and 48 coverage cells. The four calibration endpoints and the two demo hops are unscored. Fault-class endpoints are planned for a later version and are not part of v2.0.0.
 

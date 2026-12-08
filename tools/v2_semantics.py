@@ -14,7 +14,6 @@ PROFILES = tuple(f"P{i}" for i in range(9))
 ACCURACY = (*GROUP_PROFILES, "any_hybrid_supported", "any_pq_pure_supported",
             "tls12_handshake_succeeds", "tls13_handshake_succeeds")
 COVERAGE = ("browser_like_outcome", "classical_forced_by_hrr", "retry_behaviour")
-DIAGNOSTIC = "pq_handshake_failure_class"
 
 
 def verified_cells(rows):

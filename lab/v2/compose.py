@@ -14,8 +14,7 @@ NETWORK = PROJECT + "-net"
 
 
 def endpoint_rows():
-    extra = json.loads((ROOT / "manifests/v2/ordinary_endpoints.json").read_text())
-    return endpoints() + extra["endpoints"]
+    return endpoints(demo=True)
 
 
 def model(state):
@@ -26,10 +25,8 @@ def model(state):
                                "ipam": {"config": [{"subnet": "10.211.2.0/24"}]}}
     services = spec["services"]
     del services["loopback"]
-    edge = services["demo-edge"]
-    edge["depends_on"] = ["demo-origin"]
-    edge["volumes"].append({"type": "bind", "source": str(state / "pki/lab/certs/ca.pem"),
-                            "target": "/certs/ca.pem", "read_only": True})
+    for service in services.values():
+        service.pop("profiles", None)
     return spec
 
 

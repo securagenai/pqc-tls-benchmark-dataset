@@ -11,6 +11,13 @@ tags:
 
 # Dataset card
 
+## v2 handshake ground truth
+
+[X] The v2 supplement contains two executions of 990 handshakes each. Nine accuracy questions and three coverage questions describe each of the 16 scored endpoints. Four calibration endpoints and two demonstration hops have separate verified profile labels. The 32 reference CBOMs cover the nine expressible questions. [V202](docs/public_claims_trace.md#v202)
+
+Use the [v2 archive catalogue](measurements/v2/evidence_archives.json) and [replay instructions](docs/supplements/v2-handshakes.md). The scanner measurements in this card use the historical v1 design.
+
+
 Evidence tags: [X] executed by the authors’ tooling; [V] verified from a primary source; [S] secondary or stated; [P] pending. Claim IDs link numbered claims to their evidence.
 
 Project data is licensed under CC BY 4.0 and project code under Apache-2.0, chosen by the authors. Third-party material retains its upstream terms. [S] [K01](docs/public_claims_trace.md#k01)
@@ -46,7 +53,7 @@ Archive and label reproduction is level L1, archived-output rescoring is L2, and
 
 Version 1.2.0 adds the reusable fixed-build lab, the offline [self-check](docs/selfcheck.md) and [December build recipes](scanners/december-builds.md).
 
-CITATION.cff describes the current release, v1.2.0. To cite the December measurements, cite release v1.1.0 (version DOI 10.5281/zenodo.24891112) and the relevant archive hashes. Public repository: https://github.com/securagenai/pqc-tls-benchmark-dataset. Dataset DOI: 10.5281/zenodo.24372079 (all versions). [S] [K14](docs/public_claims_trace.md#k14)
+CITATION.cff describes the current release, v2.0.0. To cite the December measurements, cite release v1.1.0 (version DOI 10.5281/zenodo.24891112) and the relevant archive hashes. Public repository: https://github.com/securagenai/pqc-tls-benchmark-dataset. Dataset DOI: 10.5281/zenodo.24372079 (all versions). [S] [K14](docs/public_claims_trace.md#k14)
 
 The authors are affiliated with securagen.ai, which develops SecuraPQC, a software product for managing evidence in the transition to post-quantum cryptography; its roadmap includes importing results from third-party TLS scanners. This interest influenced the inclusion of the questions on client outcome and retry behaviour. No securagen.ai software was evaluated, and any future evaluation of such software on this benchmark will be pre-specified and reported separately. [S] [K15](docs/public_claims_trace.md#k15)
 

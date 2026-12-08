@@ -1,6 +1,7 @@
 """Manage the fixed-build endpoints in their own Docker Compose project."""
 import argparse
 import asyncio
+import fcntl
 import json
 import os
 from pathlib import Path
@@ -16,7 +17,7 @@ NETWORK = f"{PROJECT}-net"
 FIRST_HOST_PORT = 18443
 
 
-def endpoints():
+def endpoints(demo=False):
     records = []
     for name in ("endpoints", "endpoints_batch2"):
         data = json.loads((ROOT / "manifests" / f"{name}.json").read_text())
@@ -25,6 +26,8 @@ def endpoints():
         service = f"cal{number}"
         records.append(dict(id=f"CAL-{number}", host=f"{service}.lab.test",
                             config=f"lab/configs/{service}/nginx.conf"))
+    additions = json.loads((ROOT / "manifests/v2/ordinary_endpoints.json").read_text())
+    records.extend(row for row in additions["endpoints"] if demo or not row["id"].startswith("DEMO-"))
     return records
 
 
@@ -37,11 +40,26 @@ def state_dir():
 
 
 def prepare_pki(state, hosts):
+    with (state / ".pki.lock").open("a") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        _prepare_pki(state, hosts)
+
+
+def _prepare_pki(state, hosts):
     target = state / "pki"
     if target.exists():
         for path in ("lab/certs/ca.pem", "leaf/leaf.pem", "leaf/leaf.key"):
             if not (target / path).is_file():
                 raise RuntimeError(f"Incomplete lab PKI: {path}")
+        cert = target / "leaf/leaf.pem"
+        names = subprocess.check_output(["openssl", "x509", "-in", str(cert), "-noout",
+                                         "-ext", "subjectAltName"], text=True)
+        present = {name.strip()[4:] for name in names.splitlines()[-1].split(",")
+                   if name.strip().startswith("DNS:")}
+        if not set(hosts).issubset(present):
+            with tempfile.TemporaryDirectory(dir=state) as temp:
+                renew_leaf(target / "lab/certs", Path(temp), cert, hosts)
+        (target / "lab/certs/ca.pem").chmod(0o444)
         return
     with tempfile.TemporaryDirectory(dir=state) as temp:
         staging = Path(temp)
@@ -53,13 +71,8 @@ def prepare_pki(state, hosts):
         ca = staging / "lab/certs"
         (ca / "ca.key").chmod(0o600)
         leaf = staging / "leaf"
-        extensions = staging / "leaf.ext"
-        extensions.write_text("basicConstraints=CA:FALSE\nkeyUsage=critical,digitalSignature\n"
-                              "extendedKeyUsage=serverAuth\nsubjectAltName=" +
-                              ",".join("DNS:" + host for host in hosts) + "\n")
-        subprocess.run(["openssl", "x509", "-req", "-in", str(ca / "leaf.csr"), "-CA", str(ca / "ca.pem"),
-                        "-CAkey", str(ca / "ca.key"), "-days", "3650", "-extfile", str(extensions),
-                        "-out", str(leaf / "leaf.pem")], check=True)
+        renew_leaf(ca, staging, leaf / "leaf.pem", hosts)
+        (ca / "ca.pem").chmod(0o444)
         shutil.copyfile(ca / "leaf.key", leaf / "leaf.key")
         (ca / "leaf.key").chmod(0o600)
         # Bind mounts expose only the leaf files to the unprivileged nginx process.
@@ -67,6 +80,19 @@ def prepare_pki(state, hosts):
             path.chmod(0o444)
         leaf.chmod(0o755)
         staging.rename(target)
+
+
+def renew_leaf(ca, temp, cert, hosts):
+    extensions = temp / "leaf.ext"
+    extensions.write_text("basicConstraints=CA:FALSE\nkeyUsage=critical,digitalSignature\n"
+                          "extendedKeyUsage=serverAuth\nsubjectAltName=" +
+                          ",".join("DNS:" + host for host in hosts) + "\n")
+    fresh = temp / "new-leaf.pem"
+    subprocess.run(["openssl", "x509", "-req", "-in", str(ca / "leaf.csr"), "-CA", str(ca / "ca.pem"),
+                    "-CAkey", str(ca / "ca.key"), "-days", "3650", "-extfile", str(extensions),
+                    "-out", str(fresh)], check=True)
+    fresh.chmod(0o444)
+    fresh.replace(cert)
 
 
 def compose_model(rows, state, image=TAG):
@@ -86,6 +112,12 @@ def compose_model(rows, state, image=TAG):
                     tmpfs=["/tmp"], cap_drop=["ALL"], security_opt=["no-new-privileges:true"],
                     sysctls={"net.ipv4.ip_unprivileged_port_start": "443"},
                     networks={"lab": {"aliases": [host]}})
+        if row["id"].startswith("DEMO-"):
+            spec["profiles"] = ["demo"]
+        if row["id"] == "DEMO-edge":
+            spec["depends_on"] = ["demo-origin"]
+            volumes.append(dict(type="bind", source=str(state / "pki/lab/certs/ca.pem"),
+                                target="/certs/ca.pem", read_only=True))
         services[service] = spec
     services["loopback"] = dict(image="pqcbench-lab/loopback:1", pull_policy="never", profiles=["localhost"],
                                 networks=["lab"], read_only=True, cap_drop=["ALL"],
@@ -99,13 +131,18 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action", choices=("up", "down"))
     parser.add_argument("--localhost", action="store_true", help="publish distinct loopback ports")
+    parser.add_argument("--demo", action="store_true", help="include the two-hop demonstration")
     args = parser.parse_args()
     state = state_dir()
     state.mkdir(parents=True, mode=0o700, exist_ok=True)
-    rows = endpoints()
-    model = compose_model(rows, state, os.environ.get("LAB_IMAGE") or TAG)
+    all_rows = endpoints(demo=True)
+    rows = all_rows if args.demo else endpoints()
+    model = compose_model(all_rows, state, os.environ.get("LAB_IMAGE") or TAG)
+    model["services"]["loopback"]["environment"]["LAB_HOSTS"] = " ".join(row["host"] for row in rows)
     command = ["docker", "compose", "--project-name", PROJECT, "-f", "-"]
 
+    if args.demo or args.action == "down":
+        command.extend(["--profile", "demo"])
     if args.localhost or args.action == "down":
         command.extend(["--profile", "localhost"])
 
@@ -117,7 +154,7 @@ def main():
     if args.action == "down":
         compose("down")
         return
-    prepare_pki(state, [row["host"] for row in rows])
+    prepare_pki(state, [row["host"] for row in all_rows])
     compose("up", "-d", "--no-build", "--wait")
     for index, row in enumerate(rows):
         service = row["host"].split(".")[0]

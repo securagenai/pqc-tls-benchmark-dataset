@@ -65,3 +65,10 @@ The dated scoring protocol was fixed before the scored outputs were read. The pi
 ## Newer scanner versions
 
 The supplementary evaluation used sslscan 2.2.4, a pinned testssl.sh 3.3dev commit and a pinned SSLyze development commit with nassl 7.0.0, with the same build procedure and the retained primary server images. New output mappings for the same questions and rules were written using only the two calibration endpoints and frozen in a commit before any scored run. A separate evaluation of pqaudit 0.3.0 (Apache-2.0, tag v0.3.0, [pinned commit](https://github.com/YasogaN/pqaudit/commit/ea660e0a4d5d31e33a63db1b62c8fe582a982350)) used the same primary server images, with three repetitions per endpoint in default invocation and three with only `--ca-file` added to supply the lab CA. Results apply only to the pinned commits.
+
+
+## v2 handshake measurements
+
+[X] Runs `ordinary-matrix-1` and `ordinary-matrix-2` independently started the 22 fixed-build lab services. Each endpoint received P0–P8 three times per available implementation. OpenSSL and Go produced P0, P1, P2, P5, P6 and P7. OpenSSL produced P3, P4 and P8 alone. The emitted offer, both packet decoders and the client observation had to agree. A positive result required completion evidence; a negative required a complete offer and a fatal server alert. All 1,980 captures had distinct digests. [V201](public_claims_trace.md#v201)
+
+[Definition] Only the sixteen scored endpoints contribute to the twelve-question ground truth. The [question definitions](v2_design.md) specify sole-group and protocol witnesses. An affirmative family answer needs a positive member. A negative requires verified negatives for all covered members. The [two-hop demonstration](v2_two_hop.md) has independent observations at the edge and origin. Scanner scores in the results explorer still describe the v1 design.
