@@ -1,9 +1,9 @@
 cff-version: 1.2.0
-message: "Cite dataset v1.1.0 and the hashes of the evidence archives used. The release contains 16 evidence archives (13 original and 3 supplementary). The DOI identifies all versions."
+message: "Cite dataset v1.2.0 and the hashes of the evidence archives used. The release contains 16 evidence archives (13 original and 3 supplementary). The DOI identifies all versions."
 title: "PQC TLS key-exchange regression dataset"
 type: dataset
-version: "v1.1.0"
-date-released: "2026-12-06"
+version: "v1.2.0"
+date-released: "2026-12-08"
 authors:
   &paper_authors
   - family-names: "Feretzakis"

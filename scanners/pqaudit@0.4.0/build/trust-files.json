@@ -1,0 +1,8 @@
+{
+  "etc/ssl/ca-bundle.pem": "7ef3239df50d2e57d24fbc5fa2c3966087a6ef5f5bb6079808da2639bfbe648a",
+  "etc/ssl/cert.pem": "7ef3239df50d2e57d24fbc5fa2c3966087a6ef5f5bb6079808da2639bfbe648a",
+  "etc/ssl/certs/8c047a40.0": "01c6e17ad9d4385ac1342af40ed74914f1ae3d28bf24da9fcfbcf83d176b1c57",
+  "etc/ssl/certs/ca-certificates.crt": "7ef3239df50d2e57d24fbc5fa2c3966087a6ef5f5bb6079808da2639bfbe648a",
+  "etc/ssl/certs/pqclab.pem": "01c6e17ad9d4385ac1342af40ed74914f1ae3d28bf24da9fcfbcf83d176b1c57",
+  "usr/local/share/ca-certificates/pqclab.crt": "01c6e17ad9d4385ac1342af40ed74914f1ae3d28bf24da9fcfbcf83d176b1c57"
+}

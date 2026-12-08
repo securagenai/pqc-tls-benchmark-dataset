@@ -1,6 +1,10 @@
 # Changelog
 
-## Unreleased
+## 1.2.0
+
+Added a reusable fixed-build lab for eleven primary endpoints and two calibration endpoints.
+Added an offline self-check for JSON answers, CSV answers and CycloneDX CBOMs against the twelve-endpoint v1 ground truth.
+Added pinned build and trust-store recipes for the three scanners measured in December.
 
 Improved the readability of the results explorer summary table.
 

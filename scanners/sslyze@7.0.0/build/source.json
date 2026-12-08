@@ -1,0 +1,19 @@
+{
+  "commit": "e38b36dab0065df7fe23feb3dce48810870fd803",
+  "tag_archive": {
+    "url": "https://codeload.github.com/nabla-c0d3/sslyze/tar.gz/e38b36dab0065df7fe23feb3dce48810870fd803",
+    "sha256": "2027b73781dec20f4f2436b85b869706255ba57a878a4495bc996443fbd221b9"
+  },
+  "pypi": [
+    {
+      "url": "https://files.pythonhosted.org/packages/d3/0a/fa7bf046cf165fc6e5a334bed79c4bb7a96f3300ff97865643a0e5cdc94d/sslyze-7.0.0-py3-none-any.whl",
+      "sha256": "6ebfcba494e050b252bc8ce19a59ef3fa53d166fe43b9d1ffd07a508d1e8f2d9",
+      "utc": "2026-12-05T17:30:06.241748+00:00"
+    },
+    {
+      "url": "https://files.pythonhosted.org/packages/3b/fd/863e0b4e6e6b4559ded8d93c680984ba95884c398cf671942928513da2c9/sslyze-7.0.0.tar.gz",
+      "sha256": "84bd14f9478fb7eedee274ac9c0488b4491439e9c16971f8f20f2c3dcec6c30f",
+      "utc": "2026-12-05T17:30:06.626254+00:00"
+    }
+  ]
+}

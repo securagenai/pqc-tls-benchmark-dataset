@@ -2,6 +2,7 @@ import json
 from pathlib import Path
 import sys
 import unittest
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "lab/reusable"))
@@ -16,7 +17,7 @@ class ReusableLab(unittest.TestCase):
         self.assertEqual(len({r["host"] for r in rows}), 13)
         default = lab.compose_model(rows, Path("/state"))
         self.assertTrue(default["networks"]["lab"]["internal"])
-        self.assertNotEqual(default["networks"]["lab"]["name"], "pqclab-net")
+        self.assertEqual(default["networks"]["lab"]["name"], "pqcbench-lab-net")
         helper = default["services"]["loopback"]
         self.assertEqual(helper["profiles"], ["localhost"])
         self.assertEqual(helper["networks"], ["lab"])
@@ -31,6 +32,20 @@ class ReusableLab(unittest.TestCase):
             for mount in spec["volumes"]:
                 self.assertTrue(mount["read_only"])
                 self.assertNotIn("ca.key", mount["source"])
+
+    def test_default_state_directory(self):
+        with patch.dict(lab.os.environ, {}, clear=True):
+            self.assertEqual(lab.state_dir(), Path.home() / ".local/state/pqcbench-lab")
+
+    def test_local_release_image(self):
+        from build_fixed import package_tag
+        tag = package_tag()
+        self.assertEqual(tag, "ghcr.io/securagenai/pqc-tls-lab:1.2.0")
+        services = lab.compose_model(lab.endpoints(), Path("/state"), tag)["services"]
+        for name, spec in services.items():
+            if name != "loopback":
+                self.assertEqual(spec["image"], tag)
+                self.assertEqual(spec["pull_policy"], "never")
 
     def test_matrix_offers_equal_released_arguments(self):
         profiles = {}
