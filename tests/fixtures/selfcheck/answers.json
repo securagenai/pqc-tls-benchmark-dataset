@@ -1,0 +1,8 @@
+{
+  "tool": {"name": "example", "version": "1", "invocation": "example --inventory"},
+  "answers": [
+    {"endpoint": "KX-02", "question": "hybrid_supported", "answer": "yes"},
+    {"endpoint": "KX-02", "question": "tls13_handshake_succeeds", "answer": "unknown"},
+    {"endpoint": "KX-02", "question": "browser_like_outcome", "answer": "hybrid", "kind": "explicit"}
+  ]
+}

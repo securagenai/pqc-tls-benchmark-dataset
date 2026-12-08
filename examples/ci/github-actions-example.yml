@@ -1,0 +1,23 @@
+# Documentation example for a scanner project with a pinned benchmark submodule.
+name: Lab self-check
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  selfcheck:
+    runs-on: ubuntu-24.04
+    env:
+      PQC_LAB_STATE: /tmp/pqc-lab-selfcheck
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          submodules: recursive
+          persist-credentials: false
+      - run: make -C vendor/pqc-tls-benchmark lab-up
+      # Implement this entry point in the scanner project using its calibrated mapping.
+      - run: ./ci/collect-lab-answers > "$RUNNER_TEMP/answers.json"
+        env:
+          LAB_NETWORK: pqcbench-v2-net
+      - run: make -C vendor/pqc-tls-benchmark selfcheck INPUT="$RUNNER_TEMP/answers.json" OUT="$RUNNER_TEMP/report"
+      - if: always()
+        run: make -C vendor/pqc-tls-benchmark lab-down

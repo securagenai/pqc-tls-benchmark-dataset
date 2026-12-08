@@ -124,6 +124,14 @@ The links into `runs/` in this paragraph are available after `make fetch-evidenc
 | SSLyze 6.1.0 / 6.3.1 | No ML-KEM support claim was found in the two pinned READMEs; the ML-KEM discovery request (issue #700) was open at our 15 November 2026 check and was later closed with release 7.0.0 (29 November 2026), which was evaluated in the December supplement. [V] [R52](docs/public_claims_trace.md#r52) | [Upstream](https://github.com/nabla-c0d3/sslyze/issues/700) |
 | pqaudit 0.2.0 | The pinned README presents a PQC-specific readiness scanner, including hybrid/pure offers and HRR reporting. [V] [R53](docs/public_claims_trace.md#r53) | [Upstream](https://github.com/YasogaN/pqaudit/blob/v0.2.0/README.md) |
 
+## Use the lab with your own tool
+
+Start the eleven fixed-build primary endpoints and the two calibration endpoints with `make lab-up`. Attach your tool container to `pqcbench-v2-net` and use the printed hostnames and CA path. Fix your answer mapping on CAL-01 and CAL-02 before measuring the primary endpoints. Stop the lab with `make lab-down`. [X] [Fixed-build lab](lab/reusable/README.md).
+
+The pre-fix control RT-03-cve, which runs OpenSSL 3.5.5 with CVE-2026-2673, is not part of the reusable lab; it remains reproducible through the documented v1 reproduction path.
+
+Save the observed answers and run `make selfcheck INPUT=answers.json OUT=report`. The offline report gives strict and lenient counts and endpoint coverage against all twelve v1 endpoints. [X] [Self-check formats and limits](docs/selfcheck.md).
+
 ## Offline quick start
 
 The offline quick start was tested on Linux with CPython 3.12.3 and tshark 4.2.2; it requires Python 3.11 or later, make, sh, bash, awk and the coreutils commands cat, chmod, dirname, mkdir and sha256sum, plus writable temporary/destination space and local evidence archives. No third-party Python packages, Git history or Docker are required. [X] [R04](docs/public_claims_trace.md#r04)

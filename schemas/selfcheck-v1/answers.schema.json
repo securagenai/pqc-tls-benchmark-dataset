@@ -1,0 +1,311 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Self-check v1 answers",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "tool",
+    "answers"
+  ],
+  "properties": {
+    "tool": {
+      "type": "object",
+      "required": [
+        "name",
+        "version",
+        "invocation"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "version": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "invocation": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      }
+    },
+    "answers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "endpoint",
+          "question",
+          "answer"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "endpoint": {
+            "enum": [
+              "KX-01",
+              "KX-02",
+              "KX-02-t13",
+              "KX-03",
+              "KX-03a",
+              "KX-04",
+              "KX-05",
+              "PV-01",
+              "RT-01",
+              "RT-02",
+              "RT-03-cve",
+              "RT-03-fixed"
+            ]
+          },
+          "question": {
+            "enum": [
+              "hybrid_supported",
+              "pq_pure_supported",
+              "tls12_handshake_succeeds",
+              "tls13_handshake_succeeds",
+              "browser_like_outcome",
+              "classical_forced_by_hrr",
+              "retry_behaviour"
+            ]
+          },
+          "answer": {
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "absent",
+              "derived",
+              "descriptive_only",
+              "execution_failure",
+              "explicit",
+              "inventory_omission",
+              "unlinked",
+              "unsupported"
+            ]
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "question": {
+                  "const": "hybrid_supported"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "answer": {
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "question": {
+                  "const": "pq_pure_supported"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "answer": {
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "question": {
+                  "const": "tls12_handshake_succeeds"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "answer": {
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "question": {
+                  "const": "tls13_handshake_succeeds"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "answer": {
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "question": {
+                  "const": "browser_like_outcome"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "answer": {
+                  "enum": [
+                    "classical",
+                    "hybrid",
+                    "fail",
+                    "unknown"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "question": {
+                  "const": "classical_forced_by_hrr"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "answer": {
+                  "enum": [
+                    "yes",
+                    "no",
+                    "unknown",
+                    "not_applicable"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "question": {
+                  "const": "retry_behaviour"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "answer": {
+                  "enum": [
+                    "accepts_classical_share",
+                    "retries_to_hybrid",
+                    "not_applicable",
+                    "unknown"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "required": [
+                "kind"
+              ],
+              "properties": {
+                "kind": {
+                  "enum": [
+                    "absent",
+                    "unsupported",
+                    "execution_failure"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "answer": {
+                  "const": "unknown"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "required": [
+                "kind"
+              ],
+              "properties": {
+                "kind": {
+                  "const": "inventory_omission"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "question": {
+                  "enum": [
+                    "hybrid_supported",
+                    "pq_pure_supported",
+                    "tls12_handshake_succeeds",
+                    "tls13_handshake_succeeds"
+                  ]
+                },
+                "answer": {
+                  "enum": [
+                    "no",
+                    "unknown"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "required": [
+                "kind"
+              ],
+              "properties": {
+                "kind": {
+                  "const": "unlinked"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "question": {
+                  "enum": [
+                    "browser_like_outcome",
+                    "classical_forced_by_hrr"
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

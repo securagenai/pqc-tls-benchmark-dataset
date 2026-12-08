@@ -1,0 +1,274 @@
+[
+  {
+    "file": "combined16.json",
+    "format": "cbom",
+    "coverage": {
+      "endpoints_run": 2,
+      "endpoints_total": 12,
+      "accuracy_cells": 8,
+      "accuracy_cells_total": 48,
+      "not_run": [
+        "KX-01",
+        "KX-02-t13",
+        "KX-03",
+        "KX-03a",
+        "KX-04",
+        "PV-01",
+        "RT-01",
+        "RT-02",
+        "RT-03-cve",
+        "RT-03-fixed"
+      ],
+      "accuracy_rows_supplied": 8
+    },
+    "endpoints": {
+      "KX-02": {
+        "hybrid_supported": [
+          "correct",
+          "correct"
+        ],
+        "pq_pure_supported": [
+          "correct",
+          "abstained"
+        ],
+        "tls12_handshake_succeeds": [
+          "wrong",
+          "abstained"
+        ],
+        "tls13_handshake_succeeds": [
+          "correct",
+          "correct"
+        ],
+        "browser_like_outcome": [
+          "not expressible",
+          "not expressible"
+        ],
+        "classical_forced_by_hrr": [
+          "not expressible",
+          "not expressible"
+        ],
+        "retry_behaviour": [
+          "not expressible",
+          "not expressible"
+        ]
+      },
+      "KX-05": {
+        "hybrid_supported": [
+          "correct",
+          "abstained"
+        ],
+        "pq_pure_supported": [
+          "correct",
+          "correct"
+        ],
+        "tls12_handshake_succeeds": [
+          "correct",
+          "correct"
+        ],
+        "tls13_handshake_succeeds": [
+          "wrong",
+          "abstained"
+        ],
+        "browser_like_outcome": [
+          "not expressible",
+          "not expressible"
+        ],
+        "classical_forced_by_hrr": [
+          "not expressible",
+          "not expressible"
+        ],
+        "retry_behaviour": [
+          "not expressible",
+          "not expressible"
+        ]
+      }
+    },
+    "group_codes": {
+      "KX-02": [
+        23,
+        4588
+      ],
+      "KX-05": [
+        513
+      ]
+    },
+    "unrecognised_groups": [
+      "UnregisteredGroup"
+    ]
+  },
+  {
+    "file": "endpoint17.json",
+    "format": "cbom",
+    "coverage": {
+      "endpoints_run": 1,
+      "endpoints_total": 12,
+      "accuracy_cells": 4,
+      "accuracy_cells_total": 48,
+      "not_run": [
+        "KX-01",
+        "KX-02",
+        "KX-02-t13",
+        "KX-03",
+        "KX-03a",
+        "KX-04",
+        "PV-01",
+        "RT-01",
+        "RT-02",
+        "RT-03-cve",
+        "RT-03-fixed"
+      ],
+      "accuracy_rows_supplied": 4
+    },
+    "endpoints": {
+      "KX-05": {
+        "hybrid_supported": [
+          "correct",
+          "abstained"
+        ],
+        "pq_pure_supported": [
+          "correct",
+          "correct"
+        ],
+        "tls12_handshake_succeeds": [
+          "wrong",
+          "abstained"
+        ],
+        "tls13_handshake_succeeds": [
+          "correct",
+          "correct"
+        ],
+        "browser_like_outcome": [
+          "not expressible",
+          "not expressible"
+        ],
+        "classical_forced_by_hrr": [
+          "not expressible",
+          "not expressible"
+        ],
+        "retry_behaviour": [
+          "not expressible",
+          "not expressible"
+        ]
+      }
+    },
+    "group_codes": {
+      "KX-05": [
+        29,
+        513
+      ]
+    },
+    "unrecognised_groups": []
+  },
+  {
+    "file": "answers.csv",
+    "format": "csv",
+    "coverage": {
+      "endpoints_run": 1,
+      "endpoints_total": 12,
+      "accuracy_cells": 4,
+      "accuracy_cells_total": 48,
+      "not_run": [
+        "KX-01",
+        "KX-02",
+        "KX-02-t13",
+        "KX-03",
+        "KX-03a",
+        "KX-04",
+        "KX-05",
+        "RT-01",
+        "RT-02",
+        "RT-03-cve",
+        "RT-03-fixed"
+      ],
+      "accuracy_rows_supplied": 3
+    },
+    "endpoints": {
+      "PV-01": {
+        "hybrid_supported": [
+          "correct",
+          "abstained"
+        ],
+        "pq_pure_supported": [
+          "abstained",
+          "abstained"
+        ],
+        "tls12_handshake_succeeds": [
+          "descriptive_only",
+          "descriptive_only"
+        ],
+        "tls13_handshake_succeeds": [
+          "wrong",
+          "wrong"
+        ],
+        "browser_like_outcome": [
+          "abstained",
+          "abstained"
+        ],
+        "classical_forced_by_hrr": [
+          "abstained",
+          "abstained"
+        ],
+        "retry_behaviour": [
+          "abstained",
+          "abstained"
+        ]
+      }
+    }
+  },
+  {
+    "file": "answers.json",
+    "format": "json",
+    "coverage": {
+      "endpoints_run": 1,
+      "endpoints_total": 12,
+      "accuracy_cells": 4,
+      "accuracy_cells_total": 48,
+      "not_run": [
+        "KX-01",
+        "KX-02-t13",
+        "KX-03",
+        "KX-03a",
+        "KX-04",
+        "KX-05",
+        "PV-01",
+        "RT-01",
+        "RT-02",
+        "RT-03-cve",
+        "RT-03-fixed"
+      ],
+      "accuracy_rows_supplied": 2
+    },
+    "endpoints": {
+      "KX-02": {
+        "hybrid_supported": [
+          "correct",
+          "correct"
+        ],
+        "pq_pure_supported": [
+          "abstained",
+          "abstained"
+        ],
+        "tls12_handshake_succeeds": [
+          "abstained",
+          "abstained"
+        ],
+        "tls13_handshake_succeeds": [
+          "abstained",
+          "abstained"
+        ],
+        "browser_like_outcome": [
+          "unlinked",
+          "unlinked"
+        ],
+        "classical_forced_by_hrr": [
+          "abstained",
+          "abstained"
+        ],
+        "retry_behaviour": [
+          "abstained",
+          "abstained"
+        ]
+      }
+    }
+  }
+]

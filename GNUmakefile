@@ -19,3 +19,7 @@ lab-down:
 .PHONY: lab-image
 lab-image:
 	python3 -B lab/reusable/build_fixed.py --package $(if $(LAB_SOURCES),--source "$(LAB_SOURCES)",)
+
+.PHONY: selfcheck
+selfcheck:
+	python3 -B tools/selfcheck.py --input "$${INPUT:?set INPUT to an answers file}" --format "$${FORMAT:-json}" --truth "$${TRUTH:-v1}" --out "$${OUT:-runs/selfcheck}"

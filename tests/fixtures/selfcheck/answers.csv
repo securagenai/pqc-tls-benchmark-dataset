@@ -1,0 +1,4 @@
+endpoint,question,answer,kind
+PV-01,tls12_handshake_succeeds,yes,descriptive_only
+PV-01,tls13_handshake_succeeds,yes,explicit
+PV-01,hybrid_supported,unknown,inventory_omission
