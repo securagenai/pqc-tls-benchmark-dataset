@@ -22,7 +22,8 @@ def model(state):
     rows = endpoint_rows()
     spec = compose_model(rows, state, TAG)
     spec["name"] = PROJECT
-    spec["networks"]["lab"] = {"name": NETWORK, "internal": True}
+    spec["networks"]["lab"] = {"name": NETWORK, "internal": True,
+                               "ipam": {"config": [{"subnet": "10.211.2.0/24"}]}}
     services = spec["services"]
     del services["loopback"]
     edge = services["demo-edge"]

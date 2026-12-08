@@ -12,7 +12,10 @@ spec.loader.exec_module(compose)
 class OrdinaryConfigurations(unittest.TestCase):
     def test_isolation(self):
         model = compose.model(Path("/private/state"))
-        self.assertEqual(model["networks"], {"lab": {"name": "pqcbench-study-net", "internal": True}})
+        network = model["networks"]["lab"]
+        self.assertEqual(network["name"], "pqcbench-study-net")
+        self.assertTrue(network["internal"])
+        self.assertEqual(network["ipam"]["config"], [{"subnet": "10.211.2.0/24"}])
         services = model["services"]
         self.assertEqual(len(services), 22)
         self.assertNotIn("rt03c", services)
