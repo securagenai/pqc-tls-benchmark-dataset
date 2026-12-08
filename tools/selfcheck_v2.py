@@ -3,6 +3,7 @@ import argparse
 import csv
 import hashlib
 import json
+import re
 from pathlib import Path
 import sys
 import tempfile
@@ -15,6 +16,8 @@ from tools.v2_cbom import read_inventories
 from tools.v2_semantics import ACCURACY, COVERAGE, DIAGNOSTIC
 
 SCHEMA = json.loads((ROOT / "schemas/semantic-v2/truth_questions.schema.json").read_text())
+GROUND_SCHEMA = json.loads((ROOT / "schemas/semantic-v2/ground_truth.schema.json").read_text())
+GROUND_SCHEMA["properties"]["endpoints"]["additionalProperties"] = SCHEMA
 QUESTIONS = (*ACCURACY, *COVERAGE, DIAGNOSTIC)
 TRUTH = ROOT / "eval/v2/ground_truth.json"
 
@@ -47,11 +50,11 @@ def supplied_cells(rows, endpoints):
 def report(path, fmt, truth_path):
     truth_bytes = truth_path.read_bytes()
     doc = json.loads(truth_bytes)
+    validate(doc, GROUND_SCHEMA)
     truth, hosts = doc["endpoints"], doc["hosts"]
-    if not truth or set(hosts.values()) != set(truth) or len(hosts) != len(truth):
+    if (not truth or any(not isinstance(ep, str) or not ep or not re.fullmatch(r"[a-z0-9-]+\.lab\.test", h)
+            for h, ep in hosts.items()) or set(hosts.values()) != set(truth) or len(hosts) != len(truth)):
         raise ValueError("Missing or ambiguous endpoint identity in v2 truth")
-    for ep, truth_row in truth.items():
-        validate(truth_row, SCHEMA, ep)
     files = sorted(path.glob("*.json")) if fmt == "cbom" and path.is_dir() else [path]
     if not files:
         raise ValueError("No CBOM inputs")
