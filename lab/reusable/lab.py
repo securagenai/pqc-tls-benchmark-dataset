@@ -11,7 +11,7 @@ import tempfile
 from build_fixed import ROOT, TAG
 from localhost_access import serve
 
-PROJECT = "pqcbench-v2"
+PROJECT = "pqcbench-lab"
 NETWORK = f"{PROJECT}-net"
 FIRST_HOST_PORT = 18443
 

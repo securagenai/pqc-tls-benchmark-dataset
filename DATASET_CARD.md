@@ -44,9 +44,9 @@ Primary coverage is limited to twelve nginx/OpenSSL 3.5 endpoints and the pinned
 
 Archive and label reproduction is level L1, archived-output rescoring is L2, and rebuilding and re-running the pinned testbed is L3. The authors reproduced the recorded results offline; no independent lab rebuild is claimed. [S] [K13](docs/public_claims_trace.md#k13)
 
-Version 1.2.0 adds the reusable fixed-build lab, the offline [self-check](docs/selfcheck.md) and [December build recipes](scanners/december-builds.md). The following citation refers specifically to the December measurement release.
+Version 1.2.0 adds the reusable fixed-build lab, the offline [self-check](docs/selfcheck.md) and [December build recipes](scanners/december-builds.md).
 
-Use CITATION.cff with release version v1.1.0 and relevant archive hashes. Public repository: https://github.com/securagenai/pqc-tls-benchmark-dataset. Dataset DOI: 10.5281/zenodo.24372079 (all versions). [S] [K14](docs/public_claims_trace.md#k14)
+CITATION.cff describes the current release, v1.2.0. To cite the December measurements, cite release v1.1.0 (version DOI 10.5281/zenodo.24891112) and the relevant archive hashes. Public repository: https://github.com/securagenai/pqc-tls-benchmark-dataset. Dataset DOI: 10.5281/zenodo.24372079 (all versions). [S] [K14](docs/public_claims_trace.md#k14)
 
 The authors are affiliated with securagen.ai, which develops SecuraPQC, a software product for managing evidence in the transition to post-quantum cryptography; its roadmap includes importing results from third-party TLS scanners. This interest influenced the inclusion of the questions on client outcome and retry behaviour. No securagen.ai software was evaluated, and any future evaluation of such software on this benchmark will be pre-specified and reported separately. [S] [K15](docs/public_claims_trace.md#k15)
 
