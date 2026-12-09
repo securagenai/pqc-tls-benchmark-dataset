@@ -2,9 +2,13 @@
 
 > **Latest version · 2.0.0**
 >
-> The [v2 design](docs/v2_design.md) adds five group configurations to eleven fixed-build endpoints. Two executions confirmed all 198 endpoint/profile cells across the 16 scored endpoints, four calibration endpoints and both demonstration hops. [X] [V201](docs/public_claims_trace.md#v201)
+> Release date: 2026-12-09 (UTC).
 >
-> Run `make replay-v2 SOURCE="$SOURCE" OUT="$OUT"` to reproduce the [ground truth](measurements/v2/ground_truth.json) and [reference CBOMs](measurements/v2/cbom). The scanner results below are v1 measurements. The [concept DOI](https://zenodo.org/doi/10.5281/zenodo.24372079) covers all versions.
+> With this version, the scored lab covers all three hybrid groups of RFC 10024 (X25519MLKEM768, SecP256r1MLKEM768 and SecP384r1MLKEM1024) and pure ML-KEM-768 and ML-KEM-1024. Two independent executions confirmed all 198 endpoint/profile cells across the 16 scored endpoints, four calibration endpoints and both demonstration hops. [X] [V201](docs/public_claims_trace.md#v201)
+>
+> Run `make replay-v2 SOURCE="$SOURCE" OUT="$OUT"` to reproduce the [ground truth](measurements/v2/ground_truth.json) and [reference CBOMs](measurements/v2/cbom). Scanner measurements under the v2 design will follow in a later minor release; the scanner results below are v1 measurements. The [concept DOI](https://zenodo.org/doi/10.5281/zenodo.24372079) always resolves to the latest version.
+
+[v2 endpoint and question design](docs/v2_design.md)
 
 ## Versions and supplements
 
