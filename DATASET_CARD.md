@@ -86,7 +86,7 @@ Under a rule that discards every nonzero exit SSLyze has no scored answer; under
 
 | Evaluated tool | Claimed capability | Primary source |
 |---|---|---|
-| sslscan 2.2.3 | Upstream release 2.2.1 introduced PQ hybrid key-exchange group support. [V] [K42](docs/public_claims_trace.md#k42) | [Upstream](https://github.com/rbsec/sslscan/releases/tag/2.2.1) |
+| sslscan 2.2.3 | Upstream release 2.2.0 added post-quantum groups, including the ML-KEM hybrid groups (e.g. X25519MLKEM768); release 2.2.1 added the pre-standard hybrid X25519Kyber768Draft00. [V] [K42](docs/public_claims_trace.md#k42) | [2.2.0](https://github.com/rbsec/sslscan/releases/tag/2.2.0), [2.2.1](https://github.com/rbsec/sslscan/releases/tag/2.2.1) |
 | testssl.sh 3.2.5 | The pinned changelog documents six KEM checks; its output separates KEMs offered from elliptic curves. [V] [K43](docs/public_claims_trace.md#k43) | [Upstream](https://github.com/testssl/testssl.sh/blob/v3.2.5/CHANGELOG.md) |
 | SSLyze 6.1.0 / 6.3.1 | No ML-KEM support claim was found in the two pinned READMEs; the ML-KEM discovery request (issue #700) was open at our 15 November 2026 check and was later closed with release 7.0.0 (29 November 2026), which was evaluated in the December supplement. [V] [K44](docs/public_claims_trace.md#k44) | [Upstream](https://github.com/nabla-c0d3/sslyze/issues/700) |
 | pqaudit 0.2.0 | The pinned README presents a PQC-specific readiness scanner, including hybrid/pure offers and HRR reporting. [V] [K45](docs/public_claims_trace.md#k45) | [Upstream](https://github.com/YasogaN/pqaudit/blob/v0.2.0/README.md) |

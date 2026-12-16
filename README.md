@@ -124,7 +124,7 @@ The links into `runs/` in this paragraph are available after `make fetch-evidenc
 
 | Evaluated tool | Claimed capability | Primary source |
 |---|---|---|
-| sslscan 2.2.3 | Upstream release 2.2.1 introduced PQ hybrid key-exchange group support. [V] [R50](docs/public_claims_trace.md#r50) | [Upstream](https://github.com/rbsec/sslscan/releases/tag/2.2.1) |
+| sslscan 2.2.3 | Upstream release 2.2.0 added post-quantum groups, including the ML-KEM hybrid groups (e.g. X25519MLKEM768); release 2.2.1 added the pre-standard hybrid X25519Kyber768Draft00. [V] [R50](docs/public_claims_trace.md#r50) | [2.2.0](https://github.com/rbsec/sslscan/releases/tag/2.2.0), [2.2.1](https://github.com/rbsec/sslscan/releases/tag/2.2.1) |
 | testssl.sh 3.2.5 | The pinned changelog documents six KEM checks; its output separates KEMs offered from elliptic curves. [V] [R51](docs/public_claims_trace.md#r51) | [Upstream](https://github.com/testssl/testssl.sh/blob/v3.2.5/CHANGELOG.md) |
 | SSLyze 6.1.0 / 6.3.1 | No ML-KEM support claim was found in the two pinned READMEs; the ML-KEM discovery request (issue #700) was open at our 15 November 2026 check and was later closed with release 7.0.0 (29 November 2026), which was evaluated in the December supplement. [V] [R52](docs/public_claims_trace.md#r52) | [Upstream](https://github.com/nabla-c0d3/sslyze/issues/700) |
 | pqaudit 0.2.0 | The pinned README presents a PQC-specific readiness scanner, including hybrid/pure offers and HRR reporting. [V] [R53](docs/public_claims_trace.md#r53) | [Upstream](https://github.com/YasogaN/pqaudit/blob/v0.2.0/README.md) |
@@ -245,7 +245,7 @@ pqaudit 0.3.0 added a CA option and revised downgrade handling. Section 8 of the
 
 The December measurements were released in v1.1.0 (version DOI 10.5281/zenodo.24891112).
 
-Release version: v1.1.0 (December scanner measurements and decoded-evidence replay). Public repository: https://github.com/securagenai/pqc-tls-benchmark-dataset. Dataset DOI: 10.5281/zenodo.24372079 (all versions). Paper: “A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange” (arXiv:2612.05462; accompanying paper, `docs/documentation.pdf`). [S] [R76](docs/public_claims_trace.md#r76)
+The current release is v2.0.0. Cite v1.1.0 (version DOI 10.5281/zenodo.24891112) for the December scanner measurements and decoded-evidence replay. Public repository: https://github.com/securagenai/pqc-tls-benchmark-dataset. Dataset DOI: 10.5281/zenodo.24372079 (all versions). Paper: “A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange” (arXiv:2612.05462; accompanying paper, `docs/documentation.pdf`). [S] [R76](docs/public_claims_trace.md#r76)
 
 See [upstream changes](docs/upstream_changes.md) for the public record.
 
